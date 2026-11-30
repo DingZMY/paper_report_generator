@@ -1,0 +1,1292 @@
+{
+  "week": "2026-W49",
+  "generated_at": "2026-11-30T05:01:37.612993Z",
+  "date_range": {
+    "start": "2026/11/23",
+    "end": "2026/11/30"
+  },
+  "total": 30,
+  "papers": [
+    {
+      "pmid": "43102953",
+      "title": "Laminin-based basement membrane network governs tissue morphogenesis and biomechanical stabilization of developing cardiac valves.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Mortazavi Newsha",
+        "Gonda Richard",
+        "Mirabdi Behrouz",
+        "Baum Saskia",
+        "Bevilacqua Carlo",
+        "Kumar Sanjay Sunil",
+        "et al."
+      ],
+      "abstract": "Organs rely on tissue folding as a conserved mechanism to establish spatial organization and patterning. In the developing heart, this principle is exemplified by the formation of folded valve leaflets from endocardial cells, which is essential for maintaining unidirectional blood flow. The cellular mechanisms that govern valve tissue folding and leaflet shape remain poorly understood. Here, our work identifies a previously unrecognized role for a laminin-enriched basement membrane network in shaping cardiac valve size and morphology. By providing tissue-intrinsic mechanical stiffness and constriction, this matrix ensures consistent leaflet dimensions that support valve function and endocardial-to-interstitial fate transitions. Disruption of this network leads to abnormal ERK/MAPK signaling pathway activation and valve enlargement, linking the laminin network to signaling regulation and morphogenesis. Together, this work reveals key biomechanical and signaling mechanisms by which the laminin-based basement membrane mediates tissue folding to shape spatial regionalization, cell fate, and active morphogenesis for organ function.",
+      "doi": "10.1126/sciadv.aee7280",
+      "url": "https://doi.org/10.1126/sciadv.aee7280",
+      "pub_date": "2026-Nov-27",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Basement Membrane",
+        "Laminin",
+        "Animals",
+        "Heart Valves",
+        "Morphogenesis",
+        "Biomechanical Phenomena",
+        "MAP Kinase Signaling System"
+      ],
+      "abstract_zh": "器官依赖组织折叠作为一种保守机制来建立空间组织和模式。在发育中的心脏，这一原理体现为心内膜细胞形成折叠的瓣叶，这对维持单向血流至关重要。调控瓣膜组织折叠和瓣叶形状的细胞机制仍知之甚少。本研究发现富含层粘连蛋白的基底膜网络在调控心脏瓣膜大小和形态方面具有此前未被认识的作用。通过提供组织固有的机械刚度和收缩力，该基质确保了一致的瓣叶尺寸，支持瓣膜功能以及心内膜向间质的命运转变。破坏该网络会导致异常的ERK/MAPK信号通路激活和瓣膜增大，将层粘连蛋白网络与信号调控和形态发生联系起来。总之，本研究揭示了基于层粘连蛋白的基底膜介导组织折叠以塑造空间区域化、细胞命运和主动形态发生从而实现器官功能的关键生物力学和信号机制。",
+      "key_findings": [
+        "发现富含层粘连蛋白的基底膜网络在塑造心脏瓣膜大小和形态中具有此前未知的作用。",
+        "该网络通过提供组织固有的机械刚度和收缩，确保一致的瓣叶尺寸，支持瓣膜功能与心内膜向间质命运转变。",
+        "破坏该网络导致异常ERK/MAPK信号通路激活和瓣膜增大，将层粘连蛋白网络与信号调控和形态发生联系起来。"
+      ],
+      "translated_at": "2026-11-30T05:09:27.615034Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示层粘连蛋白基膜网络通过组织内在机械刚度与收缩调控组织折叠及ERK/MAPK信号，具有可迁移的形态发生机制新意。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:01:43.624266Z"
+      }
+    },
+    {
+      "pmid": "43102949",
+      "title": "Whole-animal functional integration shaped the evolution of mammalian stance and gait.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Bishop Peter J",
+        "Blob Richard W",
+        "Pierce Stephanie E"
+      ],
+      "abstract": "Mammalian locomotor evolution is a classic example of a major transition, characterized by a shift from sprawling to erect limb posture and extensive reorganization of synapsid postcranial anatomy. Yet, conflicting evidence has obscured how and when it unfolded. Here, we integrate paleontological and neontological datasets with computational biomechanics to illuminate synapsid locomotor transformation across 100+ million years. Using high-fidelity musculoskeletal models and physics-driven dynamic simulations, we reconstruct whole-animal gait cycles in extinct synapsids and contextualize these against extant sprawling and erect amniotes. We show that whole-animal functional coordination constrained synapsid fore- and hindlimb postures to evolve in parallel, despite asynchronous changes between anatomical modules. Further, progression toward erect locomotor mechanics was interrupted by a temporary postural reversal in the Mesozoic, facilitated by a marked decoupling between morphology and function. Only later was fully erect locomotion achieved, laying the foundation for the radiation of therian mammals into the Cenozoic.",
+      "doi": "10.1126/sciadv.aeg4662",
+      "url": "https://doi.org/10.1126/sciadv.aeg4662",
+      "pub_date": "2026-Nov-27",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Animals",
+        "Biological Evolution",
+        "Mammals",
+        "Gait",
+        "Biomechanical Phenomena",
+        "Locomotion",
+        "Posture",
+        "Fossils"
+      ],
+      "abstract_zh": "哺乳动物运动演化是重大转变的经典范例，其特征是从匍匐姿势转变为直立肢姿势，以及合弓纲颅后解剖结构的广泛重组。然而，相互矛盾的证据掩盖了这一转变如何及何时发生。在此，我们将古生物学和现生生物学数据集与计算生物力学相结合，以阐明合弓纲跨越一亿多年的运动转型。利用高保真肌肉骨骼模型和物理驱动的动态模拟，我们重建了灭绝合弓纲的全身步态周期，并将其与现存匍匐和直立羊膜动物进行对比。我们发现，全身功能协调限制了合弓纲前肢和后肢姿势平行演化，尽管解剖模块之间存在异步变化。此外，向直立运动力学的进展在中生代被一次暂时的姿势逆转所中断，这得益于形态与功能之间明显的脱耦。直到后来才实现完全直立运动，为兽亚纲哺乳动物辐射进入新生代奠定了基础。",
+      "key_findings": [
+        "全身功能协调迫使合弓纲前肢与后肢姿势平行演化，尽管解剖模块变化不同步。",
+        "中生代出现暂时性姿势逆转，形态与功能显著脱耦中断了直立化进程。",
+        "完全直立运动直到后来才实现，为兽亚纲哺乳动物向新生代辐射奠定基础。"
+      ],
+      "translated_at": "2026-11-30T05:10:17.253055Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "整合古生物学数据与物理驱动动态模拟，建立可迁移的计算生物力学框架，揭示姿势演化的功能整合机制。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:02:01.314171Z"
+      }
+    },
+    {
+      "pmid": "43102931",
+      "title": "Whole-plant visualization of endogenous RNA with an RNA-sensing fluorescence reporter toward single-molecule imaging.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Bai Jiuyuan",
+        "Zhang Jiayu",
+        "Ren Hongpei",
+        "Pan Shan",
+        "Tao Yiran",
+        "Lei Miaomiao",
+        "et al."
+      ],
+      "abstract": "Spatiotemporal mapping of endogenous RNA expression and trafficking in living plants remains challenging. Here, we introduce the plant endogenous RNA reporting system (PERS), an RNA-sensing fluorescent platform for in vivo visualization of unmodified native transcripts. PERS integrates an engineered target-binding allosteric RNA switch that sterically shields a miniature degron on a modular green fluorescent protein reporter, coupled with a SunTag-based signal amplification module. This design enables noninvasive, single molecule-sensitive imaging of plant endogenous RNAs with substantially improved signal-to-background performance, without detectable perturbation to plant growth or tested target-gene expression. Using PERS, we resolved subcellular localization and trafficking of individual RNAs and quantitatively tracked gene expression dynamics from single cells to whole plants across multiple contexts, including constitutive housekeeping genes, tissue-specific expression patterns, circadian rhythm oscillations, and acute stress-responsive programs. By enabling programmable, high-specificity detection of endogenous RNAs across scales, PERS provides a platform to map RNA localization and trafficking in vivo, opening avenues to dissect and engineer systemic signaling networks in plant biology.",
+      "doi": "10.1126/sciadv.aeh1555",
+      "url": "https://doi.org/10.1126/sciadv.aeh1555",
+      "pub_date": "2026-Nov-27",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "RNA, Plant",
+        "Single Molecule Imaging",
+        "Arabidopsis",
+        "Green Fluorescent Proteins",
+        "Gene Expression Regulation, Plant",
+        "Genes, Reporter"
+      ],
+      "abstract_zh": "在活体植物中对内源 RNA 表达和运输进行时空映射仍然具有挑战性。在此，我们介绍了植物内源 RNA 报告系统（PERS），这是一种基于 RNA 传感的荧光平台，用于在体内可视化未经修饰的天然转录本。PERS 整合了一个工程化的靶标结合变构 RNA 开关，该开关在模块化绿色荧光蛋白报告基因上以空间位阻方式屏蔽一个微型降解子，并与基于 SunTag 的信号放大模块偶联。这一设计能够实现植物内源 RNA 的无创、单分子灵敏度成像，具有显著改善的信背比，且未检测到对植物生长或测试靶基因表达的扰动。利用 PERS，我们解析了单个 RNA 的亚细胞定位和运输，并在多个情境中定量追踪了从单细胞到整株植物的基因表达动态，包括组成型管家基因、组织特异性表达模式、昼夜节律振荡和急性胁迫响应程序。通过实现跨尺度、可编程、高特异性的内源 RNA 检测，PERS 提供了一个在体内绘制 RNA 定位和运输图谱的平台，为解析和工程化植物生物学中的系统信号网络开辟了途径。",
+      "key_findings": [
+        "开发 PERS 系统，实现活体植物内源 RNA 的单分子灵敏度无创成像。",
+        "PERS 显著提升信背比，且未检测到对植物生长和靶基因表达的扰动。",
+        "利用 PERS 解析 RNA 亚细胞定位与运输，并追踪多情境基因表达动态，涵盖管家基因、组织特异表达、昼夜节律和胁迫响应。"
+      ],
+      "translated_at": "2026-11-30T05:11:13.468707Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发了可编程内源RNA传感荧光平台PERS，实现单分子灵敏度全植株RNA定位与动态追踪，方法学创新显著。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:02:18.450281Z"
+      }
+    },
+    {
+      "pmid": "43084693",
+      "title": "A programmable cell-free biosensor device for on-demand detection of pathogens and antibiotics.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Gao Ziqi",
+        "Lu Ziyi",
+        "Wu Yingke",
+        "Han Licheng",
+        "Xu Yani",
+        "Zhao Sheng",
+        "et al."
+      ],
+      "abstract": "Cell-free systems provide a versatile platform for engineering customizable, gene circuit-based biosensors for decentralized, low-cost molecular diagnostics. Nevertheless, their performance in complex samples is often compromised by matrix interference, necessitating laborious preprocessing that restricts field deployment. Here, we developed a programmable, on-demand, cell-free kit (POCKit) that integrates sample pretreatment with point-of-care detection. The POCKit device comprises a negative pressure storage chamber and a sampling-sensing chamber, which can be connected to a microneedle array or pipette module for sample collection, filtration and target detection via a freeze-dried cell-free molecular reaction network. The POCKit enables detection of Pseudomonas aeruginosa infection in wound exudates, interstitial fluids and artificial sputum within one hour. It also detects tetracycline in food and environmental water, distinguishing tetracycline-spiked samples from negative controls without specialized equipment or tedious preparation. A portable fluorescence imaging box and smartphone application further support real-time signal acquisition and analysis, offering a ready-to-use platform for on-site diagnostics across biomedicine, food safety, and environmental monitoring.",
+      "doi": "10.1126/sciadv.aej1558",
+      "url": "https://doi.org/10.1126/sciadv.aej1558",
+      "pub_date": "2026-Nov-27",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Biosensing Techniques",
+        "Anti-Bacterial Agents",
+        "Pseudomonas aeruginosa",
+        "Humans",
+        "Cell-Free System",
+        "Rapid Diagnostic Tests",
+        "Pseudomonas Infections",
+        "Point-of-Care Systems",
+        "Smartphone"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-11-30T05:12:15.567720Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发了整合采样、前处理、冻干无细胞分子网络与便携检测的可编程通用设备，具有跨场景现场诊断的方法学平台价值，而非单一应用优化。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:02:28.017090Z"
+      }
+    },
+    {
+      "pmid": "43084684",
+      "title": "Tuning microswimmer motility by liposome encapsulation: A membrane clutch enables controlled swimming and cargo transport.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Akiyama Koichiro",
+        "Hamaguchi Sota",
+        "Shiraiwa Hiromasa",
+        "Shiomi Shunsuke",
+        "Kaneko Tomoyuki",
+        "Hayashi Masahito",
+        "et al."
+      ],
+      "abstract": "Inspired by biology's use of vesicles for targeted transport, many studies have propelled liposomes with active matter, creating synthetic systems that can be viewed as microscale biohybrid robots. Nevertheless, the underlying motility mechanisms from a hydrodynamic perspective are often unresolved, and reliable velocity control remains challenging. In the present study, we use our previously introduced biohybrid system termed the chlamylipo, in which the motile alga Chlamydomonas reinhardtii is encapsulated within a giant liposome, as a model system to investigate how liposome encapsulation regulates microswimmer motility under controlled perturbations. From a fluid mechanical perspective, we establish a deformation-velocity expression that incorporates liposome radius, beating frequency, and membrane protrusion. We further show that motility can be reversibly switched by incorporating light-responsive lipids, with the liposome acting as a \"clutch\" that modulates membrane protrusion. To demonstrate its transport function, we further show cargo loading, carrying, and triggered release. These results show that liposome encapsulation can convert a motile microorganism into a controllable carrier, with the membrane acting as a clutch that regulates swimming and, therefore, cargo transport.",
+      "doi": "10.1126/sciadv.aeh2994",
+      "url": "https://doi.org/10.1126/sciadv.aeh2994",
+      "pub_date": "2026-Nov-27",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Liposomes",
+        "Chlamydomonas reinhardtii",
+        "Biological Transport",
+        "Movement"
+      ],
+      "abstract_zh": "受生物学利用囊泡进行靶向运输的启发，许多研究用活性物质推动脂质体，创建了可视为微型生物混合机器人的合成系统。然而，从流体力学角度看，其潜在的运动机制往往尚不明确，可靠的速度控制仍具挑战。在本研究中，我们使用此前提出的名为 chlamylipo（衣藻脂质体）的生物混合系统——其中运动的莱茵衣藻被包裹在巨型脂质体内——作为模型系统，研究在受控扰动下脂质体封装如何调节微型游动体的运动。从流体力学角度，我们建立了包含脂质体半径、拍频和膜突起的形变-速度表达式。我们进一步表明，通过引入光响应脂质，运动可被可逆切换，脂质体充当调节膜突起的“离合器”。为证明其运输功能，我们进一步展示了货物装载、运载和触发释放。这些结果表明，脂质体封装可将运动微生物转化为可控载体，膜作为离合器调节游动，从而调控货物运输。",
+      "key_findings": [
+        "建立形变-速度表达式，纳入脂质体半径、拍频和膜突起，解释运动机制。",
+        "通过光响应脂质实现运动可逆切换，脂质体膜作为“离合器”调节膜突起。",
+        "展示货物装载、运载和触发释放，证明脂质体封装可将运动微生物转化为可控载体。"
+      ],
+      "translated_at": "2026-11-30T05:12:38.638443Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出脂质体膜离合器调控微游泳者运动的新方法，并建立变形-速度流体力学表达式，具有可迁移机制洞察。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:02:34.850403Z"
+      }
+    },
+    {
+      "pmid": "43084677",
+      "title": "Spaceflight reshapes Alzheimer's disease-associated molecular programs in human brain organoids.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Moreira Natalia C S",
+        "Coelho Luisa B V",
+        "Petroski Luiz P",
+        "Almeida Stephanie S",
+        "Gaudio Luiza P M",
+        "Nascimento Livia L",
+        "et al."
+      ],
+      "abstract": "Spaceflight provides a unique environment to study neural responses relevant to neurodegenerative diseases. Here, human cortical organoids derived from induced pluripotent stem cells that carry familial Alzheimer's disease (AD) mutations in APP, PSEN1, and PSEN2 were cultivated at the International Space Station alongside Controls for 40 days. Multiomic profiling, integrating transcriptomics and proteomics, revealed a coordinated shift in neuronal and cellular states during spaceflight. Spaceflight was associated with changes in amyloid-β processing and tau phosphorylation, although the magnitude of these responses varied across genetic backgrounds. Pathway analysis identified increased synaptic and neurotransmission-related signatures, particularly those associated with GABA-releasing and glutamatergic signaling. Integrative analysis further revealed convergent programs involving RNA processing, chromatin organization, cytoskeletal dynamics, and cellular stress responses. Proteomic and multiomic analyses also identified changes in RNA binding proteins, including CIRBP, consistent with altered posttranscriptional regulatory networks under spaceflight conditions. These exploratory findings indicate that spaceflight reshapes neuronal regulation in human brain organoids, revealing coordinated molecular responses relevant to AD biology.",
+      "doi": "10.1126/sciadv.aei3430",
+      "url": "https://doi.org/10.1126/sciadv.aei3430",
+      "pub_date": "2026-Nov-27",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Humans",
+        "Alzheimer Disease",
+        "Organoids",
+        "Brain",
+        "Space Flight",
+        "Proteomics",
+        "Induced Pluripotent Stem Cells",
+        "Multiomics",
+        "Amyloid beta-Peptides",
+        "Neurons"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-11-30T05:13:11.426557Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "利用太空飞行这一独特实验环境揭示AD相关分子程序协调重塑，提供可迁移的神经退行性机制洞察。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:03:09.877584Z"
+      }
+    },
+    {
+      "pmid": "43099928",
+      "title": "Quantifying GPCR - G protein binding affinity in living cells via fluorescence image cumulant analysis.",
+      "journal": "Biophys J",
+      "authors": [
+        "Lemay Téophile",
+        "Namkung Yoon",
+        "Laporte Stéphane A",
+        "Wiseman Paul W"
+      ],
+      "abstract": "Cellular signaling pathways are crucial for cells to be able to respond and adapt to external stimuli and depend on complex networks of finely tuned protein-protein interactions. Much work has been done to map out these pathways, but quantitative information about the strength of each protein complex in situ can be challenging to measure. This is especially true for membrane proteins such as G-protein-coupled receptors (GPCRs) for which in vitro experiments cannot fully replicate cell membrane conditions. To quantify protein-protein interactions in live cells, a Fokker-Planck equation model was developed to extract the dissociation constant (KD) for protein complex binding and dissociation reactions from image cumulant analysis of fluorescence fluctuations. Using two-channel confocal fluorescence microscopy, fluorescently tagged membrane-protein-binding partners are imaged and spatial cumulant analysis is used to count the number of bound and unbound proteins on the membrane. At steady-state conditions, the fluctuations in numbers of bound proteins are fit to a probability distribution and KD is extracted from the fit. This method enables accurate measurement of KD values from computer-generated images based on Gillespie simulations for protein complex number fluctuations. In situ experiments with mScarlet-tagged Gα subunits and mStaygold-tagged GPCRs expressed in HEK293SL cells revealed significant differences in the measured KDs between the Gαq and Gα13 heterotrimeric G proteins to the angiotensin II type 1 receptor, respectively. This fluorescence fluctuation method paired with mathematical model fit provides a new way to measure binding affinities for membrane proteins in live cells.",
+      "doi": "10.1016/j.bpj.2026.11.024",
+      "url": "https://doi.org/10.1016/j.bpj.2026.11.024",
+      "pub_date": "2026-Nov-26",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "核心发现1...",
+        "核心发现2...",
+        "核心发现3..."
+      ],
+      "translated_at": "2026-11-30T05:13:44.535992Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出结合荧光图像累积量分析与Fokker-Planck模型在活细胞中原位测量膜蛋白结合亲和力的新方法，具有可迁移性。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:03:13.515130Z"
+      }
+    },
+    {
+      "pmid": "43099927",
+      "title": "A minimal physical model of adhesion-dependent protrusion explains confined haptotaxis and oscillatory cell migration.",
+      "journal": "Biophys J",
+      "authors": [
+        "Papaganti Jeevan Kumar",
+        "Ron Jonathan E",
+        "Sadhukhan Shubhadeep",
+        "Fortunato Isabela Corina",
+        "Grosser Steffen",
+        "Roy Ushasi",
+        "et al."
+      ],
+      "abstract": "Haptotaxis is the directed migration of cells along gradients of substrate adhesion, and is an important guidance mechanism in biology. Recent experiments on fibronectin-patterned tracks show that cells typically migrate toward higher adhesion, then oscillate around the adhesion maximum, with substantial variability in speed and cell length. To explain these cellular shape and migration dynamics we present a minimal model for confined haptotaxis, built around one key physical ingredient: local adhesion strength directly enhances the recruitment of protrusive actin polymerization activity at the cell edge. This coupling creates a front-rear difference in protrusive activity, biasing the cell towards polarization in the direction of the higher adhesion. Quantitative comparison with experiment shows strong agreement at multiple levels: cell population-level directionality statistics and position-dependent changes in cell length and velocity. At the single-cell level, the model reproduces the full diversity of experimentally observed trajectories, including haptotactic bias and its dependence on adhesion-gradient strength, initial position, length and speed variations, myosin II inhibition, and migration on inverted adhesion gradients. Variability in experimental trajectories and migration speed is explained by differences in intrinsic actin polymerization activity and stochastic fluctuations, accounting for the full spectrum of observed migration patterns. Together, our results identify adhesion-dependent amplification of protrusive activity as a minimal and sufficient physical mechanism for understanding haptotaxis.",
+      "doi": "10.1016/j.bpj.2026.11.019",
+      "url": "https://doi.org/10.1016/j.bpj.2026.11.019",
+      "pub_date": "2026-Nov-26",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "趋触性（haptotaxis）是细胞沿基底粘附梯度进行的定向迁移，是生物学中一种重要的引导机制。近期在纤连蛋白图案化轨道上的实验显示，细胞通常向较高粘附方向迁移，随后在粘附最大值附近振荡，且速度和细胞长度存在显著变异。为解释这些细胞形态与迁移动态，我们提出了一个受限趋触性的最小模型，其核心物理要素是：局部粘附强度直接增强细胞边缘突起性肌动蛋白聚合活性的招募。这种耦合形成前后突起活性差异，使细胞偏向于朝较高粘附方向极化。与实验的定量比较在多个层面高度一致：细胞群体水平的方向性统计，以及细胞长度和速度随位置的变化。在单细胞水平，该模型重现了实验观测到的全部轨迹多样性，包括趋触性偏倚及其对粘附梯度强度、初始位置、长度与速度变化、肌球蛋白II抑制以及反向粘附梯度上迁移的依赖。实验轨迹和迁移速度的变异可由内在肌动蛋白聚合活性的差异与随机波动解释，涵盖了观察到的全部迁移模式。总之，我们的结果表明，粘附依赖的突起活性放大是理解趋触性的一个最小且充分的物理机制。",
+      "key_findings": [
+        "提出以粘附增强突起性肌动蛋白聚合招募为核心的最小模型，解释受限趋触性及振荡迁移。",
+        "模型定量匹配群体方向性统计以及细胞长度、速度随位置变化的实验数据。",
+        "单细胞模型复现多样轨迹，变异由内在肌动蛋白聚合活性与随机波动解释。"
+      ],
+      "translated_at": "2026-11-30T05:14:04.833252Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出粘附依赖突起活性的最小物理模型，为趋触性提供可迁移的机制框架，非纯应用案例。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:03:33.736385Z"
+      }
+    },
+    {
+      "pmid": "43099926",
+      "title": "Regulation and activation of Piezo ion channels through the local cell shape.",
+      "journal": "Biophys J",
+      "authors": [
+        "Ray Avishuman",
+        "Haselwandter Christoph A"
+      ],
+      "abstract": "Piezo proteins are mechanosensitive ion channels that underlie many biologically important mechanosensing processes, including the sensation of touch. Piezo ion channels deform the surrounding lipid bilayer into a membrane footprint. Cryoelectron tomography experiments and physical modeling have shown that, starting from molecular length scales, the shape of Piezo's membrane footprint can be predicted quantitatively through membrane elasticity theory [W. Helfrich, Z. Naturforsch. C 28, 693-703 (1973)]. The shape of Piezo and, consequently, its membrane footprint depend on the conformational state of Piezo, with closed-state Piezo taking a curved shape and open-state Piezo being approximately flat. If Piezo deforms the surrounding lipid membrane differently in different conformational states then, in turn, the local cell shape should affect Piezo's structure and function. We employ here membrane elasticity theory to explore how the local cell shape modifies Piezo's gating properties. We find that the local cell curvature can have a pronounced effect on Piezo's membrane tension-dependent activation and gating sensitivity curves. Furthermore, we find that changes in the local cell curvature may be able to gate Piezo even if the membrane tension stays constant. Our results suggest that the local cell shape can be an important determinant of Piezo activation and that Piezo may not only be able to respond to changes in membrane tension but also to changes in the local cell curvature. More generally, the physical framework developed here provides a simple method for quantifying how a given cell shape couples to protein-induced membrane shape deformations, and how protein conformational states may be affected by changes in the local cell shape.",
+      "doi": "10.1016/j.bpj.2026.11.023",
+      "url": "https://doi.org/10.1016/j.bpj.2026.11.023",
+      "pub_date": "2026-Nov-26",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "Piezo蛋白是机械敏感离子通道，是许多重要机械感知过程（包括触觉）的基础。Piezo离子通道使周围脂质双分子层变形形成膜足迹。冷冻电子断层扫描实验和物理建模表明，从分子长度尺度开始，Piezo膜足迹的形状可以通过膜弹性理论定量预测[W. Helfrich, Z. Naturforsch. C 28, 693-703 (1973)]。Piezo的形状及其膜足迹取决于Piezo的构象状态，关闭态Piezo呈弯曲形状，开放态Piezo近似平坦。如果Piezo在不同构象状态下对周围脂质膜的变形不同，那么局部细胞形状反过来应影响Piezo的结构和功能。我们在此运用膜弹性理论探讨局部细胞形状如何改变Piezo的门控特性。我们发现局部细胞曲率对Piezo的膜张力依赖性激活和门控敏感性曲线有显著影响。此外，我们发现即使膜张力保持不变，局部细胞曲率的变化也可能门控Piezo。我们的结果表明，局部细胞形状可能是Piezo激活的重要决定因素，Piezo可能不仅能响应膜张力的变化，还能响应局部细胞曲率的变化。更一般地，本文建立的物理框架提供了一种简单方法，用于量化给定细胞形状如何与蛋白质诱导的膜形状变形相耦合，以及蛋白质构象状态如何受局部细胞形状变化的影响。",
+      "key_findings": [
+        "局部细胞曲率显著影响Piezo的膜张力依赖性激活和门控敏感性曲线。",
+        "膜张力不变时，局部细胞曲率变化即可门控Piezo通道。",
+        "建立物理框架量化细胞形状与蛋白诱导膜形变及构象状态的耦合。"
+      ],
+      "translated_at": "2026-11-30T05:14:33.222799Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出用膜弹性理论量化局域细胞形状与膜蛋白构象耦合的通用物理框架，具有可迁移的方法学价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:03:40.011594Z"
+      }
+    },
+    {
+      "pmid": "43099117",
+      "title": "Cas12m nuclease activation governed by intact RuvC active site and bipartite ssDNA kink.",
+      "journal": "Nat Chem Biol",
+      "authors": [
+        "Morinaga Hayato",
+        "Omura Satoshi N",
+        "Alfonse Lauren E",
+        "Ornstein Alexa",
+        "Kobayashi Takaaki A",
+        "Onishi Kosuke",
+        "et al."
+      ],
+      "abstract": "The type V-M CRISPR-Cas12m effectors have been characterized as transcriptional silencers that defend bacteria against invading mobile genetic elements through robust DNA binding rather than target DNA cleavage. Here, using Escherichia coli-based negative selection screening, we identified two active Cas12m effectors, UnCas12m3 and UnCas12m4a, which cleave the target DNA in a CRISPR RNA-dependent manner. Cryo-electron microscopy structures of nuclease-active UnCas12m4a and nuclease-inactive TfCas12m3 reveal that Cas12m nuclease activation requires not only an intact RuvC catalytic triad but also a distinctive, bipartite single-stranded DNA kink to cause physical tension around the scissile phosphate. Guided by this mechanistic insight, we rationally restored the nuclease activity of inactive TfCas12m3 and MmCas12m2 through structure-guided engineering. These findings redefine the functional landscape of Cas12m enzymes and establish a framework for developing compact and efficient Cas12m-based genome-editing tools by substituting the structural elements responsible for nuclease catalysis and PAM recognition as separate, exchangeable molecular cassettes.",
+      "doi": "10.1038/s41589-026-02377-w",
+      "url": "https://doi.org/10.1038/s41589-026-02377-w",
+      "pub_date": "2026-Nov-26",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "V-M型CRISPR-Cas12m效应蛋白此前被鉴定为转录沉默因子，通过牢固结合DNA而非切割靶DNA来保护细菌免受移动遗传元件入侵。本研究利用基于大肠杆菌的负筛选，鉴定了两个具有核酸酶活性的Cas12m效应蛋白UnCas12m3和UnCas12m4a，它们以CRISPR RNA依赖的方式切割靶DNA。核酸酶活性的UnCas12m4a与核酸酶失活的TfCas12m3的冷冻电镜结构揭示，Cas12m核酸酶激活不仅需要完整的RuvC催化三联体，还需要一种独特的二分单链DNA扭结，在易断裂磷酸基团周围产生物理张力。基于这一机制认识，我们通过结构引导工程理性恢复了失活的TfCas12m3和MmCas12m2的核酸酶活性。这些发现重新定义了Cas12m酶的功能谱系，并建立了一个框架，通过将负责核酸酶催化和PAM识别的结构元件作为可独立交换的分子模块进行替换，开发紧凑高效的基于Cas12m的基因组编辑工具。",
+      "key_findings": [
+        "鉴定出两个具核酸酶活性的Cas12m效应蛋白，以crRNA依赖方式切割靶DNA。",
+        "冷冻电镜结构揭示Cas12m激活需完整RuvC催化三联体和二分单链DNA扭结。",
+        "通过结构引导工程恢复失活Cas12m核酸酶活性，建立模块化基因组编辑框架。"
+      ],
+      "translated_at": "2026-11-30T05:15:49.733804Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "通过结构机制洞察建立Cas12m工程改造框架，将催化与PAM识别元件模块化替换，具有可迁移的方法学价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:03:46.403241Z"
+      }
+    },
+    {
+      "pmid": "42848910",
+      "title": "Shared patterns of human milk composition link mammary gland function to infant growth.",
+      "journal": "Science",
+      "authors": [
+        "Jauhal April",
+        "Cordazzo-Vargas Bianca",
+        "Sunko Daniel",
+        "Niroula Pratima",
+        "Deng Lishi",
+        "Toe Laeticia Celine",
+        "et al."
+      ],
+      "abstract": "The mammary gland produces nutrient-rich human milk (HM), yet how mammary functional state shapes HM composition and infant outcomes remains poorly understood. We used HM multiomics, including metabolomics, proteomics, micronutrients, macronutrients, and HM oligosaccharides, across 1543 samples from three cohorts, including two randomized trials, as a noninvasive readout of mammary functional state. Trajectory modeling and multiomic integration showed that maternal supplementation improved recovery from early growth faltering and revealed a shared HM compositional axis linking maternal nutrition to infant growth. Machine learning, with Human Protein Atlas-informed proteomics, identified seven HM biomarkers reflecting variation across key mammary domains, indexing milk synthesis, barrier integrity, and immune-repair activity. Elevated valerylcarnitine and low pantothenic acid emerged as metabolic signals linking mammary functional state to infant growth.",
+      "doi": "10.1126/science.aee7240",
+      "url": "https://doi.org/10.1126/science.aee7240",
+      "pub_date": "2026-Nov-26",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Humans",
+        "Milk, Human",
+        "Female",
+        "Mammary Glands, Human",
+        "Infant",
+        "Multiomics",
+        "Proteomics",
+        "Maternal Nutritional Physiological Phenomena",
+        "Child Development",
+        "Pantothenic Acid"
+      ],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "构建母乳多组学整合与机器学习框架，非侵入性解析乳腺功能状态并建立可迁移的母婴营养-生长机制轴",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:03:52.283409Z"
+      }
+    },
+    {
+      "pmid": "43094187",
+      "title": "Interactions with lipid membrane modulate the conformational dynamics and energy landscape of Tumor Necrosis Factor.",
+      "journal": "Biophys J",
+      "authors": [
+        "Khelashvili George",
+        "Kolossváry István",
+        "Sherman Woody",
+        "Trovato Fabio"
+      ],
+      "abstract": "Tumor Necrosis Factor (TNF) is a trimeric cytokine that exists in soluble (sTNF) and membrane-bound (mTNF) forms, both of which regulate immune responses through interactions with their cognate receptors. sTNF has been the subject of extensive biophysical investigations, leading to a prevailing mechanistic model in which a symmetric arrangement of the trimer promotes receptor signaling, whereas asymmetric conformations inhibit this function. In contrast, the structural and energetic landscape of mTNF remains largely under-explored. Here, we combined multi-microsecond unbiased molecular dynamics and Metadynamics-Adaptive Biasing Force simulations to characterize mTNF embedded in a heterogeneous lipid bilayer. We show that in the absence of membrane engagement, the extracellular domain (ECD) dynamically samples multiple asymmetric conformations similar to those observed in sTNF. The association of the ECD with the membrane, mediated primarily by the basic residues R78-R82, R107, R108, R120, and R207, restricts conformational heterogeneity and stabilizes the symmetric state. By quantifying the ECD-membrane interactions, we demonstrate that the symmetric state in the membrane-bound ECD is stabilized over asymmetric conformations to a greater extent than in sTNF. This energetic effect, together with the spatial confinement imposed by the lipid bilayer, may explain the previously observed reduced affinity of certain biologics for mTNF. In conclusion, our work elucidates how the membrane influences the structure, dynamics, and energetics of TNF. These mechanistic insights could guide future efforts to design mTNF-selective inhibitors that account for both membrane constraints and the energetic modulation of the ECD conformational landscape.",
+      "doi": "10.1016/j.bpj.2026.11.022",
+      "url": "https://doi.org/10.1016/j.bpj.2026.11.022",
+      "pub_date": "2026-Nov-25",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "核心发现1：...",
+        "核心发现2：...",
+        "核心发现3：..."
+      ],
+      "translated_at": "2026-11-30T05:17:56.731367Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "利用增强采样模拟揭示脂膜如何调控TNF构象能量景观，提供可迁移的膜-蛋白变构调控机制洞察。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:04:17.752859Z"
+      }
+    },
+    {
+      "pmid": "43086444",
+      "title": "Transcription from megabase-scale heterochromatin generates neural barcodes.",
+      "journal": "Nature",
+      "authors": [
+        "Buckley Alex",
+        "Vetralla Carlo",
+        "Rose Brendan",
+        "Gada Jash",
+        "Servito Gabrielle",
+        "Hafner Antonina",
+        "et al."
+      ],
+      "abstract": "Heterochromatin typically represses genes1,2, yet some genes paradoxically require it for activation3-7. How can the same chromatin environment both silence and promote transcription? Here we address this question by interrogating the clustered protocadherin (Pcdh) locus, where subsets of genes are stochastically expressed while most remain silent8. In neurons, stochastic and combinatorial expression of Pcdh genes generates unique cell-surface barcodes required for self-non-self discrimination and neural circuit assembly8. By combining RNA labelling of Pcdh genes and neurodevelopmental cell types with single-molecule chromatin tracing and stochastic optical reconstruction microscopy, we find that a compact heterochromatin domain containing Pcdh genes forms as these genes become activated during development. Pcdh transcription occurs within the compact domain and reads through downstream genes, and distal enhancers must access the domain to engage target promoters. Genetic perturbations in mice suggest that opposing genome folding forces cooperate to establish Pcdh locus architecture and promote stochastic Pcdh expression. Specifically, while DNA loop extrusion allows enhancers to breach heterochromatin and find target promoters, heterochromatin-driven compartmentalization supports an expanded enhancer-promoter search space. These findings shed light on a process foundational to the development of vertebrate nervous systems and suggest a mechanism for how transcription can occur within seemingly silent chromatin environments.",
+      "doi": "10.1038/s41586-026-11311-y",
+      "url": "https://doi.org/10.1038/s41586-026-11311-y",
+      "pub_date": "2026-Nov-25",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "核心发现1：...",
+        "核心发现2：...",
+        "核心发现3：..."
+      ],
+      "translated_at": "2026-11-30T05:19:37.919807Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "结合单分子染色质示踪与超分辨成像，揭示异染色质内转录激活的普适性折叠机制，具方法学与概念新意",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:04:25.518807Z"
+      }
+    },
+    {
+      "pmid": "43086443",
+      "title": "Structural basis of RNA-guided DNA integration by type I CAST systems.",
+      "journal": "Nature",
+      "authors": [
+        "Finocchio Giada",
+        "Oberli Seraina",
+        "Lampe George D",
+        "Schmitz Michael",
+        "Sternberg Samuel H",
+        "Jinek Martin"
+      ],
+      "abstract": "CRISPR-associated transposases (CASTs) achieve site-specific DNA integration by combining the RNA-guided targeting action of a nuclease-deficient CRISPR-Cas system with the assembly of a Tn7-like transpososome complex1,2. Understanding the detailed mechanisms of this elaborate process is paramount to engineering CAST systems into programmable genetic tools3-6. Type I-F Pseudoalteromonas CAST (PseCAST) shows the highest activity in mammalian cells so far7 and has been adapted extensively through directed evolution8. However, its continued rational engineering requires addressing critical gaps in our understanding of transpososome assembly and activation9. Here we perform structural analyses using cryogenic electron microscopy, validated by DNA transposition assays, to visualize the PseCAST system in a series of functional states that define the stepwise mechanism of RNA-guided DNA integration. The structures of the PseCAST targeting and transposase recruitment complexes revealed that conformational changes in the Cascade-TniQ module, induced by R-loop formation, are associated with target-DNA stabilization and TnsC heptamerization. This, in turn, results in the recruitment of the TnsAB transposase by conserved interactions with the carboxy-terminal tail of TnsB. Finally, the structure of the 1.2 MDa PseCAST transpososome holocomplex revealed allosteric coupling of TnsC-TnsB and TnsB-target-DNA interactions to the conformational remodelling of the TnsB catalytic site, activating donor-DNA integration. Together, these findings establish a unified mechanistic blueprint for RNA-guided DNA integration by type I CASTs and provide a structural framework to guide their engineering for genome-editing applications.",
+      "doi": "10.1038/s41586-026-11196-x",
+      "url": "https://doi.org/10.1038/s41586-026-11196-x",
+      "pub_date": "2026-Nov-25",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-11-30T05:21:13.061713Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示I型CAST RNA引导DNA整合的统一结构机制，提供可迁移的工程化结构框架，具有普适机制洞察价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:04:33.254522Z"
+      }
+    },
+    {
+      "pmid": "43086436",
+      "title": "Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST.",
+      "journal": "Nature",
+      "authors": [
+        "Fatma Shirin",
+        "Dubey Shubham",
+        "Truong Vinh H",
+        "Park Seong Guk",
+        "Wallace Hailey M",
+        "Florez Ariza Alfredo Jose",
+        "et al."
+      ],
+      "abstract": "Precise genomic integration of large DNA cargo remains a central challenge in genome engineering. CRISPR-associated transposases (CASTs)1,2 offer a promising solution by coupling RNA-guided DNA recognition to transposon-mediated integration. Because of their exceptional targeting fidelity, type I-F3 CASTs have been a major research focus1, yet the structural basis of their RNA-guided DNA integration has remained unclear. Here, using cryo-electron microscopy, computational protein design and functional assays, we report the licensing mechanisms that control DNA integration activity of Vibrio cholerae CAST (VchCAST). Structural determination was enabled by zero-shot computational redesign of TnsA, which enhanced integration activity by nearly two orders of magnitude without compromising specificity. The structure of the holo integration complex reveals the conformational licensing events that govern activation of the integration machinery at the on-target site. Multiple components (Cascade-TniQ, TnsC and TnsA-TnsB) undergo conformational changes upon assembly into the holo integration complex, and the catalytically competent state is stabilized only within the full assembly. Comparison with existing CAST integration complex structures reveals conserved architectural features, suggesting a common molecular basis for RNA-guided transposition across CASTs. Our findings establish a general mechanistic framework for RNA-guided DNA integration and demonstrate that protein design is a powerful strategy for engineering highly active CAST systems.",
+      "doi": "10.1038/s41586-026-11287-9",
+      "url": "https://doi.org/10.1038/s41586-026-11287-9",
+      "pub_date": "2026-Nov-25",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "大型DNA货物的精准基因组整合仍是基因组工程的核心挑战。CRISPR相关转座酶（CAST）通过将RNA引导的DNA识别与转座子介导的整合偶联，提供了有前景的解决方案。由于卓越的靶向保真度，I-F3型CAST一直是主要研究焦点，但其RNA引导DNA整合的结构基础仍不清楚。本研究利用冷冻电镜、计算蛋白质设计和功能分析，报道了控制霍乱弧菌CAST（VchCAST）DNA整合活性的许可机制。通过对TnsA进行零样本计算重设计实现了结构解析，该设计在不影响特异性的情况下将整合活性提高了近两个数量级。全整合复合物结构揭示了在靶位点控制整合机器激活的构象许可事件。多个组分（Cascade-TniQ、TnsC和TnsA-TnsB）在组装成全整合复合物时发生构象变化，且具有催化活性的状态仅在完整组装中得以稳定。与现有CAST整合复合物结构的比较揭示了保守的结构特征，表明RNA引导的转座在各类CAST中具有共同的分子基础。本研究建立了RNA引导DNA整合的通用机制框架，并证明蛋白质设计是工程化高活性CAST系统的强大策略。",
+      "key_findings": [
+        "揭示霍乱弧菌CAST通过构象许可事件控制RNA引导DNA整合活性的机制。",
+        "零样本计算重设计TnsA使整合活性提高近两个数量级且不牺牲特异性。",
+        "全整合复合物结构显示多组分构象变化，催化状态仅在完整组装中稳定，保守架构提示共同分子基础。"
+      ],
+      "translated_at": "2026-11-30T05:22:16.629471Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "结合冷冻电镜与计算蛋白设计揭示CAST RNA引导整合的许可机制，提出通用机制框架，并显著提升活性，方法学与机制创新突出。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:04:39.105937Z"
+      }
+    },
+    {
+      "pmid": "43085355",
+      "title": "Tailoring a CRISPR-Cas-based epi-editor for decreased cytotoxicity and enzymatic specificity.",
+      "journal": "Cell Chem Biol",
+      "authors": [
+        "Jiao Ruopu",
+        "Goell Jacob",
+        "Li Jing",
+        "Ma Alex J",
+        "Gong Kevin",
+        "Bedford Guy C",
+        "et al."
+      ],
+      "abstract": "CRISPR-based epi-editors can robustly modulate cellular transcription and chromatin structure, but off-target activity and cytotoxicity limit their utility. Here, we engineer the acyl-CoA binding pocket of the human p300 histone acyltransferase to reduce its cytotoxicity and tune its acylation profile when fused to dCas9. We discover a single amino acid substitution (I1417N) that decreases cytotoxicity related to exogenous p300 overexpression yet preserves dCas9-p300 mediated histone acetylation and gene activation. We find that dCas9-p300 I1417N is less perturbative to the transcriptome and proteome of human cells, and that this behavior is driven by favorable stability kinetics. We also develop a crotonylation-biased dCas9-p300 variant (I1395G) that selectively deposits histone crotonylation and activates transcription from endogenous promoters at levels comparable to wild-type p300. The p300 variants generated here enhance epi-editing capabilities and demonstrate that engineering of catalytic domains can be a powerful strategy for tailoring enzymatic activities and mitigating effector-driven toxicity in epi-editing.",
+      "doi": "10.1016/j.chembiol.2026.11.001",
+      "url": "https://doi.org/10.1016/j.chembiol.2026.11.001",
+      "pub_date": "2026-Nov-25",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-11-30T05:22:51.518359Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "工程化p300催化域获得低毒性和巴豆酰化偏向的dCas9-p300变体，提供可迁移的表观编辑工具改进策略。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:04:44.133670Z"
+      }
+    },
+    {
+      "pmid": "43084596",
+      "title": "A discovery of emergent drivers pipeline uncovers parameter hierarchies in spatiotemporal agent-based tumor models.",
+      "journal": "PLoS Comput Biol",
+      "authors": [
+        "Chiu Po-Hao",
+        "Evarts Jacob I",
+        "Cain Jason Y",
+        "Bagheri Neda"
+      ],
+      "abstract": "Tumor heterogeneity is a confounding factor that stems from individual cell decisions, regulation among diverse cells, and regulation between these cells and the tumor microenvironment. Identifying cellular and microenvironmental factors that drive tumor heterogeneity is critical to effective therapeutic targeting. However, current experimental methods to uncover the drivers of such heterogeneity can obscure the relative contributions of the microenvironment and cell-intrinsic properties. Similarly, standard parameter estimation methods for spatiotemporal models do not rank parameter importance or resolve equifinality, the property by which different parameter combinations yield equivalent emergent behaviors. Here, we introduce a likelihood-free discovery of emergent drivers pipeline to uncover combinations of parameter distributions that lead to observed emergent tissue dynamics and compare parameter-output dependence among equifinal fitted regions. This pipeline couples approximate Bayesian computation with sequential Monte Carlo and distributed random forests to fit target metrics and characterize these associations within spatiotemporal agent-based models. Mutual information analysis compares these dependence profiles among regions. We leverage correlations among the gen-4 particles to reduce the parameter search space via pairwise linear regression substitution and hierarchical clustering-based grouping without degrading fit to emergent target metrics. When applied to breast cancer data, the pipeline identifies separated fitted parameter regions that reproduce similar target metrics and exhibit different parameter-output dependence profiles. These findings identify candidate parameter relationships for direct tests of mechanistic redundancy.",
+      "doi": "10.1371/journal.pcbi.1014995",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014995",
+      "pub_date": "2026-Nov-25",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "肿瘤异质性源于单细胞决策、不同细胞间的调控以及这些细胞与肿瘤微环境之间的调控，是一个混杂因素。识别驱动肿瘤异质性的细胞和微环境因素对于有效治疗靶向至关重要。然而，现有用于揭示此类异质性驱动因素的实验方法可能掩盖微环境与细胞内在特性的相对贡献。类似地，时空模型的标准参数估计方法不对参数重要性进行排序，也无法解决等价性，即不同参数组合产生等效涌现行为的特性。在此，我们引入一种免似然的涌现驱动因素发现流程，以揭示导致观测到的涌现组织动力学的参数分布组合，并比较等价拟合区域之间的参数-输出依赖性。该流程耦合近似贝叶斯计算与序贯蒙特卡洛及分布式随机森林，以拟合目标指标并在基于智能体的时空模型中刻画这些关联。互信息分析比较各区域之间的依赖剖面。我们利用第4代粒子之间的相关性，通过成对线性回归替代和基于层次聚类的分组缩减参数搜索空间，同时不降低对涌现目标指标的拟合。应用于乳腺癌数据时，该流程识别出分离的拟合参数区域，这些区域再现相似的目标指标并呈现不同的参数-输出依赖剖面。这些发现确定了可用于机制冗余直接检验的候选参数关系。",
+      "key_findings": [
+        "开发免似然发现流程，整合ABC-SMC与随机森林，解析时空智能体肿瘤模型参数层级与等价区域。",
+        "利用粒子相关性和层次聚类缩减参数搜索空间，且不降低对涌现目标指标的拟合精度。",
+        "乳腺癌应用识别出分离参数区域，再现相似目标但依赖关系不同，提示机制冗余候选关系。"
+      ],
+      "translated_at": "2026-11-30T05:23:45.798642Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出新的似然自由发现流程，结合ABC-SMC、随机森林与互信息分析辨识涌现驱动因素和参数等价区，具有方法学创新和可迁移性",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:04:48.812401Z"
+      }
+    },
+    {
+      "pmid": "43077473",
+      "title": "Differential vulnerability of stimulus-locked and persistent gamma oscillations: Implications in schizophrenia.",
+      "journal": "PLoS Comput Biol",
+      "authors": [
+        "Chung Daniel W",
+        "Ermentrout G Bard"
+      ],
+      "abstract": "Working memory depends on gamma oscillations generated across sensory and prefrontal cortices. In primary visual cortex (V1), stimulus-locked gamma oscillations encode stimulus information, while in prefrontal cortex (PFC), persistent gamma oscillations maintain this information after the stimulus is removed. In schizophrenia (SZ), gamma power is reduced in both V1 and PFC, consistent with deficits in sensory encoding and working memory maintenance. Both oscillation regimes arise from a canonical microcircuit involving pyramidal neurons (PNs) and parvalbumin-expressing interneurons (PVIs). Yet, whether the two regimes are similarly or differentially vulnerable to synaptic alterations within this circuit in SZ remains unknown. To investigate this question, we used a mean-field model of the PN-PVI circuit, in which the two regimes were distinguished by NMDA conductance values reflecting the difference in GluN2B expression between human PFC and V1. We then assessed three synaptic alterations quantified using molecular and structural proxies in postmortem SZ brains: lower excitatory inputs to PVIs (E→I), lower inhibitory inputs to PNs (I→E), and greater variability in E→I strength. Each alteration produced larger gamma power deficits in the persistent regime than in the stimulus-locked regime. Applied together, these alterations interacted synergistically to reduce gamma power, with the persistent regime exhibiting a more pronounced deficit. Bifurcation analyses revealed that this differential vulnerability arises from a wider margin of oscillatory stability in the stimulus-locked regime, and that reduced I→E strength additionally abolished the bistability required for the persistent regime. These findings predict that a larger magnitude of synaptic alteration is required to disrupt gamma oscillations in V1 than in PFC, consistent with postmortem reports of more severe alterations in V1 in SZ. Together, they establish a differential vulnerability model of cortical gamma oscillations in SZ, in which regional differences in oscillatory stability determine how much synaptic alteration is required to disrupt oscillations with distinct dynamics.",
+      "doi": "10.1371/journal.pcbi.1014374",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014374",
+      "pub_date": "2026-Nov-24",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "核心发现1：...",
+        "核心发现2：...",
+        "核心发现3：..."
+      ],
+      "translated_at": "2026-11-30T05:24:17.540262Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "用计算模型揭示两类gamma振荡对突触改变的差异脆弱性及分岔机制，提出可迁移的稳定性边界解释，具有机制新意。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:04:55.929467Z"
+      }
+    },
+    {
+      "pmid": "43076896",
+      "title": "Selective suppression and biasing of chemokine receptors CCR9 and ACKR4 through targeting CCL25 with de novo miniproteins.",
+      "journal": "Elife",
+      "authors": [
+        "de Boer Bas",
+        "Lamme Thomas D",
+        "Verdwaald Karlijn",
+        "Santamaria Medina Sara",
+        "Németh Csonger G",
+        "Elfrink Elisabeth M",
+        "et al."
+      ],
+      "abstract": "Chemokines and their receptors mediate cell migration and coordinate immune responses, while dysregulation can lead to inflammation. Therapeutic modulation of the chemokine signaling axis has proven difficult. Most drug discovery efforts target the receptors, whereas natural regulatory mechanisms modulate immune responses by directly binding to or modifying the chemokine ligands. Despite this insight, development of effective chemokine-directed modulators has remained elusive. Recent advances in de novo protein design offer an unprecedented opportunity to produce high-affinity binders that efficiently block protein-protein interactions. We implemented a computational workflow leveraging the BindCraft platform to generate miniprotein binders against CCL25, the chemokine ligand for the receptors CCR9 and ACKR4, and implicated in inflammatory bowel diseases. The unbiased development results in several miniproteins designed to block the receptor N-terminus from wrapping the chemokine and preventing productive engagement. Thus, these proteins suppress CCL25-mediated effector coupling and halt MOLT-4 lymphoblast migration. Another class of miniprotein, represented by VUP25111, is predicted to bind CCL25 along the chemokine β1 strand and retained receptor binding. This complex inhibited arrestin recruitment to CCR9, but not to ACKR4, indicating receptor specificity. Additionally, G protein recruitment to CCR9 was unimpeded by VUP25111, suggesting that the miniprotein biased the native agonist towards G proteins. These results demonstrate the effectiveness of differentially targeting CCL25 to suppress CCR9 signaling and new tools to resolve the structural basis of chemokine receptor activation and bias.",
+      "doi": "10.7554/eLife.111190",
+      "url": "https://doi.org/10.7554/eLife.111190",
+      "pub_date": "2026-Nov-24",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Receptors, CCR",
+        "Chemokines, CC",
+        "Humans",
+        "Protein Binding"
+      ],
+      "abstract_zh": "趋化因子及其受体介导细胞迁移并协调免疫应答，而其失调可导致炎症。对趋化因子信号轴进行治疗性调控已被证明困难。大多数药物发现工作以受体为靶点，而天然调控机制通过直接结合或修饰趋化因子配体来调节免疫应答。尽管如此，有效的趋化因子导向调节剂的开发仍难以实现。近年来从头蛋白质设计的进展为生产能高效阻断蛋白质-蛋白质相互作用的高亲和力结合物提供了前所未有的机会。我们实施了一个利用 BindCraft 平台的计算工作流程，生成了针对 CCL25 的微型蛋白结合物；CCL25 是受体 CCR9 和 ACKR4 的趋化因子配体，并涉及炎症性肠病。无偏开发得到了几种微型蛋白，它们被设计用于阻断受体 N 端包裹趋化因子并阻止有效接合。因此，这些蛋白抑制 CCL25 介导的效应器偶联，并阻止 MOLT-4 淋巴母细胞迁移。另一类以 VUP25111 为代表的微型蛋白预计沿趋化因子 β1 链结合 CCL25，并保留受体结合。该复合物抑制 CCR9 的 arrestin 募集，但不抑制 ACKR4 的 arrestin 募集，表明具有受体特异性。此外，VUP25111 未阻碍 CCR9 的 G 蛋白募集，提示该微型蛋白使天然激动剂偏向 G 蛋白。这些结果证明了差异靶向 CCL25 以抑制 CCR9 信号传导的有效性，并提供了解析趋化因子受体激活与偏向性结构基础的新工具。",
+      "key_findings": [
+        "设计靶向CCL25的微型蛋白阻断受体N端结合，抑制CCL25信号及MOLT-4迁移。",
+        "VUP25111结合CCL25 β1链但保留受体结合，选择性抑制CCR9而非ACKR4的arrestin募集。",
+        "VUP25111不阻碍CCR9的G蛋白募集，使激动剂偏向G蛋白通路，为受体偏向性研究提供工具。"
+      ],
+      "translated_at": "2026-11-30T05:24:41.621076Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "利用de novo设计生成CCL25迷你蛋白，实现受体选择性抑制和偏向性调控，提供可迁移的新工具与机制洞察。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:05:27.116155Z"
+      }
+    },
+    {
+      "pmid": "43074594",
+      "title": "Developmental bias explains the evolutionary trend towards simple leaf shapes.",
+      "journal": "Elife",
+      "authors": [
+        "Malone James S",
+        "Martin Nora S",
+        "von der Dunk Samuel H A",
+        "Dávalos Liliana M",
+        "Louis Ard A"
+      ],
+      "abstract": "The relative influence of developmental bias and natural selection on evolutionary outcomes remains a central, unresolved question in evolutionary biology. Here, we combine large-scale phylogenetic trees with herbarium data to confirm that, across the evolutionary history of angiosperms, transitions from complex to simple leaf shapes have occurred at a significantly higher rate than the reverse. To investigate whether this directional trend reflects an underlying developmental bias, we simulate evolutionary transitions by introducing random mutations into a well-established computational model of leaf development. Despite excluding selection, the transition rates produced by the model closely align with those observed in the phylogenetic data. This agreement indicates that a strong developmental bias, reflecting the relative ease with which gene regulatory networks generate simple over complex leaves, has played a major role in shaping the evolution of leaf morphology. Our findings echo recent work showing that similar biases towards simplicity influence the evolution of molecular structures, including RNA secondary structures and protein quaternary assemblies. Together, these results suggest that a developmental bias favouring simplicity may be a widespread and general feature of evolutionary systems.",
+      "doi": "10.7554/eLife.110692",
+      "url": "https://doi.org/10.7554/eLife.110692",
+      "pub_date": "2026-Nov-24",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Plant Leaves",
+        "Phylogeny",
+        "Biological Evolution",
+        "Magnoliopsida",
+        "Selection, Genetic"
+      ],
+      "abstract_zh": "发育偏差与自然选择对进化结果的相对影响仍是进化生物学中一个尚未解决的核心问题。本研究将大规模系统发育树与标本馆数据相结合，证实了在被子植物的整个进化历史中，从复杂叶形向简单叶形的转变速率显著高于反向转变。为探究这一方向性趋势是否反映了潜在的发育偏差，我们通过在成熟的叶片发育计算模型中引入随机突变来模拟进化转变。在排除自然选择的情况下，模型产生的转变速率与系统发育数据中观察到的速率高度一致。这种一致性表明，一种强烈的发育偏差——即基因调控网络更容易产生简单叶而非复杂叶——在叶片形态进化的塑造中发挥了重要作用。我们的发现与近期研究相呼应，这些研究表明类似的偏向简单性的偏差也影响分子结构的进化，包括RNA二级结构和蛋白质四级组装。综上，这些结果提示，偏向简单性的发育偏差可能是进化系统中一个广泛而普遍的特征。",
+      "key_findings": [
+        "被子植物进化中复杂叶形向简单叶形的转变速率显著高于反向转变。",
+        "排除自然选择的叶片发育模型突变结果与实际系统发育数据高度一致，支持发育偏差起主要作用。",
+        "偏向简单性的发育偏差也影响RNA二级结构和蛋白质四级组装，可能是进化系统的普遍特征。"
+      ],
+      "translated_at": "2026-11-30T05:25:28.949104Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "将系统发育数据与发育模型结合，揭示偏向简单性的发育偏倚，具有跨系统可迁移的机制洞察。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:05:36.413338Z"
+      }
+    },
+    {
+      "pmid": "43107797",
+      "title": "Longitudinal transcriptomics and dynamic modeling of candidate regulatory networks associated with vitamin D responses in humans.",
+      "journal": "Nucleic Acids Res",
+      "authors": [
+        "Ghosh Dastidar Ranjini",
+        "Gospodarska Emilia",
+        "Tokarczyk-Malesa Kornelia",
+        "Romaszko Jerzy",
+        "Domínguez-Hüttinger Elisa",
+        "Carlberg Carsten"
+      ],
+      "abstract": "Endocrine signals coordinate transcription, but their regulatory organization in humans remains incompletely understood. We integrated longitudinal peripheral blood mononuclear cell transcriptomics, pharmacokinetic modeling, and a curated gene regulatory network in the single-arm VitDPAS vitamin D3 intervention study. Forty-one participants were sampled at seven time points across three successive supplementation cycles. At a false discovery rate (FDR) < 0.05, 70 genes were differentially expressed after the first bolus; none met this threshold after subsequent boluses. Comparisons with the initial baseline identified 698, 2137, and 2619 differentially expressed genes at days 28, 56, and 84, respectively. Network reduction yielded 11 transcription factor (TF) genes, 99 TF-to-TF regulatory terms, and 18 vitamin D input terms. Hill-type ordinary differential equations were fitted to cohort and responder-group mean expression. Each cycle-specific model contained 373 adjustable parameters calibrated against 11 independent post-bolus mean expression values, yielding possible network realizations rather than uniquely identified kinetic mechanisms. Evaluation used participant resampling, independent-cohort data, and inter-bolus comparisons. Close agreement in absolute expression levels supports further assessment of response changes. This framework generates quantitative hypotheses about vitamin D-associated transcriptional regulation. Predictive and mechanistic utility requires constrained parameter combinations, validation of response changes, and demonstrated improvements over simpler reference models.",
+      "doi": "10.1093/nar/gkag1313",
+      "url": "https://doi.org/10.1093/nar/gkag1313",
+      "pub_date": "2026-Nov-23",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Humans",
+        "Gene Regulatory Networks",
+        "Cholecalciferol",
+        "Transcriptome",
+        "Gene Expression Profiling",
+        "Female",
+        "Transcription Factors",
+        "Leukocytes, Mononuclear",
+        "Male",
+        "Adult"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-11-30T05:27:05.782716Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出整合纵向转录组、药代动力学建模与调控网络ODE拟合的框架，具有方法学与可迁移假设生成价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:05:55.082747Z"
+      }
+    },
+    {
+      "pmid": "43095906",
+      "title": "Androgen stimulation rapidly reorganizes temporal 3D genome and epigenome states to trigger AR-mediated transcription in prostate cancer.",
+      "journal": "Nucleic Acids Res",
+      "authors": [
+        "Campbell Elyssa M",
+        "Laven-Law Geraldine",
+        "Jones Alicia K",
+        "Challis Dayna",
+        "Peters Timothy J",
+        "Smith Grady",
+        "et al."
+      ],
+      "abstract": "Androgen receptor (AR)-mediated transcription drives prostate cancer progression and remains a critical therapeutic target. AR activation by androgens triggers nuclear translocation, DNA binding at AR regulatory elements (AREs), and transcription initiation. This process involves co-factors such as FOXA1, epigenetic modifications, and three-dimensional (3D) chromatin interactions. However, the temporal coordination of these events during AR-mediated transcription remains poorly understood. Using a time-course androgen stimulation model in prostate cancer cells, we first integrated temporal multi-omics data within the MOFA+/MEFISTO framework, which identified three distinct temporal factors underlying AR-mediated transcriptional dynamics, and then used higher-resolution early time-course profiling to further explore the chromatin and transcriptional context of these temporal patterns. Our combined analyses revealed that rapid AR binding at gene promoters, as early as 5 min, is crucial for initiating nascent transcription of AR target genes. We found that H3K27 acetylation at flanking AREs, pre-marked by constitutive FOXA1 binding, occurs prior to AR recruitment. Additionally, androgen stimulation induced a temporal early shift in nascent transcription from MYC to AR target genes, associated with transient disruption of 3D chromatin interactions. Finally, we showed that CRISPR-mediated inhibition of AR-associated chromatin contacts suppresses distal linked target genes, demonstrating that dynamic genome architecture is functionally required for AR-driven transcription. Together these findings uncover the dynamic reorganization of 3D chromatin structure and transcription factor binding post-androgen stimulation, resulting in distinct temporal epigenomic states.",
+      "doi": "10.1093/nar/gkag1197",
+      "url": "https://doi.org/10.1093/nar/gkag1197",
+      "pub_date": "2026-Nov-23",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Humans",
+        "Male",
+        "Prostatic Neoplasms",
+        "Receptors, Androgen",
+        "Hepatocyte Nuclear Factor 3-alpha",
+        "Transcription, Genetic",
+        "Chromatin",
+        "Gene Expression Regulation, Neoplastic",
+        "Histones",
+        "Androgens"
+      ],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null
+    },
+    {
+      "pmid": "43073383",
+      "title": "Mechanistic pathway modeling reveals how IL-10 generates pleiotropic immune responses.",
+      "journal": "Mol Syst Biol",
+      "authors": [
+        "Martí-Baena Quim",
+        "Segura-Morales Carolina",
+        "Garcia-Ojalvo Jordi",
+        "Serrano Luis"
+      ],
+      "abstract": "IL-10 is a key anti-inflammatory cytokine whose activity is impaired in autoimmune diseases. However, IL-10 also promotes inflammation under certain conditions, limiting the efficacy of IL-10-based therapies. Because the principles underlying these opposing effects remain unclear, we developed a mathematical model of the IL-10 signaling pathway to understand how such pleiotropic responses arise. Considering that STAT3 signaling is buffered against changes in IL-10RB receptor affinity, we provide a minimal mechanistic explanation for IL-10 variants with anti-inflammatory or pro-inflammatory biased responses produced by an altered receptor affinity. By linking model-predicted pSTAT1 and pSTAT3 abundances with transcriptomic changes, we identified IL-10-responsive genes regulated at distinct pSTAT thresholds. This could explain how IL-10 elicits distinct downstream responses at different signaling strengths, and suggests that, depending on the required response, the affinity of IL10 for its receptors should not always be enhanced. Overall, our study highlights how modeling can help disentangle IL-10 pleiotropy to support the rational development of more effective IL-10-based therapies.",
+      "doi": "10.1038/s44320-026-00257-y",
+      "url": "https://doi.org/10.1038/s44320-026-00257-y",
+      "pub_date": "2026-Nov-23",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "IL-10是一种关键的抗炎细胞因子，其活性在自身免疫性疾病中受损。然而，在某些条件下IL-10也会促进炎症，限制了基于IL-10疗法的疗效。由于这些相反效应背后的原理尚不清楚，我们建立了IL-10信号通路的数学模型，以理解这种多效性反应如何产生。考虑到STAT3信号对IL-10RB受体亲和力变化具有缓冲作用，我们为受体亲和力改变所产生的抗炎或促炎偏向性IL-10变体提供了一个最小机制解释。通过将模型预测的pSTAT1和pSTAT3丰度与转录组变化联系起来，我们识别出在不同pSTAT阈值下受调控的IL-10响应基因。这可以解释IL-10如何在不同信号强度下引发不同的下游反应，并提示根据所需反应，IL-10对其受体的亲和力并不应总是被增强。总之，我们的研究突显了建模如何帮助厘清IL-10多效性，以支持更有效IL-10疗法的理性开发。",
+      "key_findings": [
+        "STAT3信号对IL-10RB受体亲和力变化具有缓冲作用，可解释IL-10变体的抗炎或促炎偏向反应。",
+        "将pSTAT1与pSTAT3丰度关联转录组，发现IL-10响应基因受不同pSTAT阈值调控。",
+        "不同信号强度引发不同下游反应，提示不应总是增强IL-10与其受体的亲和力。"
+      ],
+      "translated_at": "2026-11-30T05:29:11.991524Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "通过机制建模揭示IL-10多效性由pSTAT阈值调控，提供可迁移的细胞因子信号解释框架，非纯应用导向。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:06:45.308602Z"
+      }
+    },
+    {
+      "pmid": "43073322",
+      "title": "Modular membraneless organelles for compositional and functional control.",
+      "journal": "Nat Chem Biol",
+      "authors": [
+        "Walls Mackenzie T",
+        "Siu Ka-Hei",
+        "Xu Ke",
+        "Tanner Hailey M",
+        "Choi Chang-Hyun",
+        "Brangwynne Clifford P",
+        "et al."
+      ],
+      "abstract": "Living cells organize a variety of processes via compartmentalization into membraneless organelles, known as biomolecular condensates. Given their ubiquitous presence across species and cell types, biomolecular condensates are increasingly considered to offer potential for biotechnological applications. However, native condensates remain difficult to engineer, both owing to their intertwined mechanisms of assembly and compositional control, and potential disruptions to native cellular processes. Here we demonstrate a modular framework for synthetic condensate formation and protein recruitment for functional control. Synthetic condensates are built with oligomerized intrinsically disordered protein regions to drive condensate formation, and interaction domains to independently recruit proteins. The composition of the recruited proteins is captured by an equilibrium binding model that predicts how component expression levels and interaction affinity determine protein recruitment. Finally, the engineered system is utilized to control protein interactions and tune metabolic flux by harnessing the system's compositional tunability.",
+      "doi": "10.1038/s41589-026-02352-5",
+      "url": "https://doi.org/10.1038/s41589-026-02352-5",
+      "pub_date": "2026-Nov-23",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "活细胞通过区室化形成无膜细胞器（即生物分子凝聚体）来组织多种过程。生物分子凝聚体在物种和细胞类型中普遍存在，因此越来越被认为具有生物技术应用潜力。然而，天然凝聚体仍难以工程化，原因在于其组装机制与组成调控相互交织，并且可能干扰天然细胞过程。本文展示了一个模块化框架，用于合成凝聚体的形成和蛋白质招募，以实现功能控制。合成凝聚体由寡聚化的固有无序蛋白区域驱动凝聚体形成，并利用相互作用结构域独立招募蛋白质。招募蛋白的组成可通过平衡结合模型描述，该模型预测组分表达水平和相互作用亲和力如何决定蛋白质招募。最后，利用该系统的组成可调性，工程化系统被用于控制蛋白质相互作用并调节代谢通量。",
+      "key_findings": [
+        "开发模块化合成无膜细胞器框架，利用寡聚化无序蛋白区驱动形成、相互作用域独立招募蛋白。",
+        "建立平衡结合模型，预测组分表达水平和相互作用亲和力如何决定招募蛋白组成。",
+        "利用系统组成可调性控制蛋白质相互作用并调节代谢通量。"
+      ],
+      "translated_at": "2026-11-30T05:29:37.080289Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出模块化合成无膜细胞器框架，解耦凝聚体形成与蛋白招募，建立平衡结合预测模型并演示代谢流调控，方法普适可迁移",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:06:51.434993Z"
+      }
+    },
+    {
+      "pmid": "43073272",
+      "title": "ALKR1275Q expands Schwann cell precursor-like cells during sympathoadrenal commitment, creating a permissive state for neuroblastoma initiation.",
+      "journal": "Nat Commun",
+      "authors": [
+        "Liu Mingzhi",
+        "Polychronopoulos Panagiotis Alkinoos",
+        "Xia Yiming",
+        "Oppelt Ann-Sophie",
+        "Navarro Ana Marin",
+        "Chuang Tzu-Po",
+        "et al."
+      ],
+      "abstract": "Neuroblastoma (NB) arises from neural crest-derived cells of the sympathoadrenal lineage, yet how predisposing genetic lesions influence early human development remains poorly understood. Here, we use patient-derived induced pluripotent stem cell (iPSC) models carrying the familial ALK R1275Q mutation to investigate its role during sympathoadrenal differentiation. We show that ALK R1275Q delays lineage maturation and sustains a proliferative progenitor state characterized by elevated ALK signaling and expansion of a Schwann cell precursor (SCP)-like population. This SCP-like state persists during differentiation and is reduced by ALK inhibition or CRISPR-based mutation correction. Although ALK R1275Q alone is insufficient to drive tumor formation in vivo, it enhances susceptibility to oncogenic transformation in cooperation with MYCN. Together, these findings support a model in which ALK R1275Q reshapes developmental trajectories by maintaining a proliferative SCP-like progenitor state, thereby creating a permissive cellular context for NB initiation.",
+      "doi": "10.1038/s41467-026-79380-1",
+      "url": "https://doi.org/10.1038/s41467-026-79380-1",
+      "pub_date": "2026-Nov-23",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Anaplastic Lymphoma Kinase",
+        "Humans",
+        "Schwann Cells",
+        "Neuroblastoma",
+        "Animals",
+        "Cell Differentiation",
+        "Induced Pluripotent Stem Cells",
+        "N-Myc Proto-Oncogene Protein",
+        "Mice",
+        "Cell Proliferation"
+      ],
+      "abstract_zh": "神经母细胞瘤（NB）起源于神经嵴来源的交感肾上腺谱系细胞，但易感遗传损伤如何影响早期人类发育仍了解甚少。在此，我们使用携带家族性 ALK R1275Q 突变的患者来源诱导多能干细胞（iPSC）模型，研究其在交感肾上腺分化过程中的作用。我们发现 ALK R1275Q 延缓谱系成熟，并维持一种以 ALK 信号升高和施万细胞前体（SCP）样群体扩增为特征的增殖性前体状态。该 SCP 样状态在分化过程中持续存在，并可通过 ALK 抑制或基于 CRISPR 的突变校正而减少。尽管单独的 ALK R1275Q 不足以在体内驱动肿瘤形成，但它与 MYCN 协同增强致癌转化的易感性。总之，这些发现支持一种模型，即 ALK R1275Q 通过维持增殖性 SCP 样前体状态重塑发育轨迹，从而为神经母细胞瘤起始创造容许性细胞环境。",
+      "key_findings": [
+        "ALK R1275Q延缓交感肾上腺谱系成熟，维持增殖性前体状态并扩增SCP样群体。",
+        "该SCP样状态在分化过程中持续，并可通过ALK抑制或基于CRISPR的突变校正而减少。",
+        "ALK R1275Q单独不足以驱动体内成瘤，但与MYCN协同增强致瘤易感性，创造NB起始的容许环境。"
+      ],
+      "translated_at": "2026-11-30T05:31:07.868071Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示ALK突变通过维持SCP样祖细胞状态重塑发育轨迹并创造肿瘤起始允许性环境的机制，具有概念新意与可迁移洞察。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:06:59.738178Z"
+      }
+    },
+    {
+      "pmid": "43072372",
+      "title": "Fate patterns self-organize through the coupling of structures across cell and supracellular levels of organization.",
+      "journal": "Cell",
+      "authors": [
+        "Ko Clint S",
+        "Chen Ruonan",
+        "Magid Nina T",
+        "Courtemanche Katharine",
+        "Miller Pearson W",
+        "Rodrigues Alan R",
+        "et al."
+      ],
+      "abstract": "How patterns of cell state emerge across a tissue field is a fundamental question brought into renewed focus by spatial omics tools that map molecular states onto tissue organization. Here, we investigate how a field of limb progenitor mesenchyme transforms into distinct, adjacent cartilage and soft tissue compartments. We find that mesenchymal tissue fields self-organize their own differentiation through co-constitutive relationships between cell and supracellular structures, which produce cell-extracellular matrix (ECM) or cell-cell-based supracellular cues that canalize cartilage or soft tissue cell fate change, respectively. At the tissue level, bifurcation in intrinsically generated supracellular structures guides the specification of tissue compartment size. We find that Wnt secreted from neighboring epithelial tissue influences mesenchymal cell fate and patterning by functioning as a modulator of cell-supracellular structural coupling. Taken together, our results provide insight into how mesenchymal self-organization interfaces with epithelial signaling to robustly enable a tissue compartmentalization process that initiates the skeleton.",
+      "doi": "10.1016/j.cell.2026.11.003",
+      "url": "https://doi.org/10.1016/j.cell.2026.11.003",
+      "pub_date": "2026-Nov-23",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-11-30T05:31:38.285791Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示细胞-超细胞结构耦合驱动组织自组织区室化的普适机制，具可迁移的概念与理论价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:07:05.920260Z"
+      }
+    },
+    {
+      "pmid": "43070159",
+      "title": "Rapid degradation of six class I HDAC complexes reveals a mixture of unique, cooperative, and antagonistic roles.",
+      "journal": "Nucleic Acids Res",
+      "authors": [
+        "Turnbull Robert E",
+        "Gonchar Oksana",
+        "English David M",
+        "Wright Tom A",
+        "Baker India M",
+        "Sirvydis Kristupas",
+        "et al."
+      ],
+      "abstract": "The class I histone deacetylases (HDACs) 1, 2, and 3 form seven families of distinct large multiprotein complexes that regulate gene expression via deacetylation of lysines in histone tails. The degree of redundancy and functional overlap between complexes and their acute gene targets remain unknown. We used CRISPR/Cas9 to create six cell lines in which individual HDAC complexes were tagged with FKBP12F36V enabling rapid (<1 h), PROTAC-mediated, degradation. RNA sequencing at 6 h reveals that together, the four major complexes (CoREST, NuRD, NCoR/SMRT, and SIN3A) perturbed >50% of expressed genes. More than 60% of these are regulated by a single complex. ChIP-sequencing revealed that >54% of differentially expressed genes are directly regulated by the associated complex. Of genes regulated by more than one complex, approaching 50% are reciprocally regulated such that HDAC complexes act as antagonistic regulators. Homer analysis strongly suggests that the complexes are reliant on different transcription factors. This is the first study to rapidly degrade individual HDAC complexes, and identify and compare their acute gene targets. Together, these results show HDAC complexes regulate specific gene sets with minimal overlap of gene regulation within the same biological system.",
+      "doi": "10.1093/nar/gkag1258",
+      "url": "https://doi.org/10.1093/nar/gkag1258",
+      "pub_date": "2026-Nov-23",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Humans",
+        "Histone Deacetylases",
+        "Histone Deacetylase 1",
+        "Proteolysis",
+        "Gene Expression Regulation",
+        "Sin3 Histone Deacetylase and Corepressor Complex",
+        "Repressor Proteins",
+        "CRISPR-Cas Systems",
+        "Histone Deacetylase 2",
+        "Cell Line"
+      ],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "建立FKBP12F36V标记结合PROTAC快速降解HDAC复合物的实验平台，首次实现单个复合物急性降解并解析直接靶标，具可迁移方法学价值",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:07:14.869359Z"
+      }
+    },
+    {
+      "pmid": "43070158",
+      "title": "Translons upstream of protein-coding regions rather than their products are crucial for proliferation of human cells of distinct origin.",
+      "journal": "Nucleic Acids Res",
+      "authors": [
+        "Shepelev Nikita M",
+        "Razumova Elizaveta A",
+        "Lavrov Aleksandr I",
+        "Kiniry Stephen J",
+        "Makariuk Aleksandr M",
+        "Bibisheva Renata D",
+        "et al."
+      ],
+      "abstract": "Upstream open reading frames (uORFs) are a widespread class of translated regions (translons) occurring in 5' leaders of messenger RNAs. They serve critical roles in post-transcriptional regulation and some are known to encode small proteins and peptideins. Yet it is not known which of these modes of function is more critical for human cells. We conducted a CRISPR-Cas9 mutagenesis screening targeting 969 translated human uORFs across three cell lines of distinct origin. Disruption of 155 uORFs impaired cell proliferation, although these effects were highly cell-type specific, with only six shared across all cell lines. Neither evolutionary conservation, comparative protein-coding potential, nor population mutational constraint distinguished uORF hits. Instead, high-throughput analysis of CRISPR-induced mutations combined with reporter assays demonstrated that proliferation phenotypes arise from altered cis-regulation of coding sequence (CDS) translation. In particular, uORFs located within short 5' leaders were disproportionately sensitive to indels, which frequently changed the uORF-CDS configuration, resulting in altered gene expression. We further identified naturally occurring human variants that are predicted to perturb these uORFs-CDS configurations, potentially contributing to disease phenotypes. Together, these findings identify uORF translation as a pervasive layer of gene-expression control. This study demonstrates that for most uORFs, it is their native translation rather than the activity of their products that is critical for the proliferation of human cells. It also provides a systematic resource for investigating uORF functions.",
+      "doi": "10.1093/nar/gkag1263",
+      "url": "https://doi.org/10.1093/nar/gkag1263",
+      "pub_date": "2026-Nov-23",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Humans",
+        "Cell Proliferation",
+        "Open Reading Frames",
+        "Protein Biosynthesis",
+        "Cell Line",
+        "5' Untranslated Regions",
+        "CRISPR-Cas Systems",
+        "Mutagenesis",
+        "RNA, Messenger"
+      ],
+      "abstract_zh": "上游开放阅读框（uORF）是广泛存在于信使RNA 5'前导序列中的一类翻译区（translons）。它们在转录后调控中发挥关键作用，其中一些已知可编码小蛋白和肽。然而，目前尚不清楚哪种功能模式对人类细胞更为关键。我们对三种不同来源的细胞系中969个翻译的人类uORF进行了CRISPR-Cas9诱变筛选。破坏155个uORF会损害细胞增殖，但这些效应具有高度细胞类型特异性，只有6个在所有细胞系中共同出现。进化保守性、比较蛋白质编码潜力以及群体突变约束均不能区分命中的uORF。相反，对CRISPR诱导突变的高通量分析结合报告基因实验表明，增殖表型源于编码序列（CDS）翻译的顺式调控发生改变。特别是，位于短5'前导序列内的uORF对插入缺失（indels）异常敏感，这些插入缺失经常改变uORF-CDS构型，导致基因表达改变。我们进一步鉴定了天然存在的人类变异，这些变异预计会扰乱这些uORF-CDS构型，并可能导致疾病表型。总之，这些发现将uORF翻译确定为基因表达控制的普遍层面。本研究证明，对大多数uORF而言，其天然翻译而非其产物的活性对人类细胞增殖至关重要。这还为研究uORF功能提供了系统资源。",
+      "key_findings": [
+        "对969个人类uORF进行CRISPR筛选，发现155个uORF破坏影响细胞增殖，且高度细胞类型特异。",
+        "增殖表型源于uORF翻译对下游CDS的顺式调控改变，而非其编码产物功能。",
+        "短5'前导序列中的uORF对插入缺失敏感，天然人类变异可能扰乱uORF-CDS构型并致病。"
+      ],
+      "translated_at": "2026-11-30T05:33:45.015503Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "系统筛选揭示uORF翻译本身而非产物对细胞增殖的关键性，提供可迁移的机制洞察与资源",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:07:23.017437Z"
+      }
+    },
+    {
+      "pmid": "43070157",
+      "title": "AAV-mediated XIST deletion in female human hepatocytes with skewed X-inactivation induces limited reactivation of the X-linked OTC gene in vivo.",
+      "journal": "Nucleic Acids Res",
+      "authors": [
+        "Mandwie Mawj",
+        "Cunningham Sharon C",
+        "Zhu Erhua",
+        "Giles Katherine A",
+        "Ginn Samantha L",
+        "van Dijk Eva B",
+        "et al."
+      ],
+      "abstract": "Reactivation of silenced wild-type alleles on the inactive X chromosome (Xi) offers a promising therapeutic avenue for X-linked disorders affecting females. The long non-coding RNA XIST is central to Xi silencing, yet its complete loss risks chromosome-wide dosage imbalance. To explore reactivation in a translational context, we employed chimeric mouse-human FRG livers repopulated with primary hepatocytes from a female patient with ornithine transcarbamylase (OTC) deficiency exhibiting highly skewed X-inactivation. Adeno-associated virus (AAV)-mediated CRISPR-Cas9 delivery was used to disrupt XIST in vivo to assess effects on chromatin landscape and OTC expression. Despite differential XIST promoter methylation, the Xi remained accessible to CRISPR-Cas9, with editing frequencies comparable to those of the active X chromosome. XIST deletion induced limited reactivation of the wild-type OTC allele and was accompanied by broader epigenetic effects. CUT&RUN profiling distinguished effects of vector delivery and XIST deletion, including global H3K4me3 reduction after AAV transduction, X chromosome-restricted H3K27me3 reduction after XIST deletion, and broader H3K27ac reduction in edited hepatocytes. These findings demonstrate the feasibility of manipulating the human Xi in vivo while revealing distinct Xi-specific and broader chromatin effects. Together, they highlight the need for precise, locus-specific strategies to achieve therapeutic gene reactivation while preserving chromosome-wide epigenetic regulation.",
+      "doi": "10.1093/nar/gkag1237",
+      "url": "https://doi.org/10.1093/nar/gkag1237",
+      "pub_date": "2026-Nov-23",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Humans",
+        "Female",
+        "X Chromosome Inactivation",
+        "Hepatocytes",
+        "RNA, Long Noncoding",
+        "Dependovirus",
+        "Animals",
+        "Ornithine Carbamoyltransferase",
+        "Ornithine Carbamoyltransferase Deficiency Disease",
+        "Mice"
+      ],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "建立体内操控人类Xi的AAV-CRISPR人源化肝模型平台，并用CUT&RUN区分递送与XIST删除的表观效应，具有可迁移方法学价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:07:54.255983Z"
+      }
+    },
+    {
+      "pmid": "43070155",
+      "title": "Reprogramming mRNA localization by targeted RNA-protein interference reveals roles in oncogenesis.",
+      "journal": "Nucleic Acids Res",
+      "authors": [
+        "Mason Devon E",
+        "Bandyopadhyay Diptankar",
+        "Jiwnani Neal",
+        "Meyer Brigitte",
+        "Jimenez Irving Garcia",
+        "Iglesias-Bartolome Ramiro",
+        "et al."
+      ],
+      "abstract": "RNA binding proteins (RBPs) associate with RNAs in intricate ribonucleoprotein complexes and regulate various aspects of RNA life cycle and, by extension, cell functions. Despite their significance, elucidating the functional contributions of specific RNA-RBP binding events, particularly in long-term phenotypic assays, remains challenging. Here, we harness the specificity of CRISPR/dCas13 to interfere with specific RNA-RBP interactions. We apply this methodology to GA-rich mRNA localization elements which recruit the RNA-binding protein CNBP and serve as platforms for the assembly of mRNA trafficking complexes. We show that dCas13/gRNA binds to target transcripts in a highly specific manner and interferes with CNBP recruitment leading to altered target mRNA localization and cell motility, consistent with the function of the targeted mRNAs. We describe optimizations and considerations for the stable implementation of this system. We further use it to show that interfering with the localization of the GA-containing NET1 mRNA reduces cancer cell invasiveness and metastatic lung colonization. These data reveal a potential role for mRNA localization in oncogenic progression and illustrate how this CRISPR-based system can be used for long-term functional investigations of RNA-RBP interactions in vivo.",
+      "doi": "10.1093/nar/gkag1287",
+      "url": "https://doi.org/10.1093/nar/gkag1287",
+      "pub_date": "2026-Nov-23",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "RNA-Binding Proteins",
+        "RNA, Messenger",
+        "Humans",
+        "Carcinogenesis",
+        "RNA Interference",
+        "CRISPR-Cas Systems",
+        "Animals",
+        "Cell Line, Tumor",
+        "Cell Movement"
+      ],
+      "abstract_zh": "RNA结合蛋白（RBPs）与RNA形成复杂的核糖核蛋白复合物，调控RNA生命周期的多个方面，进而影响细胞功能。尽管RBP具有重要意义，但阐明特定RNA-RBP结合事件的功能贡献，尤其是在长期表型分析中，仍然具有挑战性。在此，我们利用CRISPR/dCas13的特异性来干扰特定的RNA-RBP相互作用。我们将该方法应用于富含GA的mRNA定位元件，这些元件招募RNA结合蛋白CNBP，并作为mRNA运输复合物组装的平台。我们表明dCas13/gRNA以高度特异性的方式结合靶转录本，并干扰CNBP的招募，从而改变靶mRNA定位和细胞运动，与靶mRNA的功能一致。我们描述了该系统稳定实施的优化方案和注意事项。我们进一步利用该系统表明，干扰含GA的NET1 mRNA定位可降低癌细胞侵袭性和肺部转移定植。这些数据揭示了mRNA定位在肿瘤进展中的潜在作用，并展示了该基于CRISPR的系统如何用于体内RNA-RBP相互作用的长期功能研究。",
+      "key_findings": [
+        "开发CRISPR/dCas13靶向干扰技术，可特异性阻断RNA-RBP相互作用。",
+        "干扰CNBP与GA富集mRNA定位元件结合，改变靶mRNA定位和细胞运动。",
+        "阻断NET1 mRNA定位可降低癌细胞侵袭和肺转移定植，揭示mRNA定位在肿瘤进展中的作用。"
+      ],
+      "translated_at": "2026-11-30T05:35:57.670590Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发CRISPR/dCas13靶向干扰RNA-RBP互作的新方法，可长期研究mRNA定位功能，具普适迁移性",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-11-30T05:07:58.353191Z"
+      }
+    }
+  ],
+  "pre_llm_filter_total": 31,
+  "llm_filtered_out": 1,
+  "llm_filter_model": "deepseek-v4-pro",
+  "llm_filter_prompt_version": "v1",
+  "llm_filter_policy_version": "2026-05-06",
+  "llm_filter_evaluation_snapshot_id": null,
+  "llm_filter_policy_config": "configs/filter_policy.json",
+  "llm_filtered_at": "2026-11-30T05:07:59.553339Z",
+  "filtered_out_papers": [
+    {
+      "pmid": "43102938",
+      "title": "Melanocortin-responsive arcuate Kiss1 neurons drive BAT thermogenesis through glutamatergic input to the dorsomedial hypothalamus.",
+      "journal": "Sci Adv",
+      "bucket": "mechanism_case",
+      "reason": "具体神经回路案例，虽揭示Kiss1神经元新功能，但使用常规化学生物学工具，无方法学创新，主要价值为特定生物学发现。",
+      "prompt_version": "v1",
+      "policy_version": "2026-05-06"
+    }
+  ],
+  "translated_count": 26
+}
