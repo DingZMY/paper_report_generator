@@ -1,0 +1,2129 @@
+{
+  "week": "2026-W50",
+  "generated_at": "2026-12-07T05:07:14.372285Z",
+  "date_range": {
+    "start": "2026/11/30",
+    "end": "2026/12/07"
+  },
+  "total": 50,
+  "papers": [
+    {
+      "pmid": "43142738",
+      "title": "A Droplet Microfluidic-Based Platform for Enhanced DNA Delivery in Non-Model Organisms.",
+      "journal": "ACS Synth Biol",
+      "authors": [
+        "Stibelman Aaron",
+        "Tran Alyse",
+        "Chappell James",
+        "Shamoo Yousif"
+      ],
+      "abstract": "Expanding genetic engineering beyond model microorganisms is critical to unlocking novel applications in biotechnology, yet the low efficiency of DNA delivery methods, like conjugation, remain a major bottleneck in non-model and environmental microbes. Here, we present an automated, high-throughput droplet microfluidic platform that enhances conjugation by encapsulating donor and recipient microbes in picoliter-scale water-in-oil microdroplets, stabilizing cell-cell contact and DNA transfer. Optimization of incubation time, donor to recipient ratio, and plasmid type yielded over a 100-fold increase in conjugation efficiency compared to conventional methods and enabled delivery of complex DNA libraries in low reaction volumes, demonstrating scalability for pooled plasmid library delivery. We further utilized a synthetic biology circuit for donor removal within microdroplets without antibiotic selection, eliminating the need for host-specific selection markers or engineered auxotrophs. When applied to a soil microbial community, this platform improved community-level conjugation, preserving microbial diversity and enabling the identification of genetically accessible chassis. Collectively, this platform establishes a scalable, generalizable solution for high-throughput DNA delivery in previously inaccessible microbial hosts.",
+      "doi": "10.1021/acssynbio.6c00380",
+      "url": "https://doi.org/10.1021/acssynbio.6c00380",
+      "pub_date": "2026-Dec-05",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "核心发现1...",
+        "核心发现2...",
+        "核心发现3..."
+      ],
+      "translated_at": "2026-12-07T05:16:44.945658Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出液滴微流控高通量DNA递送平台，大幅提升非模式微生物接合效率并去除抗生素筛选，具普适迁移性。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:07:21.016657Z"
+      }
+    },
+    {
+      "pmid": "43142358",
+      "title": "Chimeric Ribosomal RNA Assembly Modules Allow Engineering and Expansion of Ribosome Function.",
+      "journal": "ACS Synth Biol",
+      "authors": [
+        "Krüger Antje",
+        "Watkins Andrew M",
+        "Kim Yejun",
+        "DeFoe Alysse",
+        "Jewett Michael C"
+      ],
+      "abstract": "Engineering the ribosomal RNA (rRNA) sequence is essential for both probing the fundamental mechanisms of protein biosynthesis and expanding the scope of synthetic biology. However, efforts to modify rRNA are often hampered by an incomplete understanding of its complex sequence-function relationships. Here, we use an in vitro ribosome synthesis, assembly, and translation system to investigate whether preserving rRNA secondary structure can guide rRNA engineering. Specifically, we explore the exchange of entire rRNA assembly modules from phylogenetically diverse bacteria into chimeric Escherichia coli ribosomes. We identify several regions, including the 16S rRNA head domain, the 23S rRNA domain V, and helices H37-39, H42-44, and H68-71, that support translation activity when exchanged. Surprisingly, an engineered ribosome containing 230 combined mutations across the 16S and 23S rRNAs retains 65 ± 7% activity as compared to a wild-type ribosome. We further demonstrate the versatility of this structural preservation approach by extending 16S rRNA h44 and 23S rRNA H68 with fluorescent RNA aptamers, successfully integrating new-to-nature functions. We anticipate that this framework will accelerate the study of rRNA sequence-function landscapes and facilitate the evolution of ribosomes with expanded capabilities.",
+      "doi": "10.1021/acssynbio.6c00423",
+      "url": "https://doi.org/10.1021/acssynbio.6c00423",
+      "pub_date": "2026-Dec-05",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "工程化核糖体RNA（rRNA）序列对于探究蛋白质生物合成的基本机制和拓展合成生物学的范围都至关重要。然而，修饰rRNA的努力常常因对其复杂序列-功能关系理解不完整而受阻。在此，我们利用体外核糖体合成、组装和翻译系统，研究保留rRNA二级结构是否能指导rRNA工程化。具体而言，我们探索将来自系统发育多样细菌的完整rRNA组装模块交换到嵌合大肠杆菌核糖体中。我们鉴定出若干区域，包括16S rRNA头部结构域、23S rRNA结构域V以及螺旋H37-39、H42-44和H68-71，在交换后能支持翻译活性。令人惊讶的是，一个在16S和23S rRNA上共携带230个组合突变的工程核糖体，与野生型核糖体相比保留了65 ± 7%的活性。我们进一步展示了这种结构保留方法的多功能性，通过用荧光RNA适配体延伸16S rRNA h44和23S rRNA H68，成功整合了自然界中不存在的新功能。我们预计，该框架将加速rRNA序列-功能景观的研究，并促进具有扩展能力的核糖体的进化。",
+      "key_findings": [
+        "发现16S rRNA头部结构域、23S rRNA结构域V及螺旋H37-39、H42-44、H68-71可在交换后支持翻译。",
+        "含230个16S和23S rRNA组合突变的工程核糖体保留65±7%野生型活性。",
+        "通过结构保留方法，用荧光RNA适配体延伸16S h44和23S H68，成功整合新功能。"
+      ],
+      "translated_at": "2026-12-07T05:17:15.657519Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出基于二级结构保留的嵌合rRNA组装模块策略，可普适指导核糖体工程与功能扩展，方法学创新明确。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:07:27.791281Z"
+      }
+    },
+    {
+      "pmid": "43140275",
+      "title": "H3S10 Phosphorylation Decouples Heterochromatin Protein 1 (HP1) Recognition of K9-Methylated Histone H3 Under Force.",
+      "journal": "Biophys J",
+      "authors": [
+        "Tsukamoto Shingo",
+        "Khavani Mohammad",
+        "Mofrad Mohammad R K"
+      ],
+      "abstract": "Posttranslational modification is a vital cellular mechanism of controlling epigenetic regulation. Heterochromatin Protein 1 (HP1) recognizes the Histone 3 methylated lysine 9 (H3K9me) and maintains heterochromatin formation and gene silencing. H3 Serine 10 phosphorylation (H3S10ph) next to K9me was initially thought of as a \"binary switch\" to dissociate HP1 from H3K9me. However, recent experimental and computational work has questioned the impact of H3S10ph on K9me-HP1 binding. Here, we used equilibrium and steered molecular dynamics simulations to examine how S10ph affects the mechanical response of the interface between H3K9me3 and the aromatic cage of HP1. Without pulling, S10ph induced local structural rearrangements within the aromatic cage interface while the overall short-range nonbonded energy remained largely unchanged. Interestingly, under the tested pulling conditions, S10ph-induced structural rearrangements promoted asynchronous force propagation among aromatic cage residues and disrupted coordinated load transfer across the interface. As a result, the simulated rupture force decreased in both phosphorylated conformations, while effective stiffness was significantly reduced in the shifted conformation. These findings suggest a possible microscopic mechanism for phosphorylation-dependent changes in mechanical resilience and that histone phosphorylation may also regulate epigenetic recognition through nonequilibrium mechanical mechanisms.",
+      "doi": "10.1016/j.bpj.2026.12.003",
+      "url": "https://doi.org/10.1016/j.bpj.2026.12.003",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "翻译后修饰是控制表观遗传调控的重要细胞机制。异染色质蛋白1（HP1）识别组蛋白3第9位甲基化赖氨酸（H3K9me），维持异染色质形成和基因沉默。位于K9me旁的组蛋白3第10位丝氨酸磷酸化（H3S10ph）最初被认为是使HP1从H3K9me上解离的“二元开关”。然而，近期实验和计算研究对H3S10ph影响K9me-HP1结合的作用提出质疑。本研究采用平衡分子动力学和拉伸分子动力学模拟，考察S10ph如何影响H3K9me3与HP1芳香笼之间界面的力学响应。在无拉力条件下，S10ph诱导芳香笼界面内的局部结构重排，而整体短程非键能基本不变。有趣的是，在所测试的拉伸条件下，S10ph诱导的结构重排促进了芳香笼残基间异步的力传播，并破坏了跨界面的协调载荷传递。因此，在两种磷酸化构象中模拟的断裂力均降低，而在移位构象中有效刚度显著降低。这些发现提示磷酸化依赖性力学韧性变化的可能微观机制，并且组蛋白磷酸化也可能通过非平衡力学机制调控表观遗传识别。",
+      "key_findings": [
+        "无拉力时，S10ph诱导HP1芳香笼界面局部结构重排，但整体短程非键能基本不变。",
+        "拉伸下，S10ph促进芳香笼残基异步力传播，破坏跨界面协调载荷传递。",
+        "两种磷酸化构象中断裂力均降低，移位构象有效刚度显著下降，提示磷酸化通过非平衡力学机制调控识别。"
+      ],
+      "translated_at": "2026-12-07T05:17:34.822765Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示组蛋白磷酸化通过非平衡机械力机制调控表观遗传识别，具有可迁移的机制新意。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:07:34.767862Z"
+      }
+    },
+    {
+      "pmid": "43139892",
+      "title": "Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome.",
+      "journal": "Nat Chem Biol",
+      "authors": [
+        "Barin Ersilia",
+        "Darge Nikolai",
+        "Nambiar Deepika R",
+        "Becker Thomas",
+        "Beckmann Roland",
+        "Ordureau Alban",
+        "et al."
+      ],
+      "abstract": "Human ribosomes consist of four ribosomal RNAs (rRNAs) and 80 ribosomal proteins (r-proteins). While the rRNAs catalyze peptide-bond formation, the roles of individual r-proteins in mature ribosomes remain poorly defined because genetic depletion disrupts ribosome biogenesis. Here we develop a targeted proteolysis system to acutely and reversibly remove individual r-proteins. Unlike siRNA knockdown of an r-protein, which alters 29% of the proteome, our approach selectively depletes only the targeted r-protein. Applying this to several r-proteins reveals diverse outcomes; RPL29 removal does not affect ribosome structure or global translation, whereas RPL24 loss impairs subunit joining and activates ribosome biogenesis. Cryo-electron microscopy analysis of Δr-protein ribosomes at 2.93-Å resolution confirms the presence of translationally active ribosomes lacking a single r-protein. The reversible nature of the system also allows for studying r-protein exchange on mature ribosomes. Together, this study provides a framework for dissecting the functions of individual components in macromolecular complexes. A workflow investigates the roles of ribosomal proteins by using CRISPR gene editing followed by rapid targeted proteolysis to produce a ribosome lacking an r-protein. The resulting ribosome is studied using quantitative proteomics, cryo-electron microscopy and tests of translation efficiency and selectivity.",
+      "doi": "10.1038/s41589-026-02405-9",
+      "url": "https://doi.org/10.1038/s41589-026-02405-9",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:19:01.928433Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发可逆靶向蛋白降解系统选择性去除单个核糖体蛋白，提供解析大分子复合物组分功能的新框架，方法可迁移。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:07:45.045818Z"
+      }
+    },
+    {
+      "pmid": "43139810",
+      "title": "Genome-wide analysis reveals deaminase-specific genotoxicity of base editors.",
+      "journal": "Nat Commun",
+      "authors": [
+        "Rhiel Manuel",
+        "Kaufmann Masako M",
+        "Geiger Kerstin",
+        "Wilson Rosemary H C",
+        "Klermund Julia",
+        "Whitehead Melissa",
+        "et al."
+      ],
+      "abstract": "Adenine base editors (ABEs) and cytosine base editors (CBEs) are transformative genome editing tools under clinical evaluation, yet their potential to induce off-target mutagenesis and chromosomal rearrangements remains incompletely understood. Here, we systematically profile widely used base editors across clinically relevant human cell types using CAST-seq, INDUCE-seq and the base editor-adapted INDUCE-seq BE method. We show that base editors can induce DNA double-strand breaks at genomic sites with substantial sequence divergence from the intended target, resulting in deaminase- and cell type-dependent off-target editing and chromosomal translocations. These events are poorly predicted by current in silico tools or by Cas9 nuclease activity using the same guide RNAs. Whereas ABEs primarily induce widespread off-target base substitutions, a hyperactive CBE induces extensive off-target editing and chromosomal translocations at sites containing up to seven mismatches. CBEs with attenuated deaminase domains markedly reduce these genotoxic effects while preserving on-target editing. Mechanistically, our data support a model in which cytosine deamination, incomplete suppression of base excision repair and nickase activity converge to generate double-strand breaks that can drive sequence level mutagenesis as well as chromosomal rearrangements. Our findings reveal underestimated genotoxic risks of hyperactive base editors and provide actionable insights for safer therapeutic applications.",
+      "doi": "10.1038/s41467-026-79558-7",
+      "url": "https://doi.org/10.1038/s41467-026-79558-7",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "腺嘌呤碱基编辑器（ABEs）和胞嘧啶碱基编辑器（CBEs）是正在临床评估中的变革性基因组编辑工具，但其诱导脱靶突变和染色体重排的潜力仍未完全了解。在此，我们使用 CAST-seq、INDUCE-seq 和适用于碱基编辑器的 INDUCE-seq BE 方法，在临床相关人类细胞类型中系统分析了广泛使用的碱基编辑器。我们发现碱基编辑器可在与预期靶标存在显著序列差异的基因组位点诱导 DNA 双链断裂，导致脱氨酶和细胞类型依赖性的脱靶编辑和染色体易位。这些事件难以被现有计算机工具或使用相同向导RNA的 Cas9 核酸酶活性所预测。ABEs 主要诱导广泛的脱靶碱基替换，而一种高活性 CBE 在含有多达七个错配的位点诱导广泛的脱靶编辑和染色体易位。具有减弱脱氨酶结构域的 CBEs 显著降低了这些基因毒性效应，同时保留靶向编辑。机制上，我们的数据支持一个模型：胞嘧啶脱氨、碱基切除修复的不完全抑制和切口酶活性共同作用，产生双链断裂，从而驱动序列水平突变和染色体重排。我们的发现揭示了高活性碱基编辑器被低估的基因毒性风险，并为更安全的治疗应用提供了可操作的见解。",
+      "key_findings": [
+        "碱基编辑器可在与靶标序列差异大的基因组位点诱导DNA双链断裂，导致脱靶编辑和染色体易位。",
+        "高活性胞嘧啶碱基编辑器在最多七个错配位点诱导广泛脱靶编辑和染色体易位，现有工具难以预测。",
+        "减弱脱氨酶结构域的CBE显著降低基因毒性并保留靶向编辑，机制涉及胞嘧啶脱氨、修复抑制与切口酶活性协同。"
+      ],
+      "translated_at": "2026-12-07T05:19:59.282613Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "系统揭示碱基编辑器脱氨酶特异性基因毒性机制，提出可迁移的安全性设计原则，并适配了BE测序方法。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:07:54.942580Z"
+      }
+    },
+    {
+      "pmid": "43139033",
+      "title": "A compendium of influenza virus host-dependency factors revealed by parallel CRISPR screening.",
+      "journal": "Cell",
+      "authors": [
+        "Rao Vishwas N",
+        "Trimarco Joseph D",
+        "Leonard Rebecca A",
+        "Spurrier M Ariel",
+        "Skavicus Samantha",
+        "Beruvides Steven L",
+        "et al."
+      ],
+      "abstract": "Influenza viruses must co-opt host pathways to replicate, yet consensus on which host factors are essential remains elusive due to limited overlap among genome-wide screens. To address this, we conducted nine parallel, whole-genome CRISPR-Cas9 screens with genetically diverse influenza virus strains. This approach identified and validated dozens of previously unreported host factors and, by removing technical variation across screens, enabled us to define each factor's relative requirement across influenza virus strains and/or subtypes. To demonstrate the utility of the validated screening hits, mechanistic studies characterized RPRD1B as an innate immune modulator. Finally, to extend the impact of our findings, we integrated our results with prior influenza CRISPR screening datasets, generating the most comprehensive meta-analysis of both predicted and validated viral host dependencies to date. Together, these findings provide a valuable resource for dissecting influenza replication and pathogenesis and may guide the future development of host-directed antiviral strategies.",
+      "doi": "10.1016/j.cell.2026.11.016",
+      "url": "https://doi.org/10.1016/j.cell.2026.11.016",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "流感病毒必须借助宿主通路进行复制，但由于全基因组筛选结果重叠有限，哪些宿主因子必不可少仍缺乏共识。为此，我们对遗传多样的流感病毒株开展了九项平行全基因组CRISPR-Cas9筛选。该方法鉴定并验证了数十个此前未报道的宿主因子，并通过消除筛选间的技术变异，明确了每个因子在不同流感病毒株和/或亚型间的相对需求。为了证明这些经筛选验证的命中因子的应用价值，机制研究将RPRD1B鉴定为一种先天免疫调节因子。最后，为扩大研究发现的影响，我们将本研究结果与既往流感CRISPR筛选数据集整合，生成了迄今最全面的、涵盖预测与验证的病毒宿主依赖性荟萃分析。这些发现为解析流感病毒复制与致病机制提供了宝贵资源，并有望指导宿主靶向抗病毒策略的未来开发。",
+      "key_findings": [
+        "九项平行全基因组CRISPR筛选鉴定并验证数十个未报道的流感病毒宿主依赖因子。",
+        "消除技术变异后，明确了各宿主因子在不同流感病毒株和亚型间的相对需求。",
+        "机制研究揭示RPRD1B为先天免疫调节因子，并整合生成最全面的宿主依赖性荟萃分析。"
+      ],
+      "translated_at": "2026-12-07T05:20:24.077593Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "并行多毒株全基因组CRISPR筛选并整合现有数据集，解决筛选重叠性差问题，提供可迁移的宿主依赖因子分析策略与资源。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:08:12.976480Z"
+      }
+    },
+    {
+      "pmid": "43138315",
+      "title": "Torque-optimized body morphing enables rapid surface to underwater diving in whirligig beetles.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Sun Yukun",
+        "Palmer Emily",
+        "Xiang Lirong",
+        "Shields Jena",
+        "Quan Aaron",
+        "Jung Sunghwan",
+        "et al."
+      ],
+      "abstract": "Known for their rapid water surface locomotion, whirligig beetles (Gyrinidae) are also fast divers. They can transition from the surface to underwater swimming in under 100 milliseconds. Diving requires them to generate sufficient hydrodynamic torque to break the water surface and reorient the body. However, the mechanism by which whirligigs create the necessary pitch-down torque is unknown. Here, we show that their diving is achieved by bending the abdomen. The inertial hydrodynamic pressure on the flexed abdomen generates the torque necessary for surface breaking and body rotation. The torque is maximized at an abdominal angle of 45°, whereas for effective diving, whirligigs display a preferential abdominal angle of around 28°, closely aligning with the angle that maximizes the torque-to-drag ratio. This abdominal angle is optimized by balancing torque generation with the drag penalty. Our findings inspire a mechanism for surface-to-underwater transition, offering design principles for multimodal robots capable of locomotion across the air-water interface.",
+      "doi": "10.1126/sciadv.aej2284",
+      "url": "https://doi.org/10.1126/sciadv.aej2284",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Animals",
+        "Coleoptera",
+        "Torque",
+        "Diving",
+        "Biomechanical Phenomena",
+        "Hydrodynamics",
+        "Water",
+        "Swimming"
+      ],
+      "abstract_zh": "鼓甲（Gyrinidae）以在水面快速运动而闻名，同时也是快速潜水者；它们能在不到100毫秒内从水面转入水下游泳。潜水需要它们产生足够的水动力力矩来冲破水面并调整身体方向。然而，鼓甲产生必要下俯力矩的机制此前未知。本研究表明，它们通过弯曲腹部实现潜水：弯曲腹部所受的惯性水动力压力产生了破开水面和身体旋转所需的力矩。该力矩在腹部角度为45°时最大，而为了有效潜水，鼓甲表现出约28°的偏好腹部角度，这与使力矩-阻力比最大化的角度高度一致。该腹部角度通过平衡力矩产生与阻力代价而得到优化。我们的发现揭示了一种从水面到水下的转换机制，为能够在空气-水界面运动的多模态机器人提供了设计原理。",
+      "key_findings": [
+        "鼓甲通过弯曲腹部产生惯性水动力压力，获得下俯力矩完成破水和身体旋转。",
+        "力矩在腹部角度45°时最大，但鼓甲偏好约28°，接近力矩-阻力比最大角度。",
+        "该腹部角度通过平衡力矩产生与阻力代价实现优化，为跨水-空界面多模态机器人提供设计原理。"
+      ],
+      "translated_at": "2026-12-07T05:20:50.413985Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示鼓甲通过腹部弯曲产生扭矩的潜水机制，抽象出扭矩-阻力比优化原则，可迁移至跨界面机器人设计。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:08:21.850891Z"
+      }
+    },
+    {
+      "pmid": "43138078",
+      "title": "Multi-nodal regulation of olfactory dishabituation in Drosophila.",
+      "journal": "Elife",
+      "authors": [
+        "Charonitakis Alexandros G",
+        "Pasadaki Sofia",
+        "Georganta Eirini-Maria",
+        "Foka Kyriaki",
+        "Semelidou Ourania",
+        "Skoulakis Efthimios M C"
+      ],
+      "abstract": "Habituation adaptively filters repeated, inconsequential sensory input, while the response to such stimuli re-emerges upon the appearance of novel or salient cues (dishabituation). However, the neural circuits underlying dishabituation remain poorly defined, particularly in the central nervous system. Using Drosophila olfactory habituation to the odorant 3-octanol (OCT), we dissect the circuit basis of intramodal (odor-odor) and cross-modal (footshock-odor) dishabituation. A brief yeast odor puff dishabituates intramodally, whereas footshock dishabituates cross-modally, and neither operates through sensitization. Genetic silencing and optogenetics demonstrate that mushroom body (MB) output drives both forms of dishabituation, with αβ and γ Kenyon cells (KCs) mediating dishabituation, while α'β' KCs mediate habituation. Dopaminergic neurons encode valence, with PAM neurons mediating appetitive, and PPL1 neurons aversive dishabituation, including that triggered by OCT itself. GABAergic neurotransmission from anterior paired lateral (APL) neurons and specific MB output neurons (MBONs) tune the balance between habituation and dishabituation, relaying signals via MBONs to the lateral horn, a proposed decision node. Connectomic analysis reveals inhibitory interactions supporting this balance. Collectively, we reveal a multi-node circuit that dynamically overrides, rather than erases habituation, offering insights into habituation deficits in intellectual disability, autism, and schizophrenia.",
+      "doi": "10.7554/eLife.106322",
+      "url": "https://doi.org/10.7554/eLife.106322",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示果蝇去习惯化的多节点神经回路机制，阐明动态覆盖而非擦除的调控逻辑，具有可迁移的神经计算洞察。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:08:39.700650Z"
+      }
+    },
+    {
+      "pmid": "43136502",
+      "title": "Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations.",
+      "journal": "Elife",
+      "authors": [
+        "Su Jia-Ying",
+        "Li Wei-Ping",
+        "Kim Mijin",
+        "Chang Yu-Chi",
+        "Chiang Hung-Lun",
+        "Wang Yun-Lin",
+        "et al."
+      ],
+      "abstract": "The untranslated regions (UTRs) of mRNAs harbor regulatory elements influencing translation efficiency. Although 3.7% of disease-relevant human mutations occur in UTRs, their exact role in pathogenesis remains unclear. Through metagene analysis, we mapped pathogenic UTR mutations to regions near coding sequences, with a focus on the upstream open reading frame (uORF) initiation site. Subsequently, we utilized massively parallel poly(ribo)some profiling to compare the ribosome associations of 6555 pairs of wild-type and mutant UTR fragments. We identified 46 UTR variants that altered polysome profiles, with enrichment in pathogenic mutations. Both univariate analysis and the elastic net regression model highlighted the significance of motifs of short repeated sequences, including SRSF2-binding sites, as mutation hotspots that lead to aberrant translation. Furthermore, these polysome-shifting mutations exhibited considerable impact on RNA secondary structures, particularly for upstream AUG-containing 5' UTRs. Integrating these features, our model achieved high accuracy (area under the receiver operating characteristic curve [AUROC]>0.8) in predicting polysome-shifting mutations in the test dataset. Additionally, several lines of evidence indicate that changes in uORF usage underlie the translation deficiency arising from these mutations. Illustrating this, we demonstrate that a pathogenic mutation in the interferon regulatory factor 6 (IRF6) 5' UTR suppresses translation of the primary open reading frame by creating a uORF. Remarkably, site-directed ADAR editing of the mutant mRNA rescued this translation deficiency. Overall, our study provides insights into the molecular mechanisms of UTR mutations and their links to clinical impacts through translation defects.",
+      "doi": "10.7554/eLife.98814",
+      "url": "https://doi.org/10.7554/eLife.98814",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:23:48.169770Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发大规模平行多核糖体分析并整合特征模型预测UTR突变翻译缺陷，方法可迁移且有机制洞察。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:08:44.205378Z"
+      }
+    },
+    {
+      "pmid": "43124186",
+      "title": "High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Abdollahramezani Sajjad",
+        "Omo-Lamai Darrell",
+        "Bosman Gerlof P",
+        "Hemmatyar Omid",
+        "Dagli Sahil",
+        "Dolia Varun",
+        "et al."
+      ],
+      "abstract": "Empirical investigation of the quintillion-scale, functionally diverse antibody repertoires that can be generated synthetically or naturally is critical for identifying potential biotherapeutic leads yet remains burdensome. We present high-throughput nanophotonics- and bioprinter-enabled screening (HT-NaBS), a multiplexed assay for large-scale, sample-efficient, and rapid characterization of antibody libraries. Our platform is built upon independently addressable pixelated nanoantennas exhibiting wavelength-scale mode volumes, high-quality factors exceeding 5000, and pattern densities exceeding 1 million sensors per square centimeter. Our custom-built acoustic bioprinter enables individual sensor functionalization via the deposition of picoliter droplets from a library of capture antigens at rates up to 25,000 droplets per second. We detect subtle differentiation in the target binding signature through spatially resolved spectral imaging of hundreds of resonators simultaneously, elucidating antigen-antibody binding kinetic rates, affinity constant, and specificity. We demonstrate HT-NaBS on a panel of antibodies targeting severe acute respiratory syndrome coronavirus 2, influenza A, and influenza B antigens, with a subpicomolar limit of detection within 30 minutes. Furthermore, through epitope binning analysis, we demonstrate the competence and diversity of a library of native antibodies targeting functional epitopes on a priority pathogen (H5N1 bird flu) and on glycosylated therapeutic cetuximab antibodies against epidermal growth factor receptor. With a roadmap to image tens of thousands of sensors simultaneously, this high-throughput, resource-efficient, and label-free platform can rapidly screen for high-affinity and broad epitope coverage, accelerating biotherapeutic discovery and de novo protein design.",
+      "doi": "10.1126/sciadv.ady1529",
+      "url": "https://doi.org/10.1126/sciadv.ady1529",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "High-Throughput Screening Assays",
+        "Humans",
+        "SARS-CoV-2",
+        "COVID-19",
+        "Antibodies, Monoclonal",
+        "ErbB Receptors",
+        "Nanotechnology",
+        "Antibodies"
+      ],
+      "abstract_zh": "对可合成或天然产生、数量达10^18级且功能多样的抗体库进行实证研究，对于发现潜在生物治疗先导物至关重要，但仍十分繁重。我们提出高通量纳米光子学与生物打印赋能筛选（HT-NaBS），这是一种多重检测方法，可大规模、样本高效且快速地表征抗体库。该平台建立在可独立寻址的像素化纳米天线上，具有波长尺度模式体积、超过5000的高品质因子，以及每平方厘米超过100万个传感器的图案密度。我们定制的声学生物打印机能够以高达每秒25,000个液滴的速度，从捕获抗原库中沉积皮升级液滴，实现单个传感器的功能化。我们通过同时对数以百计的谐振器进行空间分辨光谱成像，检测目标结合特征的细微差异，从而阐明抗原-抗体结合动力学速率、亲和力常数和特异性。我们在靶向严重急性呼吸综合征冠状病毒2（SARS-CoV-2）、甲型流感和乙型流感抗原的一组抗体上演示了HT-NaBS，30分钟内实现亚皮摩尔级检测限。此外，通过表位聚类（binning）分析，我们展示了一个天然抗体库的能力和多样性，这些抗体靶向优先病原体（H5N1禽流感）的功能性表位，以及针对表皮生长因子受体（EGFR）的糖基化治疗性西妥昔单抗。随着同时成像数万个传感器的路线图，这一高通量、资源高效且无标记的平台能够快速筛选高亲和力和广泛表位覆盖的抗体，加速生物治疗药物发现和从头蛋白质设计。",
+      "key_findings": [
+        "开发HT-NaBS平台：像素化纳米天线品质因子超5000、密度超百万/平方厘米，结合声学生物打印实现单传感器功能化。",
+        "空间分辨光谱成像可并行读取数百传感器，解析结合动力学、亲和力与特异性；30分钟内对多种病毒抗原达亚皮摩尔检测限。",
+        "表位聚类分析证明抗体库覆盖H5N1和抗EGFR西妥昔单抗功能表位，可扩展至数万传感器，加速抗体发现与蛋白设计。"
+      ],
+      "translated_at": "2026-12-07T05:24:19.273582Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出纳米光子学结合声学生物打印的高通量抗体筛选新平台，具备普适可迁移的方法学能力。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:08:49.796911Z"
+      }
+    },
+    {
+      "pmid": "43124171",
+      "title": "A multimodal, correlative magnetic tweezers-TIRF platform for high-throughput single-molecule interrogations.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Feiz M Sadegh",
+        "Cnossen Jelmer",
+        "Wubulikasimu Yibulayin",
+        "Quack Salina",
+        "Bugea Thomas",
+        "Zupnik Andrei",
+        "et al."
+      ],
+      "abstract": "Single-molecule techniques can resolve biological reactions at unmatched detail, but their low throughput and single-modality readouts have kept them out of data-intensive pipelines such as omics and drug discovery and beyond reach of low-yield biological systems. Here, we introduce a multimodal platform integrating high-throughput magnetic tweezers with ultrawide- and flat-field objective-based total internal reflection fluorescence, enabling simultaneous force, torque, multicolor fluorescence, and temperature-dependent measurements on up to thousands of individual molecules in parallel and in real time. We demonstrate accurate single-molecule Förster resonance energy transfer (smFRET) for prism-based spectral imaging, capture temperature-dependent hairpin folding dynamics at high temporal resolution with smFRET, and use correlative torque-fluorescence measurements to unravel the open-complex formation dynamics during bacterial transcription initiation. By unifying high resolution, throughput, and multimodal readout, this platform enables multidimensional dissection of complex biomolecular reactions with high statistical confidence, unlocking single-molecule biophysics for integration with drug discovery, omics, and cryo-electron microscopy workflows.",
+      "doi": "10.1126/sciadv.aej3544",
+      "url": "https://doi.org/10.1126/sciadv.aej3544",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Fluorescence Resonance Energy Transfer",
+        "Single Molecule Imaging",
+        "Optical Tweezers",
+        "Microscopy, Fluorescence",
+        "High-Throughput Screening Assays"
+      ],
+      "abstract_zh": "单分子技术能够以无与伦比的细节解析生物反应，但其低通量和单一模态读出使其难以进入组学和药物发现等数据密集型流程，也无法用于低产量生物体系。本文引入了一个多模态平台，将高通量磁镊与基于超宽场平场物镜的全内反射荧光相结合，能够并行、实时地对多达数千个单个分子同时进行力、扭矩、多色荧光和温度依赖性测量。我们展示了用于棱镜光谱成像的精确单分子福斯特共振能量转移（smFRET），利用smFRET在高时间分辨率下捕获温度依赖性发夹折叠动态，并使用扭矩-荧光关联测量揭示细菌转录起始过程中开放复合物的形成动态。通过统一高分辨率、高通量和多模态读出，该平台能够以高统计置信度对复杂生物分子反应进行多维解析，使单分子生物物理学能够与药物发现、组学和冷冻电镜工作流程整合。",
+      "key_findings": [
+        "开发多模态平台，整合高通量磁镊与超宽平场物镜全内反射荧光，可并行实时测量数千个单分子。",
+        "实现基于棱镜光谱成像的精确单分子FRET，高时间分辨捕获温度依赖性发夹折叠动态。",
+        "利用扭矩-荧光关联测量揭示细菌转录起始过程中开放复合物形成动力学。"
+      ],
+      "translated_at": "2026-12-07T05:24:47.722446Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发多模态高通量单分子平台，整合磁镊与TIRF，实现力、扭矩、多色荧光并行测量，方法学创新显著。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:08:56.360556Z"
+      }
+    },
+    {
+      "pmid": "43124170",
+      "title": "Formation of biophotonic single gyroid nanostructures in the Parides sesostris butterfly.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Jessop Anna-Lee",
+        "DeMarr Kyle A",
+        "Bykowski Michał",
+        "Williams Abby",
+        "Mauxion Rémi",
+        "McMillan W",
+        "et al."
+      ],
+      "abstract": "Structural color in biological systems arises from nanoscale architectures that control the propagation of light. Among these, triply periodic network-like structures, such as the single gyroid, single diamond, and I-WP structures, generate intense optical responses. Although these nanostructures occur in diverse organisms, the intracellular developmental pathways that give rise to these ordered three-dimensional structures are poorly understood. Here, we show that in vivo hyperspectral microscopy can be used to monitor the formation of gyroid nanostructures in the wing scales of developing Parides sesostris butterfly pupae. By correlating temporally evolving optical reflectance with ultrastructural observations from transmission electron microscopy, we identify distinct stages of nanostructure formation and associated shifts in reflectance and peak wavelength. In addition, we show that a transient membrane-bound gyroid precursor precedes the mature architecture. These results provide direct insight into the dynamic formation of complex photonic nanostructures within cells and demonstrate the potential of hyperspectral microscopy as a tool for elucidating intracellular self-organization in vivo.",
+      "doi": "10.1126/sciadv.aej8717",
+      "url": "https://doi.org/10.1126/sciadv.aej8717",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Animals",
+        "Butterflies",
+        "Nanostructures",
+        "Wings, Animal",
+        "Microscopy, Electron, Transmission"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:25:55.956578Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "利用活体高光谱显微术动态解析细胞内gyroid光子结构形成，提供可迁移的细胞内自组织监测方法",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:09:25.460753Z"
+      }
+    },
+    {
+      "pmid": "43124167",
+      "title": "Modular assembly and repair of biohybrid machines using force-enhanced skeletal muscle actuators.",
+      "journal": "Sci Adv",
+      "authors": [
+        "Yang Humphrey",
+        "Williamson Avery S",
+        "McGee Duncan",
+        "Seok Ji Min",
+        "Ranke Daniel",
+        "Tan Michelle Min Shuen",
+        "et al."
+      ],
+      "abstract": "The goal of muscle-based biohybrid systems is to integrate living muscle with engineered structures to create soft robots, biological models, and regenerative platforms. However, current engineered muscle actuators often lack the strength of natural muscle and are difficult to handle and assemble into complex devices. This study presents a suspended compliant skeleton that enhances muscle maturation by providing tunable resistance, enabling high-stroke self-exercise without external stimulation. Using C2C12 skeletal myoblasts, the resulting actuators achieved 8.1 to 10.4% strain and normalized forces of 0.92 to 1.70 millinewtons per square millimeter, with differences in active stroke and force among selected skeleton stiffness and actuator length conditions. Magnetic interfaces embedded in the compliant skeletons enabled modular assembly into multi-degree of freedom robotic devices including grippers, multijoint arms, and flexure-based positioning stages. These magnetic interfaces also facilitate actuator replacement and repair with minimal perturbation, improving resilience and scalability. Together, these approaches enable engineered muscle to be functionally matured without the need for external mechanical or electrical stimulation and to be modularly assembled into multifunctional, repairable biohybrid machines.",
+      "doi": "10.1126/sciadv.aeg6317",
+      "url": "https://doi.org/10.1126/sciadv.aeg6317",
+      "pub_date": "2026-Dec-04",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Animals",
+        "Muscle, Skeletal",
+        "Robotics",
+        "Mice",
+        "Tissue Engineering",
+        "Myoblasts, Skeletal",
+        "Cell Line",
+        "Biomechanical Phenomena"
+      ],
+      "abstract_zh": "基于肌肉的生物混合系统旨在将活体肌肉与工程结构整合，以构建软体机器人、生物模型和再生平台。然而，现有工程化肌肉致动器常缺乏天然肌肉的力量，且难以操作和组装为复杂设备。本研究提出一种悬浮式柔顺骨架，通过提供可调阻力增强肌肉成熟，无需外部刺激即可实现高行程自锻炼。利用C2C12骨骼肌成肌细胞，所得致动器实现了8.1%至10.4%的应变和0.92至1.70毫牛每平方毫米的归一化力，且主动行程和力在不同骨架刚度与致动器长度条件下存在差异。嵌入柔顺骨架的磁性接口可实现模块化组装，构建多自由度机器人装置，包括夹爪、多关节臂和基于柔性铰链的定位平台。这些磁性接口还有助于以最小扰动进行致动器更换与修复，从而提升弹性和可扩展性。综上，这些方法使工程化肌肉无需外部机械或电刺激即可功能成熟，并可模块化组装为多功能、可修复的生物混合机器。",
+      "key_findings": [
+        "提出悬浮式柔顺骨架，通过可调阻力增强肌肉成熟，实现无外部刺激的高行程自锻炼。",
+        "C2C12致动器实现8.1%至10.4%应变和0.92至1.70 mN/mm²归一化力，受骨架刚度和长度影响。",
+        "磁性接口支持多自由度模块化组装及低扰动更换修复，提高弹性和可扩展性。"
+      ],
+      "translated_at": "2026-12-07T05:26:22.945352Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出顺应骨架与磁性接口实现免外部刺激的肌肉成熟及模块化组装修复，是可迁移的生物混合机器新平台。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:09:29.967355Z"
+      }
+    },
+    {
+      "pmid": "43131462",
+      "title": "Quorum Sensing and Recombinase Based Bifunctional Dynamic Control Network for Improved Chitin Oligosaccharides Production in Bacillus subtilis.",
+      "journal": "ACS Synth Biol",
+      "authors": [
+        "Ling Meixi",
+        "Tian Rongzhen",
+        "Wu Yaokang",
+        "Liu Yanfeng",
+        "Du Guocheng"
+      ],
+      "abstract": "Chitin oligosaccharides (CTOSs) are valuable functional oligosaccharides with broad applications in nutraceuticals and pharmaceuticals. In previous work, we achieved the first de novo synthesis of structurally defined CTOSs in Bacillus subtilis by combinatorial pathway engineering. However, further titer improvement is constrained by strong metabolic competition from endogenous pathways. In this study, we further improved CTOSs titer via dynamic regulation of B. subtilis. Specifically, an autonomous bifunctional dynamic regulation tool was developed in B. subtilis by integrating the Lux quorum sensing (QS) system and recombinase. The Lux QS-mediated upregulation function and the QS- and recombinase-mediated downregulation function were systematically verified and characterized. We applied this dynamic control network to regulate the biosynthesis of CTOSs in B. subtilis and achieved a balance between cell growth and product synthesis. This allowed CTOSs biosynthesis to reach 3 g/L in shake-flask cultures, the highest reported to date for B. subtilis. To our knowledge, this is the first report of the autonomous bifunctional dynamic tool based on QS and recombinase in B. subtilis. The engineering strategy described herein may be useful for the production of other value-added biochemicals, and the versatile recombinase-based DNA manipulation toolbox validated in this study is expected to facilitate future synthetic biology research in B. subtilis.",
+      "doi": "10.1021/acssynbio.6c00722",
+      "url": "https://doi.org/10.1021/acssynbio.6c00722",
+      "pub_date": "2026-Dec-03",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:27:48.293668Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发并验证了基于QS与重组酶的双功能动态调控工具，具有可迁移的方法学价值，而非仅优化特定产物。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:09:34.491559Z"
+      }
+    },
+    {
+      "pmid": "43131354",
+      "title": "Electronic DNA functions in electrochemical transistors.",
+      "journal": "Science",
+      "authors": [
+        "Gao Lin",
+        "Wang Rui",
+        "Cho Yongjoon",
+        "Yao Yao",
+        "Zhang Dayong",
+        "Peng Yujie",
+        "et al."
+      ],
+      "abstract": "DNA sequences offer exceptional density and parallelism for data storage and computation. Inspired by biochemical DNA logic, we report a hardware platform monolithically integrating three-dimensional organic electrochemical transistor (OECT) arrays for electronic DNA (eDNA) base encoding, storage, arithmetic, and cryptography. Two polymeric organic mixed ionic-electronic conductors (OMIECs, gDPP-EDOT and gDPP-g2T) embedded in OECT arrays enable precise binary-to-nucleotide mapping across four eDNA bases, achieving 100% encoding accuracy, reproducible readout, environmental stability, mechanical ductility, and record-high integration density. For secure communication, stochastic OMIEC localizations through Gaussian kernels are formed from trilayer stochastic OECT arrays with high uniformity, ideal Hamming distances, National Institute of Standards and Technology-compliant randomness, and resistance to machine learning attacks. As proof of concept, we demonstrated neural signal compression, encryption, and decryption using eDNA language. This scalable, bioinspired platform establishes a new paradigm for secure information interaction.",
+      "doi": "10.1126/science.aef6372",
+      "url": "https://doi.org/10.1126/science.aef6372",
+      "pub_date": "2026-Dec-03",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Transistors, Electronic",
+        "DNA",
+        "Computers, Molecular",
+        "Data Compression",
+        "Electrochemical Techniques"
+      ],
+      "abstract_zh": "DNA序列在数据存储与计算方面具有极高的密度和并行性。受生化DNA逻辑启发，我们报道了一种单片集成三维有机电化学晶体管（OECT）阵列的硬件平台，用于电子DNA（eDNA）碱基编码、存储、运算与加密。OECT阵列中嵌入的两种聚合物有机混合离子-电子导体（OMIEC，gDPP-EDOT和gDPP-g2T）能够在四个eDNA碱基之间实现精确的二进制到核苷酸映射，达到100%的编码准确率、可重复读取、环境稳定性、机械柔韧性以及创纪录的集成密度。为了安全通信，利用三层随机OECT阵列通过高斯核形成随机OMIEC定位，具有高均匀性、理想的汉明距离、符合美国国家标准与技术研究院（NIST）标准的随机性以及抵御机器学习攻击的能力。作为概念验证，我们展示了利用eDNA语言进行神经信号压缩、加密和解密。这一可扩展的仿生平台为安全信息交互建立了新范式。",
+      "key_findings": [
+        "单片集成三维OECT阵列实现eDNA碱基编码、存储、运算与加密，编码准确率达100%",
+        "随机OECT阵列经高斯核形成随机OMIEC定位，具备NIST合规随机性和抗机器学习攻击能力",
+        "以eDNA语言实现神经信号压缩、加密与解密，建立安全信息交互新范式"
+      ],
+      "translated_at": "2026-12-07T05:28:32.529808Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出基于OECT阵列的电子DNA硬件平台，实现碱基编码、存储与密码学，属于新建模范式。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:09:39.791809Z"
+      }
+    },
+    {
+      "pmid": "43130089",
+      "title": "Coordinated beak-tongue mechanics enable dexterous seed manipulation in songbirds.",
+      "journal": "Elife",
+      "authors": [
+        "Mielke Maja",
+        "Mielke Falk",
+        "Gladman Nicholas W",
+        "Tatulescu Dan A",
+        "Herrel Anthony",
+        "Elemans Coen P H",
+        "et al."
+      ],
+      "abstract": "Dexterous manipulation of objects relies on precise coordination between anatomical elements. In seed-eating birds, seeds are manipulated and dehusked using both the beak and tongue, but the functional roles and coordination of these structures remain unresolved. Here, we quantified the 3D movements of the upper beak, lower beak, tongue, and seed in a hard-biting and a weak-biting songbird species using X-ray Reconstruction of Moving Morphology, and measured contractile properties of their primary jaw muscles. We show that the tongue serves as the main tool for seed rotation, transport, and stabilization. Multi-dimensional, high-frequency movements of the upper and lower beaks reveal that efficient seed processing depends on high mobility of the kinetic avian skull. Strong and weak biters differ in feeding kinematics and jaw muscle speeds, suggesting ecological specialization of cranial mechanics. The complexity, precision, and tight coordination of beak and tongue motions show that the avian cranium rivals the dexterity of the primate hand despite limited degrees of freedom.",
+      "doi": "10.7554/eLife.111607",
+      "url": "https://doi.org/10.7554/eLife.111607",
+      "pub_date": "2026-Dec-03",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Animals",
+        "Beak",
+        "Tongue",
+        "Songbirds",
+        "Biomechanical Phenomena",
+        "Feeding Behavior",
+        "Seeds"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:29:09.485563Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示了鸟喙-舌协调运动与生态特化机制，具有跨物种运动控制与演化启发意义。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:10:08.220475Z"
+      }
+    },
+    {
+      "pmid": "43127906",
+      "title": "Multivalent Surface Search Dynamics Shape Bacteriophage Adsorption Efficiency: A Stochastic Model of Tail Fiber Optimization.",
+      "journal": "Biophys J",
+      "authors": [
+        "Yadav Anjali",
+        "Sneppen Kim",
+        "Mitarai Namiko"
+      ],
+      "abstract": "Phages must locate and bind to bacterial surface receptors to initiate infection. Their tail fiber configuration critically influences this process. We develop a stochastic model describing surface search as a renewal process, incorporating attachment, detachment, and target-finding steps. Using both numerical simulations and analytical calculations, we quantify how tail fiber number, attachment-detachment rates, and geometric constraints impact the mean and the distribution of time to successful adsorption. Notably, the search efficiency shows a nonmonotonic dependence on tail fiber number, governed by a trade-off between binding stability and diffusion-mediated mobility. This optimum shifts depending on the effective bacterial density, target radius, and fiber reach. Short fiber reach imposes severe geometric constraints, reducing mobility at high tail fiber counts and leading to performance degradation. Our findings suggest that phage adsorption strategies are shaped by a balance between anchoring and exploration, with evolutionary implications for tail fiber design and infection efficiency.",
+      "doi": "10.1016/j.bpj.2026.11.2146",
+      "url": "https://doi.org/10.1016/j.bpj.2026.11.2146",
+      "pub_date": "2026-Dec-03",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "噬菌体必须定位并结合细菌表面受体才能启动感染。其尾丝构型对这一过程至关重要。我们建立了一个随机模型，将表面搜索描述为更新过程，纳入附着、解离和靶标发现步骤。通过数值模拟与解析计算，我们量化了尾丝数量、附着-解离速率及几何约束如何影响成功吸附时间的均值与分布。值得注意的是，搜索效率对尾丝数量呈现非单调依赖性，受结合稳定性与扩散介导的移动性之间的权衡控制。该最优值随有效细菌密度、靶标半径和尾丝可达范围而变化。短尾丝可达范围施加了严重的几何约束，在高尾丝数量下降低移动性并导致性能下降。我们的发现表明，噬菌体吸附策略由锚定与探索之间的平衡塑造，对尾丝设计和感染效率具有进化意义。",
+      "key_findings": [
+        "建立随机更新过程模型，量化尾丝数量、附着-解离速率和几何约束对吸附时间的影响。",
+        "搜索效率对尾丝数量呈非单调依赖，由结合稳定性与扩散移动性的权衡决定。",
+        "短尾丝可达范围限制移动性，高尾丝数导致性能退化，揭示锚定与探索的进化平衡。"
+      ],
+      "translated_at": "2026-12-07T05:29:42.074772Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出多价表面搜索的随机模型与解析计算框架，揭示锚定-探索权衡机制，具有可迁移的方法学与演化洞察。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:10:26.550915Z"
+      }
+    },
+    {
+      "pmid": "43127054",
+      "title": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo.",
+      "journal": "Nature",
+      "authors": [
+        "Lee Wei Ting C",
+        "Warshaw Gregg",
+        "Jin Huan",
+        "Zheng Haizi",
+        "Zhang Liang",
+        "Tareen Ammar",
+        "et al."
+      ],
+      "abstract": "Homology-directed repair (HDR) in terminally differentiated somatic cells remains highly inefficient. This limitation represents a persistent barrier to precise genome engineering for the treatment of genetic diseases1-3. Here we present an HDR booster that comprises a transiently expressed dual-component system that recruits the resection-promoting CtIP protein4 to CRISPR cut sites. Simultaneously, the system inhibits the HDR antagonist 53BP1 (ref. 5). Combined, these activities promote repair of double-strand breaks (DSBs) via HDR. In vitro, the HDR booster achieved precise gene insertion and an approximate 20-fold increase in marker-free biallelic knock-ins in human induced pluripotent stem cells. In vivo, delivery of the HDR booster via lipid nanoparticles combined with an adeno-associated virus serotype 8 (AAV8) donor template led to human coagulation factor IX (HsF9) expression in around 30% of quiescent hepatocytes. HDR accounted for about 10% of total editing outcomes at the MmAlb locus, with no detectable increase in genotoxicity. In an adult mouse model of haemophilia B, the HDR booster, coupled with the HsF9PADUA (ref. 6) donor template, induced functional restoration of coagulation activity at an AAV dose around 60-fold lower than non-homologous end-joining-based approaches7,8. This method offers a potential path to mitigate high-dose AAV toxicity, a substantial obstacle to gene therapy9. Together, these results establish the HDR booster as a versatile strategy for precise somatic genome engineering, demonstrated here in the liver, mitigating the cell cycle constraints that have intrinsically limited HDR to dividing cells1-3.",
+      "doi": "10.1038/s41586-026-11360-3",
+      "url": "https://doi.org/10.1038/s41586-026-11360-3",
+      "pub_date": "2026-Dec-02",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:30:14.613844Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出HDR booster双组分系统，突破终末分化体细胞HDR效率瓶颈，具有普适性方法学价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:10:30.152027Z"
+      }
+    },
+    {
+      "pmid": "43127053",
+      "title": "Autonomous liquid-cell electron tomography for 4D nanoparticle reactions.",
+      "journal": "Nature",
+      "authors": [
+        "Lyu Zhiheng",
+        "Yao Lehan",
+        "Bassani Carlos L",
+        "Wang Xingzhi",
+        "Lee Junseo",
+        "Mandal Sohini",
+        "et al."
+      ],
+      "abstract": "Many dynamic processes in chemistry, physics and biology proceed through nanometre-scale structural transformations, yet directly observing these pathways in three-dimensional (3D) space and time remains challenging1-6. Here we present autonomous liquid-cell electron tomography (AutoLCET), which combines closed-loop acquisition with liquid-cell transmission electron microscopy (TEM)7 and electron tomography8 to generate four-dimensional (4D) datasets of nanoparticle (NP) transformations at subnanometre voxel resolution. Using these reconstructions, we compute maps of evolving local etching rates and surface geometry. The resulting trajectories are coupled to rejection-free kinetic Monte Carlo (KMC) simulations to track atom-by-atom reshaping in NPs spanning tens to hundreds of nanometres and containing more than 30 million atoms under oxidative conditions. This experiment-simulation integration links stochastic site exposure, element-dependent energetics as well as curvature-dependent and facet-dependent reactivity to asymmetric shape evolution and hollowing pathways. Demonstrations on bimetallic core-shell, semiconductor and chiral NPs establish AutoLCET as a general framework for resolving nanoscale transformation mechanisms and connecting structural dynamics to the energetic and kinetic origins of heterogeneous reactivity.",
+      "doi": "10.1038/s41586-026-11291-z",
+      "url": "https://doi.org/10.1038/s41586-026-11291-z",
+      "pub_date": "2026-Dec-02",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:31:17.517748Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出AutoLCET自主液电池电子断层扫描新框架，实现4D纳米尺度动态观测并与KMC模拟整合，具有普适方法学价值",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:10:34.698227Z"
+      }
+    },
+    {
+      "pmid": "43127048",
+      "title": "Condensate dynamics drive adaptive METTL3 inhibitor resistance.",
+      "journal": "Nature",
+      "authors": [
+        "Yang Xuejing",
+        "Eleftheriou Maria",
+        "Yankova Eliza",
+        "Wakiro Isaac",
+        "Nelson Theodore M",
+        "Murakami Shino",
+        "et al."
+      ],
+      "abstract": "The RNA methyltransferase METTL3 installs N6-methyladenosine (m6A) on mRNA1,2 and is an emerging therapeutic target in cancer3-9. However, how cells fundamentally and dynamically respond to disruption of the m6A RNA methylation machinery and what drives resistance to the catalytic inhibition of METTL310,11 remains unclear. Here, using genome-wide CRISPR sensitization and resistance screens, we identify the nuclear m6A reader YTHDC1 as a key determinant of METTL3 inhibitor response. YTHDC1 loss markedly sensitizes cancer cells to METTL3 inhibition, whereas its overexpression confers resistance. Catalytic blockade of METTL3 reduces the biophysical dynamics of YTHDC1 condensates in sensitive cancer models and patient samples, whereas healthy human blood cells retain dynamic condensates and intrinsically resistant cancers remain static. Integrated direct RNA nanopore m6A mapping, individual-nucleotide-resolution ultraviolet cross-linking and immunoprecipitation (iCLIP) and quantitative proteomics reveal residual m6A, enhanced YTHDC1 binding on transcripts and YTHDC1-driven restoration of METTL3, MYC and BCL2 programs in response to METTL3 inhibition. Therapeutically, co-targeting with a newly developed YTHDC1 inhibitor or the clinically approved BCL2 inhibitor venetoclax synergistically enhances METTL3-inhibitor efficacy in vitro and in vivo in clinically relevant models. Together, these findings identify an adaptive reorganization of the m6A machinery. The YTHDC1 pathway and its condensate state act as candidate biomarkers and enhancers of therapeutic efficacy in METTL3-targeted cancers.",
+      "doi": "10.1038/s41586-026-11357-y",
+      "url": "https://doi.org/10.1038/s41586-026-11357-y",
+      "pub_date": "2026-Dec-02",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:32:18.624889Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示凝聚体动力学驱动METTL3抑制剂适应性耐药的普适机制，结合CRISPR筛选与多组学，具有明显概念新意和可迁移性。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:10:52.057533Z"
+      }
+    },
+    {
+      "pmid": "43127041",
+      "title": "Dopamine reward transients calibrate movement timing via next-trial updates.",
+      "journal": "Nature",
+      "authors": [
+        "Hamilos Allison E",
+        "Wijsman Isabella C",
+        "Ding Qinxin",
+        "Assawaphadungsit Pichamon",
+        "Ozcan Zeynep",
+        "Norri Elias",
+        "et al."
+      ],
+      "abstract": "Dopamine neurons have seemingly distinct roles in reinforcement1-3, motivation4,5 and movement6,7, and dopamine-modulating therapies relieve symptoms across a puzzling spectrum of neurological and psychiatric symptoms8. Yet, the relationship among these roles is unclear. Here we show that the tripartite functions of dopamine in mice are causally linked by a process in which phasic striatal dopamine rapidly and persistently recalibrates the propensity to move, a measure of vigour. Using a self-timed movement task, we found that single exposures to dopamine-reward transients (both endogenous and exogenously induced) exerted next-trial updates to movement timing in an unexpected manner. Rather than reinforce specific movement times, dopamine transients quantitatively changed movement timing on the next trial, 10-60 s later, with larger transients leading to earlier movements (and smaller to later), consistent with a stochastic search process that calibrates the frequency of movement. Both abrupt and gradual changes in external and internal contingencies-such as timing criterion, reward content and satiety state-caused changes in the amplitude of dopamine transients that causally altered movement timing. The rapidity and bidirectionality of the next-trial effects are difficult to reconcile with gradual synaptic plasticity, and instead point to more flexible cellular mechanisms, such as dopamine-dependent modulation of neuronal excitability. Our findings shed light on how natural reinforcement, as well as dopamine-related disorders such as Parkinson's disease, could affect behavioural vigour.",
+      "doi": "10.1038/s41586-026-11286-w",
+      "url": "https://doi.org/10.1038/s41586-026-11286-w",
+      "pub_date": "2026-Dec-02",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "多巴胺神经元在强化、动机和运动中看似具有不同的作用，而调节多巴胺的疗法可缓解一系列令人费解的神经和精神症状。然而，这些作用之间的关系尚不清楚。本研究表明，小鼠中多巴胺的三重功能通过一个过程因果相连：相位性纹状体多巴胺快速且持续地重新校准运动倾向，这是一种活力指标。利用自主计时运动任务，我们发现单次暴露于多巴胺奖赏瞬变（无论是内源性还是外源性诱导）会以出乎意料的方式对下一次试验的运动计时产生更新。多巴胺瞬变并非强化特定的运动时间，而是在10-60秒后的下一次试验中定量改变运动计时：较大的瞬变导致更早的运动，较小的瞬变导致更晚的运动，这与校准运动频率的随机搜索过程一致。外部和内部偶联条件的突然和渐进变化——如计时标准、奖赏内容和饱足状态——都会改变多巴胺瞬变的幅度，从而因果性地改变运动计时。下一次试验效应的快速性和双向性难以用渐进性突触可塑性来解释，而指向更灵活的细胞机制，例如依赖多巴胺的神经元兴奋性调节。我们的发现揭示了自然强化以及帕金森病等多巴胺相关疾病如何影响行为活力。",
+      "key_findings": [
+        "相位性纹状体多巴胺通过快速且持续地重新校准运动倾向，将强化、动机和运动功能因果联系起来。",
+        "单次多巴胺奖赏瞬变可在10-60秒后的下一试次定量改变运动计时：瞬变越大运动越早，越小越晚。",
+        "这种快速且双向的效应难以用渐进突触可塑性解释，提示依赖多巴胺调节神经元兴奋性等更灵活的细胞机制。"
+      ],
+      "translated_at": "2026-12-07T05:32:38.211637Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示多巴胺瞬变通过快速双向调节运动倾向的机制，具有跨行为与疾病的可迁移概念新意。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:10:56.908034Z"
+      }
+    },
+    {
+      "pmid": "43127040",
+      "title": "A general framework for modelling realistic protein evolution in time.",
+      "journal": "Nature",
+      "authors": [
+        "Koehl Antoine",
+        "Prillo Sebastian",
+        "Cao Yufan",
+        "Liu Matthew",
+        "Xiong Junhao",
+        "Weng Lillian",
+        "et al."
+      ],
+      "abstract": "Models of protein evolution are foundational to biology, underpinning essential techniques such as phylogenetic tree inference1-3, ancestral sequence reconstruction4, multiple sequence alignment5, variant effect prediction6 and protein design7. Historically, for computational tractability, these models have relied on the simplifying-but biologically unrealistic-assumption that sites in a given protein evolve independently of each other. A crucial test of any evolutionary model is its ability to simulate realistic evolutionary trajectories, but the independent-sites assumption leads to simulations that poorly reflect the complexity of natural protein evolution. Here we introduce PEINT (protein evolution in time)-a flexible and generalizable deep learning framework for modelling how the entire protein sequence evolves over time while incorporating complex interactions between sites. This framework enables learning realistic patterns of constrained evolutionary transitions directly from millions of protein sequences spanning diverse fold families. Furthermore, unlike classical models that require pre-aligned sequences, PEINT learns indel dynamics directly from raw, unaligned sequences, thereby eliminating potential biases from alignment errors that can lead to incorrect inference of evolutionary patterns. By capturing higher-order epistatic interactions and modelling insertion-deletion processes that classical models typically ignore, PEINT accurately reproduces key signatures of natural evolution, including conservation patterns and family-specific dynamics. When simulating evolution along phylogenetic trees, PEINT generates sequences that preserve protein function, which we validate through experimental characterization of simulated carbonic anhydrase variants that retain enzymatic activity. PEINT thus enables realistic simulation of protein evolution that explores new sequence space while respecting structural and functional constraints. This evolution-informed generative modelling framework offers a powerful new tool for advancing both phylogenetic inference and protein engineering.",
+      "doi": "10.1038/s41586-026-11370-1",
+      "url": "https://doi.org/10.1038/s41586-026-11370-1",
+      "pub_date": "2026-Dec-02",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:33:10.777795Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出PEINT深度生成框架，建模整条蛋白序列随时间的演化及位点间相互作用，是可迁移的新方法学工具。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:11:00.699495Z"
+      }
+    },
+    {
+      "pmid": "43127038",
+      "title": "A cortical basis for perception of internal gut sensations.",
+      "journal": "Nature",
+      "authors": [
+        "Rafael Omer",
+        "Shtiglitz Stav",
+        "Miller Juliet",
+        "Prilutski Yael",
+        "Talpir Itay",
+        "Lavi Ayal",
+        "et al."
+      ],
+      "abstract": "Interoception, the sensing of internal bodily signals, is essential for brain-body interactions and shapes emotion, cognition and behaviour1-5. Subconscious internal signals, including heartbeats or stomach fullness, can rise to conscious awareness, and this process can improve with practice. Disrupted interoception is emerging as a common deficit in diverse psychiatric disorders2,6,7. Nevertheless, we still lack a fundamental understanding of the neurobiological basis of perception and conscious reporting of internal sensations. Here we combine genetic access to specific interoceptive primary afferents with non-invasive optogenetics in mice to establish a quantitative framework for studying internal perception. Specifically, we develop a behavioural task in which mice report detecting non-invasive optogenetic activation of vagal mechanosensory neurons, establishing interoceptive psychophysics. We combine this approach with cellular-resolution imaging and manipulations to reveal the neuronal basis for perception of these internal sensations in the interoceptive insular cortex. While representations of sensory stimuli were consistently observed in insular cortex across different tasks, perceptual reports were encoded only during a more difficult psychophysics task, and not during simple detection. Accordingly, manipulations of insular cortex activity revealed that, although it is generally required for behavioural reports of internal signals, it has an additional role in supporting perception under conditions of uncertainty. These findings reveal a neural basis for perception of internal sensations and provide a blueprint for future quantitative exploration of other interoceptive modalities.",
+      "doi": "10.1038/s41586-026-11340-7",
+      "url": "https://doi.org/10.1038/s41586-026-11340-7",
+      "pub_date": "2026-Dec-02",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:34:17.439060Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "建立非侵入光遗传学激活迷走机械感觉神经元结合行为心理物理学与成像操控的新框架，可迁移至其他内感受模态。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:11:08.527528Z"
+      }
+    },
+    {
+      "pmid": "43126904",
+      "title": "In vivo modulation of network activity drives the nanoscale reorganisation of axo-axonic synapses at the axon initial segment.",
+      "journal": "Nat Commun",
+      "authors": [
+        "Compans B",
+        "Mastrolia V",
+        "Lenherr C",
+        "Jackson R E",
+        "Burrone J"
+      ],
+      "abstract": "Chemical synapses are organised into sub-synaptic domains (SSDs), but little is known about these nanoscale molecular arrangements in vivo. Here, we used direct Stochastic Optical Reconstruction Microscopy in tissue sections of male and female mouse somatosensory cortex to examine the nanoscale arrangement of gephyrin, the principal scaffolding protein at inhibitory postsynaptic sites, in layer 2/3 pyramidal neurons. We show that gephyrin assembles into discrete SSDs in intact tissue. These domains display synapse-specific properties, with distinct nanoscale patterns in axo-axonic synapses formed by chandelier cells along the axon initial segment (AIS), compared to axo-dendritic synapses in the distal dendritic tuft, preferentially innervated by somatostatin interneurons. Elevating cortical network activity in vivo with chemogenetic stimulation led to a pronounced reduction in SSD volume at axo-axonic, but not axo-dendritic, synapses. These structural modifications resulted in a functional weakening of chandelier cell synapses, but not of somatostatin interneuron synapses. Our findings show that SSDs are not static but instead undergo activity-dependent remodelling in a synapse-specific manner in vivo. We propose that activity-dependent regulation of SSD structure provides a dynamic mechanism for fine-tuning inhibitory strength and maintaining circuit flexibility, highlighting the importance of nanoscale architecture in shaping cortical function.",
+      "doi": "10.1038/s41467-026-78997-6",
+      "url": "https://doi.org/10.1038/s41467-026-78997-6",
+      "pub_date": "2026-Dec-02",
+      "pub_types": [
+        "journal article",
+        "research support, non-u.s. gov't"
+      ],
+      "keywords": [
+        "Animals",
+        "Synapses",
+        "Male",
+        "Mice",
+        "Female",
+        "Membrane Proteins",
+        "Somatosensory Cortex",
+        "Axons",
+        "Pyramidal Cells",
+        "Carrier Proteins"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:35:19.810254Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "利用超分辨成像揭示体内突触纳米结构活动依赖性重塑的新机制，具有可迁移的概念价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:11:29.222412Z"
+      }
+    },
+    {
+      "pmid": "43123922",
+      "title": "A spatiotemporal electromechanical ventricular myocyte model to study excitation-contraction coupling and mechano-chemo transduction.",
+      "journal": "PLoS Comput Biol",
+      "authors": [
+        "Xia Yuan-Xun",
+        "Pan Jingwu",
+        "Zhang Yucheng",
+        "Song Zhen"
+      ],
+      "abstract": "Intracellular calcium (Ca2+) dynamics plays a central role in cardiac excitation-contraction coupling and arrhythmias. Ca2+ release from discrete Ca2+ release units (CRUs) gives rise to stochastic spatiotemporal Ca2+ signals, ranging from Ca2+ sparks to whole-cell waves. Although computational models of cardiac electromechanics have been widely used to study mechano-electric feedback at the tissue and organ levels, they cannot resolve subcellular Ca2+ dynamics and have not yet incorporated mechano-chemo transduction. To address these limitations, we introduce a discrete electromechanical model for the ventricular myocyte that couples membrane voltage, intracellular Ca2+ concentration, and mechanical deformation. The model describes each CRU as a discrete mechanical unit and the whole cell as a continuum elastic material. It incorporates mathematical formulations of myofilament dynamics and stretch-dependent Ca2+ signaling (X-ROS signaling). Simulations of X-ROS signaling effects on Ca2+ spark frequency agree well with experimental data. Using this model, we investigate the effects of mechano-chemo transduction on Ca2+ waves and oscillations. This computational framework provides a multiscale tool to explore how mechanical deformation interacts with subcellular Ca2+ signals and cardiac electromechanical behavior under both physiological and pathological conditions.",
+      "doi": "10.1371/journal.pcbi.1014972",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014972",
+      "pub_date": "2026-Dec",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Myocytes, Cardiac",
+        "Excitation Contraction Coupling",
+        "Models, Cardiovascular",
+        "Calcium Signaling",
+        "Calcium",
+        "Animals",
+        "Mechanotransduction, Cellular",
+        "Heart Ventricles",
+        "Computer Simulation",
+        "Computational Biology"
+      ],
+      "abstract_zh": "细胞内钙（Ca2+）动力学在心脏兴奋-收缩耦联和心律失常中发挥核心作用。从离散钙释放单元（CRUs）释放的Ca2+产生随机时空Ca2+信号，范围从Ca2+火花到全细胞波。尽管心脏机电计算模型已被广泛用于研究组织和器官水平的机械-电反馈，但它们无法解析亚细胞Ca2+动力学，并且尚未纳入机械-化学转导。为解决这些局限性，我们引入了一个离散的心室肌细胞机电模型，该模型耦合了膜电压、细胞内Ca2+浓度和机械变形。该模型将每个CRU描述为一个离散机械单元，并将整个细胞描述为连续弹性材料。它整合了肌丝动力学和牵张依赖性Ca2+信号（X-ROS信号）的数学公式。模拟X-ROS信号对Ca2+火花频率的影响与实验数据吻合良好。利用该模型，我们研究了机械-化学转导对Ca2+波和振荡的影响。该计算框架提供了一种多尺度工具，用于探索在生理和病理条件下机械变形如何与亚细胞Ca2+信号及心脏机电行为相互作用。",
+      "key_findings": [
+        "构建了耦合膜电压、细胞内Ca2+浓度和机械变形的离散心室肌细胞机电模型。",
+        "模型将每个CRU作为离散机械单元并整合X-ROS信号，模拟的Ca2+火花频率变化与实验数据吻合。",
+        "揭示了机械-化学转导对Ca2+波和振荡的影响，为生理病理下多尺度心脏机电研究提供工具。"
+      ],
+      "translated_at": "2026-12-07T05:35:39.906694Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出新的离散机电心肌细胞模型，耦合电压、亚细胞钙信号与机械变形并纳入X-ROS信号，具备多尺度方法创新。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:11:35.097522Z"
+      }
+    },
+    {
+      "pmid": "43122655",
+      "title": "uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries.",
+      "journal": "ACS Synth Biol",
+      "authors": [
+        "Olivas Micah B",
+        "Almhjell Patrick J",
+        "Brixi Lillian K",
+        "Shanahan Jack D",
+        "Fordyce Polly M"
+      ],
+      "abstract": "Advances in high-throughput sequencing and computational protein design are expanding the catalog of known protein sequences far more rapidly than they can be functionally characterized, which often requires isolating individual DNA variants prior to a downstream assay. While obtaining large, pooled libraries has become commonplace, \"parsing\" the genes within these pools to yield physically isolated, sequence-verified constructs has increasingly represented a bottleneck. Here we develop user-defined Sorted Mutants (uSort-M) for the rapid and scalable isolation of desired DNA variants from widely available pooled DNA libraries. To demonstrate the uSort-M pipeline, we first parsed a 328-member scanning mutagenesis library of a ∼100-residue enzyme. Direct comparison between short-read and long-read sequencing demonstrated that both methods resolve variants with high fidelity, enabling recovery of 96% of desired library members by sorting eight 384-well plates at fivefold lower cost than traditional synthesis. We then demonstrated uSort-M's generalizability to complex libraries by parsing a sequence- and length-diverse 500-member library, recovering 88% of variants from shallow oversampling (<4-fold). Simulating each step in the workflow reproduced the observed recovery from measured library and sorting parameters alone, allowing us to predict the sampling depth needed for libraries containing thousands of sequences. To facilitate adoption, we package these simulations alongside data analysis and workflow management tools in an open-source Python toolkit. uSort-M provides a cost-effective and accessible solution to scale parsed library generation and removes a key barrier to large-scale protein functional characterization.",
+      "doi": "10.1021/acssynbio.6c00404",
+      "url": "https://doi.org/10.1021/acssynbio.6c00404",
+      "pub_date": "2026-Dec-02",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "高通量测序和计算蛋白质设计的进展，使已知蛋白质序列目录的扩展速度远远超过对其功能表征的速度，而功能表征通常需要在下游分析之前分离单个DNA变体。虽然获取大型混合文库已变得普遍，但“解析”这些文库中的基因以获得物理分离、经序列验证的构建体，已日益成为瓶颈。在此，我们开发了用户自定义分选突变体（uSort-M），用于从广泛可得的混合DNA文库中快速、可扩展地分离所需DNA变体。为演示uSort-M流程，我们首先解析了一个约100残基酶的328成员扫描突变文库。短读长与长读长测序的直接比较表明，两种方法都能高保真地分辨变体，通过分选八个384孔板，以比传统合成低五倍的成本回收了96%的所需文库成员。然后，我们通过解析一个序列和长度多样的500成员文库，证明了uSort-M对复杂文库的普适性，在浅层过采样（<4倍）下回收了88%的变体。对工作流程每一步进行模拟，仅根据实测文库和分选参数就重现了观察到的回收率，使我们能够预测包含数千个序列的文库所需的采样深度。为便于采用，我们将这些模拟与数据分析和流程管理工具一起打包在一个开源Python工具包中。uSort-M为规模化解析文库生成提供了一种经济高效且易用的解决方案，消除了大规模蛋白质功能表征的一个关键障碍。",
+      "key_findings": [
+        "开发了uSort-M方法，可从混合DNA文库中快速、可扩展地分离用户指定DNA变体。",
+        "解析328成员扫描突变文库，短读长和长读长测序均高保真分辨，回收96%成员，成本较传统合成低五倍。",
+        "解析序列和长度多样的500成员复杂文库，浅层过采样(<4倍)下回收88%变体，并通过模拟预测采样深度，提供开源Python工具包。"
+      ],
+      "translated_at": "2026-12-07T05:36:00.951883Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出uSort-M新方法及开源工具，可扩展地从混合文库中分离用户指定序列，解决功能表征瓶颈。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:11:39.162732Z"
+      }
+    },
+    {
+      "pmid": "43127001",
+      "title": "The strong but breakable biomechanical design of the avian eggshell.",
+      "journal": "Nature",
+      "authors": [
+        "Stoddard Mary Caswell",
+        "Deng Zhifei",
+        "Jia Zian",
+        "Ocampo David",
+        "De Silva Thilina N",
+        "Geng Yang",
+        "et al."
+      ],
+      "abstract": "The avian egg is an extraordinary evolutionary innovation and engineering marvel. More than 300 million years ago, the amniotic egg sparked the diversification of land vertebrates by enabling reproduction away from water1. Modern birds evolved a highly sophisticated version of this ancestral egg, with a hard calcified shell and soft, organic inner shell membrane2-6. The avian eggshell is a remarkable composite material that effectively resists premature fracture until it cracks to allow the chick to hatch. We lack a detailed understanding of how the eggshell fulfils these opposing mechanical roles. Here, using emu (Dromaius novaehollandiae) eggs as a model, we demonstrate how the eggshell achieves its 'strong but breakable' design. Counterintuitively, the intrinsic strength of the calcified shell is lower when loaded from the outside than from within because the mammillary cones at the shell interior act as microscopic notch-like defects. However, this intrinsic weakness is mitigated by the three-dimensional geometry of the eggshell and by the coordinated action of these same cones with the stretchy membrane: the cones and membrane work together to redistribute stress and dissipate energy to prevent catastrophic failure. When loaded from the inside, the eggshell facilitates breakage. The membrane's high notch sensitivity, the stress-concentrating effects of the mammillary cones, and the weakened shell-membrane interface during incubation make the egg fragile from within. Our findings offer a detailed description of the biomechanical design of the avian eggshell, yield new insights into the evolution of eggs in birds and other amniotes, and provide inspiration for novel materials.",
+      "doi": "10.1038/s41586-026-11323-8",
+      "url": "https://doi.org/10.1038/s41586-026-11323-8",
+      "pub_date": "2026-Dec",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Animals",
+        "Egg Shell",
+        "Biomechanical Phenomena",
+        "Dromaiidae",
+        "Stress, Mechanical",
+        "Female",
+        "Models, Biological"
+      ],
+      "abstract_zh": "鸟卵是一项非凡的进化创新和工程奇迹。3亿多年前，羊膜卵使繁殖得以脱离水域，从而推动了陆生脊椎动物的多样化。现代鸟类演化出这一古老卵的高度复杂版本，具有坚硬的钙化外壳和柔软有机的内壳膜。鸟蛋壳是一种卓越的复合材料，能有效抵抗过早破裂，直到开裂以便雏鸟孵化。我们对其如何实现这些相反的力学功能缺乏详细了解。本研究以鸸鹋（Dromaius novaehollandiae）蛋为模型，展示了蛋壳如何实现“坚固但可破碎”的设计。与直觉相反，钙化壳从外部加载时的固有强度低于从内部加载时，因为壳内侧的乳突锥相当于微观缺口样缺陷。然而，这种固有弱点通过蛋壳的三维几何结构以及这些乳突锥与弹性膜的协同作用得到缓解：锥体和膜共同重新分配应力并耗散能量，以防止灾难性破坏。从内部加载时，蛋壳则促进破裂。膜的高缺口敏感性、乳突锥的应力集中效应以及孵化期间壳膜界面的弱化，使蛋从内部变得脆弱。我们的发现详细描述了鸟蛋壳的生物力学设计，为鸟类及其他羊膜动物卵的演化提供了新见解，并为新型材料提供了灵感。",
+      "key_findings": [
+        "钙化壳从外部加载时强度低于内部，因内侧乳突锥是微观缺口样缺陷。",
+        "蛋壳三维几何及乳突锥与弹性膜协同作用，可重分配应力、耗散能量，防止灾难性破裂。",
+        "从内部加载时，膜缺口敏感性、乳突锥应力集中及孵化期壳膜界面弱化使蛋壳易碎。"
+      ],
+      "translated_at": "2026-12-07T05:36:26.111366Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "揭示蛋壳“强但可破”的生物力学机制，兼具演化洞见与材料设计启发，概念新颖且可迁移。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:11:47.617012Z"
+      }
+    },
+    {
+      "pmid": "43120022",
+      "title": "Extracting biological structure and heterogeneity from the nano to the macro scale.",
+      "journal": "Nat Methods",
+      "authors": [
+        "Rosten Edward",
+        "Stedman Daniel",
+        "Chu Lee-Ya",
+        "Wickramanayake Kokila",
+        "Littlejohn George",
+        "Baxter Katherine",
+        "et al."
+      ],
+      "abstract": "Fluorescence microscopy is an essential tool in biology. It has revealed great variability at multiple scales, in macromolecular complexes, cells and organisms. Understanding this variability will reveal the mechanisms by which genetically or biochemically identical systems adopt different biological states. Achieving this requires the ability to extract both the underlying biological structure and how it varies across the population. Currently, the field lacks general techniques to deal with arbitrary structures and different types of variability. Here we present SQUASSH, a convolutional neural network-based approach to freely fit structural models to fluorescence microscopy data that simultaneously quantifies variability to reveal correlations, dynamics and systematic distortions. SQUASSH is highly versatile: it accommodates diverse imaging modalities at length scales from nanometer to millimeter. This approach opens up applications such as revealing patterns in shape changes from the nano to the macro scale and characterizing systems biology of dynamical processes.",
+      "doi": "10.1038/s41592-026-03246-z",
+      "url": "https://doi.org/10.1038/s41592-026-03246-z",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "荧光显微镜是生物学中必不可少的工具。它揭示了在多个尺度上的巨大变异性，包括大分子复合物、细胞和生物体。理解这种变异性将揭示基因或生化上相同的系统如何采取不同生物学状态的机制。实现这一点需要能够提取潜在生物学结构及其在群体中的变异方式。目前，该领域缺乏通用技术来处理任意结构和不同类型的变异性。在这里，我们提出 SQUASSH，一种基于卷积神经网络的方法，可自由地将结构模型拟合到荧光显微镜数据，同时量化变异性以揭示相关性、动力学和系统偏差。SQUASSH 具有高度通用性：它适用于从纳米到毫米长度尺度的多种成像模式。这种方法开辟了多种应用，例如揭示从纳米到宏观尺度的形状变化模式，并表征动力学过程的系统生物学。",
+      "key_findings": [
+        "核心发现1：提出SQUASSH方法，基于卷积神经网络自由拟合结构模型并同时量化变异。",
+        "核心发现2：SQUASSH适用于任意结构和多种变异类型，覆盖纳米到毫米多尺度成像。",
+        "核心发现3：可揭示相关性、动力学和系统偏差，用于形状变化模式与动力学系统生物学研究。"
+      ],
+      "translated_at": "2026-12-07T05:36:49.514404Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出新CNN方法SQUASSH，跨尺度拟合荧光显微镜结构并量化异质性，通用性强。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:11:59.498127Z"
+      }
+    },
+    {
+      "pmid": "43117376",
+      "title": "Design of Post-Translational, Ligand-Controlled Inverters and Switches.",
+      "journal": "ACS Synth Biol",
+      "authors": [
+        "Swift Samuel D",
+        "McCarthy Kieran S",
+        "Baumer Zachary T",
+        "Huskins Savana L",
+        "Wheeldon Ian",
+        "Cutler Sean R",
+        "et al."
+      ],
+      "abstract": "Rational control over diverse, ligand-responsive output networks is a foundational challenge in synthetic biology, particularly for systems based on post-translational signaling. Here, we present the design and engineering of minimal, modular protein architectures for chemically responsive molecular inverters and digital switches. Our inverter design modifies the plant-derived PYR1-HAB1 chemically inducible dimerization module by incorporating a constitutive activator, which is then competitively displaced by the ligand-bound PYR1 receptor, converting the native \"dimerization-on\" mechanism into a \"signal-off\" inverter. We establish key design features and demonstrate predictable tuning of the inverter's transfer function, including its maximum output, half-maximal inhibitory concentration, and minimum output, solely by adjusting protein stoichiometry. The architecture is modular, enabling plug-and-play response to diverse, user-defined drug-like small molecules. We show that an inverter biosensor for an environmental contaminant functions in engineered living cells with a low nanomolar sensitivity. Additionally, we convert the PYR1-HAB1 sensor into a digital switch by adding an engineered molecular titrant to the system. Overall, this work provides a modular, minimal, and tunable protein scaffold for programming complex, post-translational signaling logic, significantly expanding the toolkit for sophisticated biological circuit design.",
+      "doi": "10.1021/acssynbio.5c00917",
+      "url": "https://doi.org/10.1021/acssynbio.5c00917",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出模块化、可调的配体控制反相器与数字开关新架构，扩展了翻译后信号逻辑设计工具，具有普适迁移性。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:12:11.782316Z"
+      }
+    },
+    {
+      "pmid": "43051148",
+      "title": "Extracellular matrix stiffness kinetically stabilizes a cancer-associated state through a mechanochemical bistable switch.",
+      "journal": "Biophys J",
+      "authors": [
+        "Chang Le",
+        "Li Fanyu",
+        "Xu Zhao",
+        "Wei Bo",
+        "Chang Chen",
+        "Wang Jianhua",
+        "et al."
+      ],
+      "abstract": "Hepatocellular carcinoma commonly develops in stiff, fibrotic livers, yet how extracellular matrix (ECM) mechanics interact with intracellular feedback to stabilize persistent cancer-associated cell states remains unclear. Here, we investigated whether reciprocal coupling between integrin β1 (ITGB1) and the Yes-associated protein (YAP)/TEA domain transcription factor (TEAD) module can generate a stiffness-sensitive bistable regulatory circuit. Grade-stratified data from The Cancer Genome Atlas Liver Hepatocellular Carcinoma cohort showed positive ITGB1-YAP1 Spearman correlations with r-values of 0.626, 0.724, 0.664, and 0.727 for grades G1-G4, respectively. Public chromatin immunoprecipitation sequencing profiles and loss-of-function experiments provided evidence consistent with reciprocal regulation in the proposed circuit. We formulated a bounded nonlinear model in which ECM stiffness modulates the ITGB1-to-YAP/TEAD arm. The model predicts a stiffness-sensitive onset of bistability near E⁎ ≈ 5.31 kPa at δ1 = 1.4; at the reference condition (δ1 = 1.5, E = 15 kPa), stable low- and high-activity states coexist with an intervening saddle. Consistent with the predicted stiffness sensitivity, stiffness-controlled polyacrylamide hydrogels spanning nominal elastic moduli of 0.1-80 kPa induced progressive increases in YAP nuclear localization and 5-ethynyl-2'-deoxyuridine incorporation in LM3 and SNU-739 cells. On 15-kPa substrates, ITGB1-depleted LM3 cells showed lower mean YAP nuclear localization and CYR61/CTGF expression than nontargeting control small interfering RNA-transfected cells, consistent with ITGB1-dependent mechanotransduction. Perturbation of YAP or ITGB1 further reduced wound closure, three-dimensional growth, clonogenicity, and invasion. In the stochastic model, the high-state basin probability was 0.9977 at D = 0.008, and the H → L/L → H mean first-passage time ratio was 398; ratios above 104 occurred only at D ≲ 0.00491. Public single-cell RNA sequencing data provided compatible evidence of heterogeneous ITGB1 expression but lacked matched stiffness measurements. Together, these results support a mechanochemical framework in which ECM stiffness regulates an ITGB1-YAP/TEAD feedback circuit capable of model-predicted bistability and noise-dependent kinetic stabilization, while direct demonstration of hysteresis, an exact biological stiffness threshold, and physical switching times will require further experimental calibration and dynamic single-cell measurements.",
+      "doi": "10.1016/j.bpj.2026.10.019",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.019",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Extracellular Matrix",
+        "Integrin beta1",
+        "Humans",
+        "Kinetics",
+        "Biomechanical Phenomena",
+        "Transcription Factors",
+        "YAP-Signaling Proteins",
+        "Mechanical Phenomena",
+        "Models, Biological",
+        "Liver Neoplasms"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:39:51.749541Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出ECM刚度调控ITGB1-YAP/TEAD反馈形成双稳态机械化学开关的模型框架，兼具建模与实验验证，具有可迁移的机制洞察价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:12:16.920399Z"
+      }
+    },
+    {
+      "pmid": "43040035",
+      "title": "Joint single-cell capture of Cas9 edits and transcriptomes reveals on- and off-target effects on gene expression.",
+      "journal": "Nat Methods",
+      "authors": [
+        "Lorenzini Michael H",
+        "Balderson Brad",
+        "Lavalle Shanna N",
+        "Sajeev Karthyayani",
+        "Ho Aaron J",
+        "Light Madelyn",
+        "et al."
+      ],
+      "abstract": "A longstanding barrier in genome engineering with CRISPR-Cas9 has been the inability to measure editing outcomes and their functional effects at single-cell resolution. Here we present Superb-seq, which captures single-cell edits and transcriptome effects by integrating Cas9 editing, T7 in situ transcription and single-cell RNA sequencing. We performed Superb-seq on 35,000 cells from three cell lines. Using seven guide RNAs to target four chromatin remodeler genes in 10,000 K562 cells, Superb-seq detected 5,761 edited cells, all on-target sites and 36 off-target sites. Superb-seq improved estimation of downstream perturbation effects on gene expression compared to Perturb-seq. We compared Superb-seq to 4 bulk off-target detection methods and identified between 6 and 210 edit sites across 3 benchmarking guides. Nineteen off-target edits were associated with differential gene expression, nine of which were cell type-specific. In summary, Superb-seq illuminates the consequences of Cas9 genome editing by connecting single-cell edits with changes in gene expression.",
+      "doi": "10.1038/s41592-026-03319-z",
+      "url": "https://doi.org/10.1038/s41592-026-03319-z",
+      "pub_date": "2026-Dec",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出Superb-seq新方法，首次在单细胞水平同时捕获Cas9编辑与转录组，实现脱靶效应与基因表达关联分析，方法学创新。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:12:22.167630Z"
+      }
+    },
+    {
+      "pmid": "43014306",
+      "title": "Multilayer hydrodynamic modeling of the airway surface liquid reveals impaired transport in HYDIN-related primary ciliary dyskinesia.",
+      "journal": "Biophys J",
+      "authors": [
+        "Sedaghat Mohammadhadi",
+        "Anagnostopoulou Pinelopi",
+        "Nawroth Janna C",
+        "Müller Loretta",
+        "Ling Feng",
+        "Pukaluk Anna",
+        "et al."
+      ],
+      "abstract": "Mucociliary clearance (MCC) is a primary defense mechanism of the respiratory system, driven by the coordinated beating of motile cilia and the nonlinear viscoelastic properties of airway mucus within the airway surface liquid (ASL). Impairment of ciliary function, such as in HYDIN-related primary ciliary dyskinesia (PCD), severely compromises mucus transport and leads to chronic respiratory disease. In this study, we developed a three-dimensional, experimentally informed computational model of a representative human nasal ASL segment to quantify MCC efficiency under healthy and HYDIN conditions. Ciliary beat patterns were obtained from high-speed video microscopy of cultured nasal epithelial cells and converted into continuous analytical waveforms for numerical implementation. Mucus rheological properties were characterized from the same samples using differential dynamic microscopy: storage and loss moduli were measured, and the shear-rate-dependent viscosity was estimated from the resulting complex viscosity via the Cox-Merz approximation; both were fitted with multimode viscoelastic constitutive models. These experimentally derived kinematic and rheological inputs were integrated into the governing equations of ASL flow to resolve the spatiotemporal velocity field and net mucus transport. The simulations show that healthy cilia generate strong streamwise flow and coherent mucus transport, whereas HYDIN cilia exhibit reduced beat amplitude and impaired recovery-stroke bending, resulting in substantially lower streamwise velocity and an approximately 13-fold reduction in mean ASL transport velocity. Cross-condition simulations indicate that this reduction is predominantly driven by altered ciliary kinematics, while differences in mucus rheology have a comparatively smaller effect. This study provides one of the first fully three-dimensional, experimentally informed computational comparisons of healthy and HYDIN-related MCC. The proposed framework provides a physiologically informed platform for investigating mucociliary dysfunction and may support future studies of inhaled particle transport and drug delivery following incorporation of appropriate particle transport, deposition, and drug-mucus interaction physics.",
+      "doi": "10.1016/j.bpj.2026.10.017",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.017",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Humans",
+        "Hydrodynamics",
+        "Models, Biological",
+        "Viscosity",
+        "Biological Transport",
+        "Mucociliary Clearance",
+        "Cilia",
+        "Rheology",
+        "Mucus",
+        "Kartagener Syndrome"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "健康纤毛产生强顺流和连贯黏液运输；HYDIN纤毛摆幅降低、回复弯曲受损，平均ASL运输速度约降13倍。",
+        "跨条件模拟显示，运输降低主要由纤毛运动学改变驱动，黏液流变学差异影响较小。",
+        "建立了基于实验数据的三维计算模型，整合纤毛运动与黏液流变学，可研究黏液纤毛功能障碍。"
+      ],
+      "translated_at": "2026-12-07T05:42:28.807532Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出整合实验纤毛运动学与黏液流变学的三维计算框架，可迁移用于研究黏液纤毛功能障碍与药物递送。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:12:29.880838Z"
+      }
+    },
+    {
+      "pmid": "42983099",
+      "title": "Decoding the regulatory programs governing glioblastoma plasticity.",
+      "journal": "Nature",
+      "authors": [
+        "Saraswat Manu",
+        "Rueda-Gensini Laura",
+        "Heinzelmann Elisa",
+        "Gracia Tannia",
+        "Memi Fani",
+        "de Jong Grant",
+        "et al."
+      ],
+      "abstract": "Glioblastoma is incurable and resistant to therapy despite genomic stability under treatment1-8, suggesting that non-genetic cellular plasticity is a central driver of progression. Whether such plasticity reflects stochastic state switching or is governed by predictable gene regulation has remained unclear9-13. Here we introduce scDORI (single-cell deep multi-omic regulatory inference)-a deep-learning framework that infers enhancer-driven gene-regulatory networks at single-cell resolution-and apply it to single-nucleus multiome profiles of more than one million cells from primary glioblastomas. Integrating computational inference with systematic perturbation screens across patient-derived models, we show that a structured regulatory program with an asymmetric interplay of activators and repressors governs cellular plasticity in glioblastoma. The resulting transition landscape is hierarchical and predictable, but permits cross-lineage trajectories that are absent from normal neurodevelopment. Within this landscape, low-plasticity states such as the neuronal-like state are not stable differentiation end points but actively maintained configurations, stabilized by a network of safeguard repressors that silence alternative fates. We identify MYT1L as the dominant member of this network, and show that it binds to and represses master regulators of every alternative state to consolidate neuronal-like identity. MYT1L restricted plasticity even under standard-of-care therapy and suppressed tumour growth and invasion in vivo. Conversely, loss of MYT1L reactivated plasticity and accelerated malignant features, indicating that low-plasticity identity requires continuous repression. These findings reframe malignant cell state stability as a balance between activation and continuous repression, and nominate safeguard repressors as candidate therapeutic targets that are distinct from differentiation-inducing activators, with potential relevance across cancers in which phenotypic switching drives therapy resistance.",
+      "doi": "10.1038/s41586-026-11177-0",
+      "url": "https://doi.org/10.1038/s41586-026-11177-0",
+      "pub_date": "2026-Dec",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Animals",
+        "Female",
+        "Humans",
+        "Mice",
+        "Brain Neoplasms",
+        "Cell Differentiation",
+        "Cell Lineage",
+        "Cell Plasticity",
+        "Enhancer Elements, Genetic",
+        "Gene Expression Regulation, Neoplastic"
+      ],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出单细胞深度多组学调控推断框架scDORI，结合扰动筛选揭示可迁移的细胞可塑性调控机制，方法学与机制洞察均突出",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:12:35.495059Z"
+      }
+    },
+    {
+      "pmid": "42978225",
+      "title": "Molecular grammar of microtubule-wetting condensates.",
+      "journal": "Biophys J",
+      "authors": [
+        "Muthachikavil Aswin Vinod",
+        "Allolio Christoph",
+        "Seal Ayush",
+        "Kühne Thomas D"
+      ],
+      "abstract": "Microtubule-condensate interactions regulate cytoskeletal dynamics involved in cell division, vesicle transport, and cellular locomotion. Due to the size of microtubules and the slow timescale of condensate structural relaxation, there has not been a systematic investigation at the molecular level as to which binding patterns (molecular grammar) enable condensate binding to microtubules. We provide a simulation protocol that is able to predict whether any given disordered protein sequence will bind to microtubules. This simulation setup is suitable for compound testing. Our pattern analysis allows us to establish two categories of strongly interacting subsequences that enable binding to microtubules: positively charged hydrophobic clusters and alternating charge sequences. Their overall optimal balance is analyzed, and preferential regions of interaction on microtubules are identified and validated with known experimental results.",
+      "doi": "10.1016/j.bpj.2026.10.030",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.030",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Microtubules",
+        "Hydrophobic and Hydrophilic Interactions",
+        "Protein Binding"
+      ],
+      "abstract_zh": "微管-凝聚体相互作用调控参与细胞分裂、囊泡运输和细胞运动的细胞骨架动态。由于微管的尺寸和凝聚体结构弛豫的缓慢时间尺度，目前尚缺乏分子层面的系统研究，以明确哪些结合模式（分子语法）能够使凝聚体结合微管。我们提供了一种能够预测任意给定无序蛋白序列是否会与微管结合的模拟方案。该模拟设置适用于化合物测试。我们的模式分析使我们能够确定两类能够与微管结合的强相互作用子序列：带正电的疏水簇和交替电荷序列。我们分析了它们的整体最佳平衡，并识别出微管上的优先相互作用区域，且已通过已知实验结果验证。",
+      "key_findings": [
+        "核心发现1：开发了可预测无序蛋白序列与微管结合能力的模拟方案，适用于化合物测试。",
+        "核心发现2：发现两类能介导微管结合的强相互作用子序列：带正电疏水簇和交替电荷序列。",
+        "核心发现3：分析了最佳平衡并识别出微管优先相互作用区域，结果得到实验验证。"
+      ],
+      "translated_at": "2026-12-07T05:44:33.359937Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出可预测无序蛋白序列是否结合微管的模拟协议，并建立分子语法规则，具有普适的方法学价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:12:45.448900Z"
+      }
+    },
+    {
+      "pmid": "42963919",
+      "title": "A novel FRET-force biosensor for nucleoporin gp210 reveals that the nuclear pore complex experiences mechanical tension.",
+      "journal": "Biophys J",
+      "authors": [
+        "Wang Peipei",
+        "Denis Kevin",
+        "Luxton G W Gant",
+        "Conway Daniel E"
+      ],
+      "abstract": "The nuclear pore complex (NPC) is a large multi-protein structure that enables movement of macromolecules, such as mRNA and proteins, between the nucleoplasm and cytoplasm. There has been great interest in how the physical state of the NPC can influence nuclear-cytoplasmic transport. The hypothesis that the NPC may be mechanosensitive is supported by prior reports showing that the diameter of the NPC increases with nuclear envelope stretch and increased ECM stiffness. We therefore sought to develop a biosensor-based approach to determine if the NPC experiences mechanical tension. Using a previously developed Förster resonance energy transfer (FRET)-force biosensor, known as TSMod (tension sensor module), we developed a gp210 tension sensor. gp210 is a transmembrane nucleoporin that may serve to anchor the NPC into the nuclear envelope. Using a CRISPR knockin strategy, we developed a HeLa cell line that expresses the gp210 tension sensor at endogenous levels. The FRET-force responsiveness of the gp210 tension sensor was validated using hypo-osmotic and hyper-osmotic nuclear swelling experiments. Additionally, we observed that gp210 forces are sensitive to the extracellular matrix (ECM), nuclear LINC (linker of nucleoskeleton and cytoskeleton) complex, chromatin condensation, and actomyosin contractility. Our results indicate that both nuclear strain and cytoskeletal forces contribute to mechanical tension across gp210. Our studies provide the first direct measurements of protein-level mechanical forces on the NPC. We anticipate that the gp210 force sensor will be of use for future studies of NPC mechanobiology.",
+      "doi": "10.1016/j.bpj.2026.10.029",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.029",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Fluorescence Resonance Energy Transfer",
+        "Humans",
+        "Biosensing Techniques",
+        "HeLa Cells",
+        "Nuclear Pore Complex Proteins",
+        "Nuclear Pore",
+        "Stress, Mechanical",
+        "Biomechanical Phenomena"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:45:38.483512Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发了首个针对核孔复合体gp210的FRET力学生物传感器，结合CRISPR敲入实现内源测量，提供可迁移的机械力检测新工具",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:12:49.762549Z"
+      }
+    },
+    {
+      "pmid": "42958798",
+      "title": "Enhanced quantitative accuracy in single-molecule imaging: A fidelity-guided denoising approach.",
+      "journal": "Biophys J",
+      "authors": [
+        "Enayati Aref",
+        "Baird Hannah M",
+        "Weyland Mathias S",
+        "Petri-Fink Alke",
+        "Lattuada Marco",
+        "Jamieson W David",
+        "et al."
+      ],
+      "abstract": "Single-molecule total internal reflection fluorescence (TIRF) microscopy provides unparalleled insight into biological processes but reaches fundamental limits due to the challenges of imaging individual fluorophores, where limited photon counts mean signals often border background noise. Practically, trade-offs exist between emission rate, time resolution, and observation lifetime. Experimentalists increasingly seek higher time resolution and longer observational times, demanding accurate quantification of fluorescence intensity and super-resolved positional information. Consequently, single-molecule detection must operate at low signal-to-noise ratios, often requiring significant human oversight to optimize. Applying machine learning to improve signal-to-noise ratios would reduce these analytical bottlenecks, allowing researchers to work at lower photon counts to further push observational limits. However, while existing computational methods enhance traditional fluorescent microscopy, single-molecule analysis presents a unique challenge: the benefits of denoising often come at the unacceptable cost of distorting the vital positional and brightness measurements. We address this critical trade-off with an intelligent deep learning-based denoising framework guided by a fidelity constraint, preventing the algorithm from creating artifacts or distorting molecular features. Our training objective is informed by the calibrated Poisson-Gaussian noise model of the detector. This cleans images, easing spot detection while preserving absolute intensity and positional data. Additionally, we present a version in which a reinforcement learning agent automatically sets the strength of this constraint during training, removing the need for manual parameter exploration. On simulated data, our approach raises the single-molecule detection F1-score from 0.10 to 0.63 under the most challenging noise conditions tested while preserving molecular features. Finally, on experimental data from fluorescently labeled, membrane-interacting peptides, our method reduces errors in measuring molecular position by a factor of two to five and a half and reduces measured brightness by a factor of four to thirteen compared to leading denoising methods.",
+      "doi": "10.1016/j.bpj.2026.10.023",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.023",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Single Molecule Imaging",
+        "Signal-To-Noise Ratio",
+        "Image Processing, Computer-Assisted",
+        "Deep Learning"
+      ],
+      "abstract_zh": "单分子全内反射荧光（TIRF）显微镜为生物过程提供了无与伦比的洞察力，但由于对单个荧光团成像的挑战而达到根本极限，有限的光子计数意味着信号常常接近背景噪声。实际上，发射速率、时间分辨率和观察寿命之间存在权衡。实验人员越来越追求更高的时间分辨率和更长的观察时间，这要求对荧光强度和超分辨位置信息进行准确定量。因此，单分子检测必须在低信噪比条件下进行，通常需要大量人工监督来优化。应用机器学习提高信噪比将减少这些分析瓶颈，使研究人员能在更低的光子计数下工作，进一步突破观测极限。然而，虽然现有计算方法增强了传统荧光显微镜，单分子分析提出了独特挑战：去噪的好处往往以不可接受的代价——扭曲关键的位置和亮度测量——为代价。我们通过一个智能的、基于深度学习的去噪框架来应对这一关键权衡，该框架由保真度约束引导，防止算法产生伪影或扭曲分子特征。我们的训练目标由探测器的校准泊松-高斯噪声模型告知。这可以清洁图像，便于斑点检测，同时保持绝对强度和位置数据。此外，我们提出了一个版本，其中强化学习智能体在训练过程中自动设置该约束的强度，无需手动参数探索。在模拟数据上，我们的方法在最挑战性的噪声条件下将单分子检测F1分数从0.10提高到0.63，同时保持分子特征。最后，在荧光标记的膜相互作用肽的实验数据上，与领先的去噪方法相比，我们的方法将测量分子位置的误差降低了2至5.5倍，并将测得的亮度误差降低了4至13倍。",
+      "key_findings": [
+        "建立保真度约束的深度学习去噪框架，避免去噪过程扭曲单分子位置与亮度。",
+        "引入强化学习智能体自动设定约束强度，省去手动参数搜索。",
+        "在强噪声模拟数据中将检测F1从0.10提升至0.63，实验位置和亮度误差分别降低2–5.5倍和4–13倍。"
+      ],
+      "translated_at": "2026-12-07T05:46:10.537078Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "提出保真度约束的深度学习去噪框架与RL自动调参，解决单分子成像定量失真问题，方法具有可迁移性。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:12:56.493191Z"
+      }
+    },
+    {
+      "pmid": "42957789",
+      "title": "Enhanced cfDNA methylation profiling by detection and correction of jagged ends.",
+      "journal": "Nat Methods",
+      "authors": [
+        "Wang Rui",
+        "Hamilton Emily G",
+        "Almanza Diego",
+        "Bonilla Rene",
+        "Sugio Takeshi",
+        "Hui Angela",
+        "et al."
+      ],
+      "abstract": "Analysis of cell-free DNA (cfDNA) methylation can enable noninvasive disease detection by leveraging tissue-specific epigenetic differences between malignant and nonmalignant cells. However, such analyses can be confounded by the repair of jagged DNA fragment ends during double-stranded sequencing library preparation, which introduces spurious methylation signals into cfDNA molecules. Here we present JEEPERS, a framework to detect and correct jagged-end-induced methylation errors while preserving duplex integrity and native methylation patterns. We showed high fidelity for measuring tumor burden and demonstrated allele-specific methylation differences at recurrent somatic mutations, revealing a link between adjacent CpG methylation and EGFR/TP53 driver and resistance mutations. We further demonstrated enhanced diagnostic performance across liquid biopsy applications, including tumor-type-specific methylation profiles, hemimethylation profiling, epigenetic-clock-based age estimation and cell type deconvolution. By faithfully correcting end-repair errors, JEEPERS provides a versatile framework for integrating mutations and methylation features in cfDNA at high resolution, enabling more precise molecular profiling and disease monitoring.",
+      "doi": "10.1038/s41592-026-03278-5",
+      "url": "https://doi.org/10.1038/s41592-026-03278-5",
+      "pub_date": "2026-Dec",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "分析细胞游离DNA（cfDNA）甲基化可利用恶性与非恶性细胞之间的组织特异性表观遗传差异实现无创疾病检测。然而，此类分析可能受到双链测序文库制备过程中锯齿状DNA片段末端修复的干扰，从而在cfDNA分子中引入虚假甲基化信号。本文提出了JEEPERS，一个检测并校正锯齿末端诱导的甲基化错误、同时保持双链完整性和天然甲基化模式的框架。我们证明其在测量肿瘤负荷方面具有高保真度，并展示了复发性体细胞突变处的等位基因特异性甲基化差异，揭示了相邻CpG甲基化与EGFR/TP53驱动及耐药突变之间的联系。我们进一步证明其在多种液体活检应用中提升了诊断性能，包括肿瘤类型特异性甲基化谱、半甲基化分析、基于表观遗传时钟的年龄估计和细胞类型反卷积。通过忠实地校正末端修复错误，JEEPERS提供了一个通用框架，可在高分辨率下整合cfDNA中的突变和甲基化特征，从而实现更精确的分子分析和疾病监测。",
+      "key_findings": [
+        "开发JEEPERS框架，检测并校正cfDNA文库制备中锯齿末端修复引入的甲基化错误，保持双链完整性。",
+        "JEEPERS高保真测量肿瘤负荷，揭示复发性突变处等位基因特异性甲基化差异，关联CpG甲基化与EGFR/TP53驱动及耐药突变。",
+        "JEEPERS提升液体活检诊断性能，涵盖肿瘤类型特异性甲基化谱、半甲基化分析、表观遗传时钟年龄估计和细胞类型反卷积。"
+      ],
+      "translated_at": "2026-12-07T05:47:02.275684Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出JEEPERS框架，检测并纠正cfDNA末端修复引入的甲基化错误，提升多种液体活检应用，具普适方法学价值",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:13:01.715889Z"
+      }
+    },
+    {
+      "pmid": "42926315",
+      "title": "Quantifying the biophysical properties of red blood cells in Gaucher disease.",
+      "journal": "Biophys J",
+      "authors": [
+        "Chai Zhaojie",
+        "de Person Marine",
+        "Buffet Pierre A",
+        "Franco Melanie",
+        "Karniadakis George Em"
+      ],
+      "abstract": "Gaucher disease (GD), the most common lysosomal storage disorder, alters red blood cell (RBC) mechanics and circulation, contributing to vascular occlusions, bone infarcts, and splenomegaly. However, the individual roles of GD-RBC biophysical properties in these processes remain unclear. Here, we present a combined computational-experimental investigation to quantitatively characterize GD-RBC biophysical properties and determine how specific mechanical parameters drive abnormal RBC behavior. Informed by experimental data, we independently quantify key RBC properties, including shear modulus (μ), surface/volume ratio (S/V), and bending modulus (kc). Based on these parameters, we construct three GD-RBC subtypes (GD-RBC1-3) to systematically isolate their individual contributions. At the single-cell level, optical tweezers simulations show up to ∼27% reduction in axial diameter and ∼42% reduction in transverse compression. Tank-treading dynamics exhibit nonmonotonic behavior, with rotation frequencies increasing by up to ∼70% or decreasing under elevated bending rigidity. In confined flow, traversal times through microchannel constrictions increase by more than a factor of two, while splenic slit passage times rise from ∼250 ms (control) to >1,200 ms for the severe GD-RBC subtype-delayed passage rather than arrest, since every subtype eventually traverses, but a 5-fold prolongation that makes these cells retention prone. At the population level, viscosity simulations demonstrate that these alterations collectively elevate blood viscosity, with small fractions (∼4.0%) of highly rigid cells disproportionately increasing flow resistance. Overall, this study provides a quantitative and mechanistic framework that disentangles the contributions of key RBC parameters to abnormal behavior in GD, linking cellular-scale biophysics to hematologic dysfunction and microvascular occlusion.",
+      "doi": "10.1016/j.bpj.2026.10.021",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.021",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Erythrocytes",
+        "Gaucher Disease",
+        "Humans",
+        "Optical Tweezers",
+        "Biomechanical Phenomena",
+        "Biophysical Phenomena"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:47:39.394464Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "结合计算与实验量化红细胞力学参数并系统分离其独立贡献，形成可迁移至其他红细胞病变的机制框架。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:13:07.940595Z"
+      }
+    },
+    {
+      "pmid": "42920301",
+      "title": "Mechanical properties of chiral helical polymers: From single filaments to actin bundles.",
+      "journal": "Biophys J",
+      "authors": [
+        "Khosravanizadeh Amir",
+        "Nédélec François",
+        "Dmitrieff Serge"
+      ],
+      "abstract": "The mechanical properties of biological polymers are essential to their biological functions. Here, we introduce a highly coarse-grained model of helical filaments that preserves helicity and chirality while enabling mesoscale simulations. This is implemented in Cytosim, a widely used open-source cytoskeleton simulation platform. We first show that we can predict the shape and mechanical properties of this helical filament, allowing for its fine control. We find the parameters that allow the resulting filament to accurately match the properties of actin filaments found experimentally. Using this model of actin, we investigated the role of actin chirality in motor-driven dynamics. We first show that in two different experimental configurations, motor movement along a helical filament results in a chiral motion of the filament. In a bundle of helical filaments, dimeric motors exert torques on each filament, inducing collective behaviors in the bundle such as rotation, coiling, and helical buckling, reminiscent of those observed in filopodia. Together, these results demonstrate the central role of helicity and chirality in actin mechanics and motor-driven dynamics and establish our framework as a powerful tool for mesoscale simulations. This framework can also be used for other helical filaments beyond actin.",
+      "doi": "10.1016/j.bpj.2026.10.016",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.016",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Actins",
+        "Actin Cytoskeleton",
+        "Biomechanical Phenomena",
+        "Mechanical Phenomena",
+        "Models, Molecular",
+        "Animals"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "...",
+        "...",
+        "..."
+      ],
+      "translated_at": "2026-12-07T05:48:10.482578Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "提出保留螺旋性与手性的粗粒化螺旋纤维模型并实现于Cytosim，可迁移至其他螺旋纤维，属于新的介观模拟框架。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:13:15.002001Z"
+      }
+    },
+    {
+      "pmid": "42888851",
+      "title": "Molecular clockwork hypothesis for the KaiABC circadian oscillations.",
+      "journal": "Biophys J",
+      "authors": [
+        "Sasai Masaki",
+        "Fujishiro Shin"
+      ],
+      "abstract": "When three cyanobacterial proteins-KaiA, KaiB, and KaiC-are incubated with ATP in vitro, the phosphorylation level of KaiC exhibits stable circadian oscillations. Biochemical and structural analyses have shown that KaiC's ATPase activity is crucial for these oscillations, leading to the hypothesis that ATP-consuming dynamics function as a molecular clock, determining the oscillation period of individual molecules. Moreover, these molecular clocks synchronize collectively, resulting in oscillations at the ensemble level. In this study, we develop a theoretical model to test this molecular clockwork hypothesis. Our model clarifies the relationship between the oscillation period and ATPase activity, explaining the significant changes in the period induced by amino acid substitutions near the CI-CII domain boundary of the KaiC hexamer. Furthermore, the model addresses the physical basis for temperature compensation concerning both the oscillation period and ATPase activity. Thus, the molecular clockwork perspective provides a framework for understanding the atomic design behind collective oscillations.",
+      "doi": "10.1016/j.bpj.2026.10.008",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.008",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Circadian Rhythm Signaling Peptides and Proteins",
+        "Bacterial Proteins",
+        "Adenosine Triphosphatases",
+        "Models, Biological",
+        "Circadian Rhythm",
+        "Models, Molecular",
+        "Temperature",
+        "Adenosine Triphosphate",
+        "Phosphorylation"
+      ],
+      "abstract_zh": "当三种蓝藻蛋白——KaiA、KaiB 和 KaiC——与三磷酸腺苷（ATP）在体外共同孵育时，KaiC 的磷酸化水平呈现出稳定的昼夜节律振荡。生化和结构分析表明，KaiC 的 ATP 酶（ATPase）活性对这些振荡至关重要，由此提出假说：消耗 ATP 的动力学过程充当分子钟，决定单个分子的振荡周期。此外，这些分子钟会集体同步，从而在整体水平上产生振荡。本研究构建了一个理论模型来检验这一分子钟假说。该模型阐明了振荡周期与 ATPase 活性之间的关系，解释了 KaiC 六聚体 CI-CII 结构域边界附近的氨基酸替换所导致的周期显著变化。此外，该模型还探讨了振荡周期和 ATPase 活性温度补偿的物理基础。因此，分子钟视角为理解集体振荡背后的原子层面设计提供了一个框架。",
+      "key_findings": [
+        "构建理论模型验证KaiABC分子钟假说，定量阐明振荡周期与ATPase活性的关系。",
+        "模型解释了KaiC六聚体CI-CII结构域边界氨基酸替换导致振荡周期显著变化的分子机制。",
+        "揭示温度补偿的物理基础，为理解集体昼夜节律振荡的原子设计提供统一框架。"
+      ],
+      "translated_at": "2026-12-07T05:48:31.259188Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "建立理论模型检验KaiABC分子钟假说，关联ATPase活性、周期与温度补偿，提供可迁移的机制框架。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:13:19.272526Z"
+      }
+    },
+    {
+      "pmid": "42888268",
+      "title": "Unidirectional rotation in a molecular motor driven by angular-momentum transfer via helical orbitals.",
+      "journal": "Nat Chem",
+      "authors": [
+        "Skolaut Julian",
+        "Marek Štěpán",
+        "Balzer Nico",
+        "Camarasa-Gómez María",
+        "Wilhelm Jan",
+        "Lukášek Jan",
+        "et al."
+      ],
+      "abstract": "The generation of unidirectional motion has been a long-standing challenge in the engineering of molecular motors and, more generally, machines. A molecular motor is characterized by a set of low-energy states that differ in their configuration, that is, position or rotation. In biology and Feringa-type motors, unidirectional motion is driven by excitation of the molecule into a high-energy transitional state followed by a directional relaxation back to a low-energy state. Directionality is created by a steric hindrance to movement along one of the directions on the path from the excited state back to a low-energy state. Here we showcase a principal mechanism for the generation of unidirectional rotation of a molecule without the need for steric hindrance and transitional excited states. The chemical design of the molecule-consisting of a platform, an upright axle and a chiral rotor moiety-enables a rotation mechanism that relies on the transfer of orbital angular momentum from the driving current to the rotor. The transfer is mediated via orbital currents that are carried by helical orbitals in the axle.",
+      "doi": "10.1038/s41557-026-02264-w",
+      "url": "https://doi.org/10.1038/s41557-026-02264-w",
+      "pub_date": "2026-Dec",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": "单向运动的产生在分子马达乃至更广泛的机器工程中一直是一个长期挑战。分子马达的特征在于一组构型（即位置或旋转）不同的低能态。在生物马达和费林加型马达中，单向运动通过将分子激发到高能过渡态、随后定向弛豫回低能态来驱动。方向性源于从激发态返回低能态路径上沿某一方向运动受到的空间位阻。本文展示了一种无需空间位阻和过渡激发态即可产生分子单向旋转的主要机制。该分子的化学设计——由平台、直立轴和手性转子部分组成——实现了一种旋转机制，该机制依赖于轨道角动量从驱动电流向转子的传递。这种传递通过轴中螺旋轨道所承载的轨道电流介导。",
+      "key_findings": [
+        "提出无需空间位阻和过渡激发态的单向旋转新机制。",
+        "设计由平台、直立轴和手性转子组成的分子，利用驱动电流转移轨道角动量实现旋转。",
+        "轨道角动量传递由轴内螺旋轨道承载的轨道电流介导。"
+      ],
+      "translated_at": "2026-12-07T05:48:50.336190Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "提出无需位阻和激发态、依靠螺旋轨道传递角动量驱动单向旋转的分子马达新机制，具普适迁移价值。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:13:26.449347Z"
+      }
+    },
+    {
+      "pmid": "42876036",
+      "title": "Diabetes-mediated changes in red blood cell biomechanics reorganize capillary network hemodynamics through altered cellular trafficking.",
+      "journal": "Biophys J",
+      "authors": [
+        "LeCompte Shane",
+        "Pangilinan Patrickalan",
+        "Ding Yifu",
+        "Bedggood Phillip",
+        "Metha Andrew",
+        "Bagchi Prosenjit"
+      ],
+      "abstract": "Diabetes alters the shape and deformability of red blood cells (RBCs), thereby potentially modifying their transport through capillary networks. Microvascular dysfunction-including impaired capillary perfusion, endothelial dysregulation, and vascular remodeling-is a hallmark of diabetes. However, the contribution of altered RBC biomechanics to network-scale changes in capillary hemodynamics and the cellular-scale mechanisms underlying such changes remain poorly understood. Current in vivo imaging techniques cannot directly quantify critical hemodynamic parameters including endothelial mechanical load, capillary pressure, and the cell-free layer in vessels less than 10 μm in diameter, nor can they identify the cellular-scale mechanisms responsible for network-scale hemodynamic changes. To bridge these gaps, we combined anatomically reconstructed human retinal capillary networks with a high-fidelity 3D fluid-structure interaction model that fully resolves RBC deformation and transport. The simulations predict that diabetes-mediated alterations in RBC shape and deformability redistribute capillary hemodynamics with bidirectional, highly localized, and spatially heterogeneous changes. Compared to healthy RBCs, diabetic RBCs resulted in hematocrit changes of ±40%, RBC velocity changes of -30% to +40%, a 2-fold drop in vessel pressure, and nearly 4-fold local wall shear stress. Diabetic RBCs also shifted the Fåhræus relationship, where the concentration of cells decreases with vessel diameter through diameter-dependent changes in the cell-free layer. Analysis of individual bifurcations identified three cellular-scale mechanisms underlying these network-scale changes: reduced lingering, capillary obstruction, and slower lateral migration of diabetic RBCs that altered their partitioning into downstream vessels. Together, these mechanisms reorganized downstream cellular trafficking and redistributed capillary hemodynamics throughout the network. These findings establish how diabetes-mediated alterations in RBC biomechanics give rise to localized microvascular dysfunction by linking single-cell biomechanics to altered cellular trafficking and emergent capillary network hemodynamics.",
+      "doi": "10.1016/j.bpj.2026.10.009",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.009",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Humans",
+        "Erythrocytes",
+        "Biomechanical Phenomena",
+        "Capillaries",
+        "Hemodynamics",
+        "Cell Movement",
+        "Diabetes Mellitus",
+        "Erythrocyte Deformability"
+      ],
+      "abstract_zh": "将英文摘要翻译为准确、流畅的中文简体",
+      "key_findings": [
+        "核心发现1：用一句话概括（不超过50字）",
+        "核心发现2：用一句话概括（不超过50字）",
+        "核心发现3：用一句话概括（不超过50字）"
+      ],
+      "translated_at": "2026-12-07T05:49:56.453392Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "将红细胞单细胞生物力学与毛细血管网络血流动力学联系，揭示可迁移的微循环运输机制。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:13:36.797921Z"
+      }
+    },
+    {
+      "pmid": "42875493",
+      "title": "Modelling mouse embryogenesis from chemically induced totipotent stem cells.",
+      "journal": "Nature",
+      "authors": [
+        "Wu Hua",
+        "Hu Yanyan",
+        "Yu Hanzhi",
+        "Huang Nana",
+        "Shi Lu",
+        "Gao Menghan",
+        "et al."
+      ],
+      "abstract": "The ability to faithfully initiate embryogenesis from a single, induced non-germline cell type, akin to the totipotent blastomeres, remains a considerable challenge in developmental and synthetic biology1-14. Here we established conditions that enable the continuous ex utero development of mouse embryo models (EMs), starting solely from the chemically induced totipotent-like stem cells (ciTotiSCs)15 and spanning the pre-implantation morula, blastocysts and post-gastrulation stages with both embryonic and extraembryonic compartments. These ciTotiSCs self-organized into blastocyst-like structures that closely resembled natural blastocysts in both morphology and lineage segregation. The resulting ciTotiSC-derived EMs (ciToti-EMs) successfully progressed through key developmental milestones, including gastrulation, embryonic axis formation, haematopoiesis and early organogenesis, closely resembling embryonic day 8.5 (E8.5) natural embryos (NEs). Furthermore, extended culture led to the development of functional cardiac tissues in ciToti-EMs, highly comparable to those of E10.5 NEs. These findings demonstrate an extraordinary ability of a single induced cell type, ciTotiSCs, to autonomously recapitulate the complete spectrum of early mouse embryogenesis. Our ciToti-EM system provides a powerful model for investigating mammalian embryonic development and opens new avenues for creating multicellular organisms from non-germline cells.",
+      "doi": "10.1038/s41586-026-11164-5",
+      "url": "https://doi.org/10.1038/s41586-026-11164-5",
+      "pub_date": "2026-Dec",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Animals",
+        "Mice",
+        "Embryonic Development",
+        "Totipotent Stem Cells",
+        "Female",
+        "Blastocyst",
+        "Embryo, Mammalian",
+        "Cell Lineage",
+        "Gastrulation",
+        "Models, Biological"
+      ],
+      "abstract_zh": "从单一诱导的非生殖系细胞类型（类似于全能卵裂球）忠实地启动胚胎发生，仍然是发育生物学和合成生物学中的一大挑战。本研究建立了仅从化学诱导的全能样干细胞（ciTotiSCs）出发，使小鼠胚胎模型（EMs）在子宫外持续发育的条件，涵盖植入前桑葚胚、囊胚及原肠胚后阶段，并具备胚胎和胚外区室。这些ciTotiSCs自组织形成类囊胚结构，在形态和谱系分离方面均与自然囊胚高度相似。由此产生的ciTotiSC衍生胚胎模型（ciToti-EMs）成功经历关键发育里程碑，包括原肠胚形成、胚胎轴建立、造血和早期器官发生，与胚胎第8.5天（E8.5）自然胚胎（NEs）高度相似。此外，延长培养使ciToti-EMs发育出功能性心脏组织，与E10.5自然胚胎高度可比。这些发现表明，单一诱导细胞类型ciTotiSCs具有自主重现小鼠早期胚胎发生全过程的非凡能力。我们的ciToti-EM系统为研究哺乳动物胚胎发育提供了强大模型，并为从非生殖系细胞构建多细胞生物开辟了新途径。",
+      "key_findings": [
+        "化学诱导全能样干细胞ciTotiSCs可自组织为类囊胚，并支持小鼠胚胎模型体外发育至原肠胚后阶段。",
+        "ciToti-EMs经历原肠胚形成、体轴建立、造血和早期器官发生，与E8.5自然胚胎高度相似。",
+        "延长培养形成与E10.5自然胚胎相当的功能性心脏组织，证明单一非生殖系细胞可重现早期胚胎发生全谱。"
+      ],
+      "translated_at": "2026-12-07T05:50:24.643622Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "建立从化学诱导全能干细胞持续体外发育至早期器官发生的小鼠胚胎模型平台，具有新的方法学能力与广泛发育研究价值",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:13:42.015463Z"
+      }
+    },
+    {
+      "pmid": "42870423",
+      "title": "Quantifying the biophysical properties of stomatocytes in health and disease.",
+      "journal": "Biophys J",
+      "authors": [
+        "Chai Zhaojie",
+        "Zheng Jianlu",
+        "Li He",
+        "Dao Ming",
+        "Karniadakis George Em"
+      ],
+      "abstract": "Hereditary stomatocytosis (HSt) comprises red blood cell (RBC) disorders characterized by cup-shaped erythrocytes that share a nominal morphology yet respond oppositely to splenectomy: the procedure is often curative in overhydrated HSt (OHS) and intermediate phenotypes but can precipitate life-threatening thromboembolism in dehydrated HSt (DHS/xerocytosis). This \"splenectomy paradox\" persists because clinicians cannot predict which patients will benefit. A central obstacle is that RBC biomechanics is governed by several partly independent parameters-membrane shear modulus (μ), bending rigidity (kc), surface-to-volume ratio (S/V), and cytoplasmic viscosity (ηcyto)-that existing assays capture only piecemeal. Here, we present an in silico dissipative particle dynamics (DPD) study that constructs a control discocyte (CTR-RBC) and three stomatocyte models (ST-RBC1-3) at fixed membrane area (A0 = 132.9 μm2) and decreasing volume (V = 109.7, 101.5, 89.8 fL), spanning the OHS-to-DHS hydration range. Lacking direct membrane-mechanics data for HSt, we anchor the models to published HSt morphometry, to mechanical measurements on healthy and simulated stomatocytic cells, and to matched bright-field imaging of cup-shaped RBCs used solely as a morphological reference. Tracing this single parameter set through five mechanically orthogonal assays, we find that interendothelial-slit traversal is geometry dominated: overhydrated ST-RBC1 requires roughly an order of magnitude higher critical pressure than CTR-RBC, whereas dehydrated ST-RBC3 passes freely. ST-RBC3 nonetheless suppresses membrane tank-treading and raises low-shear whole-blood viscosity by ∼25% at physiological hematocrit, comparable to the hyperviscosity of Gaucher-disease blood. A funnel-obstacle chip amplifies these differences into a label-free centerline-offset signal predicted to separate all four RBC types (∼4.5σ between the extreme phenotypes). Together, these results unite single-cell mechanics, splenic filtration, and hemorheology in one framework, offer a mechanical account of the OHS-versus-DHS splenectomy paradox, and point toward a microfluidic route to pre-operative risk stratification in HSt.",
+      "doi": "10.1016/j.bpj.2026.10.007",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.007",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Humans",
+        "Erythrocytes",
+        "Anemia, Hemolytic, Congenital",
+        "Erythrocyte Membrane",
+        "Biomechanical Phenomena",
+        "Biophysical Phenomena",
+        "Models, Biological",
+        "Hydrops Fetalis"
+      ],
+      "abstract_zh": "...",
+      "key_findings": [
+        "核心发现1...",
+        "核心发现2...",
+        "核心发现3..."
+      ],
+      "translated_at": "2026-12-07T05:51:40.328585Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "framework",
+        "reason": "用DPD构建HSt红细胞力学模型，统一单细胞力学、脾滤过与血液流变学，提供可迁移的机制框架和风险分层思路。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:13:58.418868Z"
+      }
+    },
+    {
+      "pmid": "42839599",
+      "title": "Modeling protein diffusion across ER-nuclear envelope junctions reveals efficient transport via simple diffusion.",
+      "journal": "Biophys J",
+      "authors": [
+        "Moschella Carmela",
+        "Scholz Julia",
+        "Merino-Aceituno Sara",
+        "Schmeiser Christian",
+        "Otsuka Shotaro"
+      ],
+      "abstract": "The endoplasmic reticulum (ER) is the largest continuous membrane-bound organelle in the cell and plays a central role in the synthesis and turnover of lipids and proteins. It connects directly to the nucleus through specialized contact sites known as ER-nuclear envelope (NE) junctions. In a recent study, we showed that these junctions are sparse and highly constricted, measuring less than 20 nm in diameter and occurring at a frequency of approximately 0.1 junctions per square micrometer. However, it remains unclear whether such limited and narrow connections are sufficient to support efficient transport between the ER and NE. Here, we developed a mathematical model of ER-to-NE protein diffusion that incorporates ultrastructural parameters of ER-NE junctions, their spatial frequency, and protein diffusion coefficients within the ER lumen. To validate the model, we experimentally quantified the mobility of ER luminal proteins to the NE using fluorescence recovery after photobleaching (FRAP). Both the model and experimental measurements demonstrate that passive diffusion is sufficient to account for rapid protein exchange between the ER and NE despite the sparse and constricted nature of ER-NE junctions. Furthermore, the model predicts how junction geometry and abundance influence transport efficiency. Together, these findings provide a quantitative framework for understanding ER-NE connectivity and establish that simple diffusion can account for efficient protein transport between the ER and nucleus.",
+      "doi": "10.1016/j.bpj.2026.10.002",
+      "url": "https://doi.org/10.1016/j.bpj.2026.10.002",
+      "pub_date": "2026-Dec-01",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Endoplasmic Reticulum",
+        "Diffusion",
+        "Nuclear Envelope",
+        "Models, Biological",
+        "Protein Transport",
+        "Fluorescence Recovery After Photobleaching",
+        "Animals"
+      ],
+      "abstract_zh": "内质网（ER）是细胞中最大的连续膜性细胞器，在脂质和蛋白质的合成与周转中发挥核心作用。它通过称为内质网-核膜（NE）连接的特化接触位点直接与细胞核相连。在最近的一项研究中，我们发现这些连接稀疏且高度狭窄，直径小于20纳米，发生频率约为每平方微米0.1个。然而，这种有限且狭窄的连接是否足以支持ER与NE之间的高效运输仍不清楚。在此，我们建立了一个ER到NE蛋白质扩散的数学模型，该模型纳入了ER-NE连接的超微结构参数、其空间频率以及ER腔内蛋白质扩散系数。为验证模型，我们使用荧光漂白后恢复（FRAP）实验定量测量了ER腔蛋白向NE的迁移率。模型和实验测量均表明，尽管ER-NE连接稀疏且狭窄，被动扩散足以解释ER与NE之间的快速蛋白质交换。此外，该模型预测了连接几何形状和丰度如何影响运输效率。综上，这些发现为理解ER-NE连通性提供了定量框架，并证实简单扩散即可解释ER与细胞核之间的高效蛋白质运输。",
+      "key_findings": [
+        "建立了整合ER-NE连接超微结构参数、空间频率和ER腔内蛋白扩散系数的ER到NE蛋白质扩散数学模型。",
+        "模型与FRAP实验一致证明，尽管ER-NE连接稀疏且狭窄，被动扩散足以支持快速蛋白质交换。",
+        "模型可预测连接几何形状与丰度对运输效率的影响，为ER-NE连通性提供定量框架。"
+      ],
+      "translated_at": "2026-12-07T05:52:13.715458Z",
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发了结合超微结构与FRAP的ER-核膜蛋白扩散数学模型，提供可迁移定量框架，揭示简单扩散机制",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:14:02.845530Z"
+      }
+    },
+    {
+      "pmid": "42800828",
+      "title": "Engineering a compact CgCas12n platform for efficient genome and base editing in mammalian cells.",
+      "journal": "Mol Syst Biol",
+      "authors": [
+        "Hou Bowen",
+        "Liu Xinyi",
+        "Fan Jiawen",
+        "Wang Wanjie",
+        "Jin Chuanzhao",
+        "Li Guanglei",
+        "et al."
+      ],
+      "abstract": "Type V CRISPR-Cas12 systems evolved from transposon-encoded TnpB proteins, with type V-U4 nucleases (Cas12n) as evolutionary intermediates linking TnpB to larger type V effectors. Despite their compact size, most Cas12n orthologs, including Corynebacterium glutamicum Cas12n (CgCas12n), exhibit low genome-editing activity in mammalian cells. Here, we engineered CgCas12n using an arginine enrichment strategy, generating a variant with approximately 60-fold enhanced editing efficiency. Concurrently, we optimized the sgRNA scaffold to reduce its size without compromising activity. These improvements were combined to establish an enhanced CgCas12n system (eCgCas12n) that enables efficient mammalian genome editing. We further adapted this system for base editing by constructing a cytosine base editor (eCgCas12n-CBE) that mediates efficient C-to-T conversion. As proof of concept, eCgCas12n-CBE introduced a premature stop codon into the Dmd gene, reducing dystrophin expression and impairing myogenic differentiation. AAV9-mediated delivery of eCgCas12n-CBE into mouse skeletal muscle demonstrated its in vivo editing capability. Collectively, this work establishes a robust engineering strategy to enhance compact Cas12n nucleases and provides an efficient genome- and base-editing platform for functional genetic studies.",
+      "doi": "10.1038/s44320-026-00248-z",
+      "url": "https://doi.org/10.1038/s44320-026-00248-z",
+      "pub_date": "2026-Dec",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Gene Editing",
+        "CRISPR-Cas Systems",
+        "Animals",
+        "Humans",
+        "Mice",
+        "Corynebacterium glutamicum",
+        "HEK293 Cells",
+        "RNA, Guide, CRISPR-Cas Systems",
+        "Dystrophin",
+        "Genome"
+      ],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发了紧凑型CgCas12n的增强工程策略及碱基编辑平台，具有可迁移的方法学创新。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:14:14.901845Z"
+      }
+    },
+    {
+      "pmid": "43124345",
+      "title": "sbol-rs: A Rust SDK and CLI for the Synthetic Biology Open Language (SBOL).",
+      "journal": "ACS Synth Biol",
+      "authors": [
+        "Arpaia Michael",
+        "Myers Chris J"
+      ],
+      "abstract": "The Synthetic Biology Open Language (SBOL) is the community standard for exchanging genetic designs across registries, design tools, and laboratory automation pipelines. Two versions remain in active use: SBOL3, the current data model, and SBOL2, still widely exchanged. Established implementations cover Python, JVM, and the web, but none is written in a systems programing language. We present sbol-rs, the first implementation of SBOL in a memory-safe systems language: a typed Rust SDK and a standalone sbol command-line tool. sbol-rs reads, writes, and validates both versions, converts among four RDF serializations, migrates between versions while preserving SBOL2-specific metadata, and imports FASTA and GenBank records. On tested fixtures, its output matches that of libSBOLj, pySBOL, and the reference SBOL-Converter. It validates SBOL3 7.7× to 35.3× faster than libSBOLj3 and uses 59-71% less peak memory than other libraries to rewrite a 50 MB document.",
+      "doi": "10.1021/acssynbio.6c00675",
+      "url": "https://doi.org/10.1021/acssynbio.6c00675",
+      "pub_date": "2026-Nov-30",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "首个Rust实现的SBOL SDK/CLI，支持双版本读写验证、迁移与序列导入，性能与内存显著优于现有库，具可推广性。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:14:33.708937Z"
+      }
+    },
+    {
+      "pmid": "43112359",
+      "title": "Modeling sodium transport in kidney tubuloids - A pilot computational study.",
+      "journal": "PLoS Comput Biol",
+      "authors": [
+        "Swapnasrita Sangita",
+        "Dilmen Emre",
+        "Bernardi Murillo",
+        "Hoenderop Joost",
+        "Masereeuw Rosalinde",
+        "Layton Anita",
+        "et al."
+      ],
+      "abstract": "Sodium transport is a crucial renal process regulating the body's fluid balance, blood pressure and electrolyte homeostasis. While experimental models, such as stem cell-derived kidney organoids (called \"tubuloids\" when consisting of kidney tubular epithelial cells) have advanced our understanding of sodium transport and homeostasis, they represent a reductionist model. It remains a challenge to map the contribution of individual renal transporters within the various channels and transporters that contribute to overall sodium regulation. To address this limitation, we developed the first in silico tubuloid model, based on previous characterization of individual transporter function, to quantify sodium transport at the individual transporter level. Our computational model integrates experimentally identified tubuloid segments with their respective sodium transporters, enabling simulations of sodium uptake under diverse conditions. By calibrating the model with experimental data-including inhibition by ouabain, bumetanide, thiazide, and amiloride-we accurately recapitulated key findings, such as a higher inhibitory effect of bumetanide than thiazide and accurately predicted sodium uptake under isotonic and hypotonic conditions. Our simulations further quantified individual transporter contributions to sodium flux under various inhibitory conditions. The in silico tubuloid model was used to explore the effect of passaging on sodium transport and its applications in personalized medicine. This work demonstrates the potential of computational models to map the contribution of transporters, offering novel insights into sodium transport regulation as well as new avenues for drug development.",
+      "doi": "10.1371/journal.pcbi.1015002",
+      "url": "https://doi.org/10.1371/journal.pcbi.1015002",
+      "pub_date": "2026-Nov",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "构建首个肾小管oid钠转运计算模型，整合多转运蛋白并校准抑制剂数据，具有方法学新颖性和可迁移性。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:14:50.743910Z"
+      }
+    },
+    {
+      "pmid": "43112290",
+      "title": "Coupling mathematical modeling with a novel human intestinal stem cell system to understand feedback regulation during planar cell polarity.",
+      "journal": "PLoS Comput Biol",
+      "authors": [
+        "Breau Keith A",
+        "Dunahey Emma G",
+        "Fosnocht Henry V",
+        "Magness Scott T",
+        "Elston Timothy C"
+      ],
+      "abstract": "The Planar Cell Polarity (PCP) complex regulates many diverse phenotypes. While recent literature has elucidated key mechanisms underlying PCP, a mechanistic understanding of how these components function as a system to drive polarity is lacking. Here, we develop a multicellular mathematical model centered around key PCP phosphorylation events, directly simulating the protein interactions that drive PCP. Our model confirms key PCP phenotypes, including robust single-junction asymmetry and multicellular polarity alignment in the absence of extrinsic signals. It predicts unique roles for the two known positive feedback mechanisms and predicts that VANGL-mediated DVL phosphorylation may be an underappreciated negative feedback mechanism. To test model predictions, we employ transgenic primary human intestinal epithelium cultured on biomimetic planar-crypt microarrays (PCMs) as a new platform for studying PCP. Together, our model provides novel insights into the mechanisms that regulate PCP, while our experimental results highlight an unappreciated role for PCP in intestinal biology.",
+      "doi": "10.1371/journal.pcbi.1014980",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014980",
+      "pub_date": "2026-Nov-30",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "method",
+        "reason": "开发多细胞数学模型并引入新型肠上皮PCM平台，系统揭示PCP反馈调控，方法具普适性",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:14:58.091796Z"
+      }
+    },
+    {
+      "pmid": "43109334",
+      "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics.",
+      "journal": "Elife",
+      "authors": [
+        "Qiu Jian",
+        "Bosch Martha A",
+        "Wolfe Mya S",
+        "Korac Ksenija",
+        "Rizzo Stefano",
+        "Stincic Todd L",
+        "et al."
+      ],
+      "abstract": "Loss of estrogens at menopause is linked to impaired brain metabolism and increased risk of Alzheimer's disease (AD). However, estrogen replacement therapies are limited due to the deleterious effects of estrogen on peripheral organs, and an increased risk of vascular dementia. We have developed a non-steroidal estrogenic compound, STX, which does not bind to the classical estrogen receptors α and β but mimics estrogenic signaling in the central nervous system (CNS) without eliciting peripheral reproductive actions. STX protects against neurodegeneration in stroke and AD models, but its molecular targets are unknown. Here, we identified and validated molecular targets of STX using chemoproteomic, molecular biological, electrophysiological, and metabolic assays in hypothalamic proopiomelanocortin (POMC) neurons. Chemoproteomic profiling identified voltage-dependent anion channels (VDAC1-3) as major intracellular binding partners in mHypo43 (POMC) cells. Quantitative single-cell PCR identified Vdac2 as the dominant isoform in hypothalamic POMC neurons from female mice. Seahorse metabolic flux analysis showed that STX increased glycolysis, oxidative respiration, and mitochondrial ATP production in mHypo43 cells. STX altered the voltage-dependent gating of VDAC2 in reconstituted lipid membranes and shifted low-conductance states toward anion selectivity, consistent with increased ATP flux. Together, these findings identify VDACs as mitochondrial targets of STX and demonstrate that STX modulates VDAC2 channel properties, potentially contributing to altered bioenergetics. This STX-VDAC mitochondrial mechanism in an estrogen-responsive neuronal system provides a molecular framework for future studies examining how this pathway contributes to the neuroprotective actions of STX in neurodegenerative diseases.",
+      "doi": "10.7554/eLife.111731",
+      "url": "https://doi.org/10.7554/eLife.111731",
+      "pub_date": "2026-Nov-30",
+      "pub_types": [
+        "journal article"
+      ],
+      "keywords": [
+        "Animals",
+        "Neurons",
+        "Pro-Opiomelanocortin",
+        "Mitochondria",
+        "Female",
+        "Hypothalamus",
+        "Estrogens",
+        "Mice",
+        "Proteomics",
+        "Voltage-Dependent Anion Channel 2"
+      ],
+      "abstract_zh": null,
+      "key_findings": null,
+      "translated_at": null,
+      "llm_filter": {
+        "decision": "keep",
+        "bucket": "mechanism_case",
+        "reason": "用化学蛋白质组学发现非甾体雌激素化合物STX的线粒体靶点VDAC并验证其通道门控与代谢机制，具有新靶点和新机制概念。",
+        "model": "deepseek-v4-pro",
+        "prompt_version": "v1",
+        "policy_version": "2026-05-06",
+        "evaluation_snapshot_id": null,
+        "filtered_at": "2026-12-07T05:15:43.543469Z"
+      }
+    }
+  ],
+  "pre_llm_filter_total": 53,
+  "llm_filtered_out": 3,
+  "llm_filter_model": "deepseek-v4-pro",
+  "llm_filter_prompt_version": "v1",
+  "llm_filter_policy_version": "2026-05-06",
+  "llm_filter_evaluation_snapshot_id": null,
+  "llm_filter_policy_config": "configs/filter_policy.json",
+  "llm_filtered_at": "2026-12-07T05:15:44.743646Z",
+  "filtered_out_papers": [
+    {
+      "pmid": "43120013",
+      "title": "Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages.",
+      "journal": "Nat Commun",
+      "bucket": "application_case",
+      "reason": "将现成机器学习与化学感官分析用于无酒精饮料风味改良，属于具体产品应用，未提出新方法或可迁移框架。",
+      "prompt_version": "v1",
+      "policy_version": "2026-05-06"
+    },
+    {
+      "pmid": "42711491",
+      "title": "Chemogenomic maps reveal a PRDX1-dependent iron-damage axis in the DNA damage response.",
+      "journal": "Nat Chem Biol",
+      "bucket": "application_case",
+      "reason": "使用现成CRISPRi化学遗传筛选平台分析DDR，方法本身无创新，主要贡献为特定PRDX1铁损伤轴生物学发现",
+      "prompt_version": "v1",
+      "policy_version": "2026-05-06"
+    },
+    {
+      "pmid": "43109546",
+      "title": "Multiscale Analysis of Molecular Motor Dynamics Probing Effects of Glucose Level and Cell Environment Changes.",
+      "journal": "Biophys J",
+      "bucket": "application_case",
+      "reason": "将已有vHcf/MSD分析应用于Kif5c在特定细胞与葡萄糖条件下的运动，主要提供具体经验结果，缺乏可迁移的方法学创新。",
+      "prompt_version": "v1",
+      "policy_version": "2026-05-06"
+    }
+  ],
+  "translated_count": 41
+}
